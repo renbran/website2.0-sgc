@@ -47,12 +47,12 @@ export const CASE_STUDY_PAGES: CaseStudyPageData[] = [
   {
     slug: "dubai-brokerage-72m-recovered",
     eyebrow: "CASE STUDY · REAL ESTATE BROKERAGE · DUBAI",
-    title: "Odoo Case Study: AED 72M Recovered — SGC Tech AI",
+    title: "Odoo Case Study: AED 72M Recovered — Tachimao",
     description:
       "How a ~900-agent Dubai brokerage recovered AED 72M in uncollected invoices, cut reconciliation time 80% and commission disputes 90% with Bitrix–Odoo.",
     h1: "How does a 900-agent brokerage recover AED 72M in uncollected invoices?",
     answerBlock:
-      "A ~900-agent Dubai real-estate brokerage recovered AED 72 million in previously uncollected invoices — deals from 2020 to 2022 — within seven months of SGC deploying an integrated Bitrix–Odoo 17 system with an automated commission engine, invoice automation and management dashboards. The build was delivered in six to seven weeks.",
+      "A ~900-agent Dubai real-estate brokerage recovered AED 72 million in previously uncollected invoices — deals from 2020 to 2022 — within seven months of Tachimao deploying an integrated Bitrix–Odoo 17 system with an automated commission engine, invoice automation and management dashboards. The build was delivered in six to seven weeks.",
     shortAnswer: [
       "AED 72M recovered from 2020–2022 uncollected invoices, over a 7-month window",
       "Account-reconciliation time cut 80%; commission disputes down 90%",
@@ -68,7 +68,7 @@ export const CASE_STUDY_PAGES: CaseStudyPageData[] = [
           "Processes depended on manual input and disconnected records. That produced unclear statements of account, slow reconciliations and frequent commission disputes, and made it difficult to follow up on unpaid invoices — contributing to millions of dirhams in uncollected revenue and damaging agent relationships.",
       },
       {
-        question: "What did SGC build?",
+        question: "What did Tachimao build?",
         answer:
           "An integrated operational and financial management system, designed and delivered in an intensive six-to-seven-week period — including weekend work — to meet the company's urgent requirements.",
         detail:
@@ -144,12 +144,12 @@ export const CASE_STUDY_PAGES: CaseStudyPageData[] = [
   {
     slug: "uae-brokerage-445-roi",
     eyebrow: "CASE STUDY · REAL ESTATE BROKERAGE · UAE",
-    title: "Odoo Case Study: 445% Year-1 ROI — SGC Tech AI",
+    title: "Odoo Case Study: 445% Year-1 ROI — Tachimao",
     description:
       "A 65-person UAE brokerage cut manual admin 75%, released ~248 back-office hrs/week and hit 445% Year-1 ROI with a 2.2-month payback on end-to-end Odoo.",
     h1: "What ROI can a brokerage expect from an Odoo ERP?",
     answerBlock:
-      "A 65-person UAE brokerage achieved 445% first-year ROI with a 2.2-month payback after SGC deployed an end-to-end Odoo ERP integrated with its existing Bitrix CRM. Year one: AED 39.89 million in brokerage revenue processed, AED 1.64 million in net savings, 75% less manual work and roughly 248 back-office hours released per week.",
+      "A 65-person UAE brokerage achieved 445% first-year ROI with a 2.2-month payback after Tachimao deployed an end-to-end Odoo ERP integrated with its existing Bitrix CRM. Year one: AED 39.89 million in brokerage revenue processed, AED 1.64 million in net savings, 75% less manual work and roughly 248 back-office hours released per week.",
     shortAnswer: [
       "445% Year-1 ROI; the investment paid back in 2.2 months",
       "AED 1.64M Year-1 net savings; AED 9.67M projected over five years",
@@ -165,7 +165,7 @@ export const CASE_STUDY_PAGES: CaseStudyPageData[] = [
           "The back office — eleven people — was spending an estimated 247.5 hours per week on repetitive administrative work. The estimated annual operational burden was AED 2.47 million, with recurring disputes across deals, invoices and commissions.",
       },
       {
-        question: "What did SGC build?",
+        question: "What did Tachimao build?",
         answer:
           "An end-to-end Odoo ERP covering finance, invoicing, brokerage, property, HR, reporting and administration — with the existing Bitrix CRM kept for lead capture rather than replaced.",
         detail:
@@ -210,7 +210,7 @@ export const CASE_STUDY_PAGES: CaseStudyPageData[] = [
       },
       {
         q: "Did AI make decisions in this deployment?",
-        a: "AI handled low-risk assistance — customer classification, reminders and notifications. Higher-stakes decisions keep human review, consistent with the verification tiers SGC publishes for AI automation.",
+        a: "AI handled low-risk assistance — customer classification, reminders and notifications. Higher-stakes decisions keep human review, consistent with the verification tiers Tachimao publishes for AI automation.",
       },
       {
         q: "Was anyone made redundant?",
@@ -247,7 +247,7 @@ export const CASE_STUDY_PAGES: CaseStudyPageData[] = [
   {
     slug: "construction-erp-vat-readiness",
     eyebrow: "CASE STUDY · CONSTRUCTION · GOVERNMENT CONTRACTOR · UAE",
-    title: "Construction ERP Case Study: VAT-Ready — SGC Tech AI",
+    title: "Construction ERP Case Study: VAT-Ready — Tachimao",
     description:
       "How a UAE government-infrastructure contractor replaced Zoho and spreadsheets with an audit-ready ERP after a AED 10–12K VAT filing overpayment.",
     h1: "How does a government contractor fix VAT filing errors with ERP?",
@@ -268,7 +268,7 @@ export const CASE_STUDY_PAGES: CaseStudyPageData[] = [
           "Four exposures compounded: legal risk (government contracts require documented controls, audit trails and statutory reporting the old stack could not produce) · image risk (inability to demonstrate compliance to a government client damages future contract eligibility) · financial risk (AED 10,000–12,000 overpaid on the most recent VAT submission due to incorrect filing) · operational risk (no project-level tracking across concurrent government engagements).",
       },
       {
-        question: "What did SGC replace it with?",
+        question: "What did Tachimao replace it with?",
         answer:
           "An integrated ERP tuned for UAE construction and government-contract requirements, delivering end-to-end tracking across projects, invoicing and statutory reporting — with the audit trail and controls the previous stack could not provide.",
         detail:
@@ -347,7 +347,7 @@ export function getCaseStudyPage(slug: string): CaseStudyPageData | undefined {
 
 // Hub copy
 export const CASE_STUDIES_HUB = {
-  title: "Case Studies — Odoo & AI Results UAE — SGC Tech AI",
+  title: "Case Studies — Odoo & AI Results UAE — Tachimao",
   description:
     "Anonymized, signed case studies: AED 72M recovered for a Dubai brokerage, 445% Year-1 ROI in a 65-person firm, and a VAT-audit-ready government contractor.",
   h1: "Verified outcomes from live deployments.",

@@ -8,8 +8,8 @@ const PITCH = 1.2;
 const T_MAX = 8 * Math.PI;
 const TUBE_RADIUS = 0.06;
 const RUNG_SPACING = 0.6;
-const HELIX_COLOR = "#C7A23A"; // refined-gold — material body
-const HELIX_EMISSIVE = "#EFDBA0"; // champagne — gradient highlight under bloom
+const HELIX_COLOR = "#6896DC"; // refined-gold — material body
+const HELIX_EMISSIVE = "#B5C4DA"; // champagne — gradient highlight under bloom
 // Centers the helix at y=0: t=0..8π maps y=0..~30, offset by half
 const Y_OFFSET = (T_MAX * PITCH) / 2;
 

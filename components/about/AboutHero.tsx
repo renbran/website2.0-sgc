@@ -77,7 +77,7 @@ export default function AboutHero() {
         `}</style>
 
         <div className={reduced ? "" : "sgc-about-in"}>
-          <SectionEyebrow label="ABOUT SGC TECH AI" className="justify-center" />
+          <SectionEyebrow label="ABOUT TACHIMAO" className="justify-center" />
         </div>
 
         <h1

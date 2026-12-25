@@ -61,7 +61,7 @@ export type { FinaleCaptionData };
 // A — Chaos:      scattered shards drift (echo of the pre-Odoo mess)
 // B — One System: shards spiral into a mini double-helix (echo of Act 1)
 // C — Protected:  shards lock onto the hex cluster + frame draws (echo of Act 2)
-// D — Outcome:    SGC beacon mark + stat counters, handoff to SectionEight
+// D — Outcome:    Tachimao beacon mark + stat counters, handoff to SectionEight
 
 // Chaos-cloud bounds — slightly wider on desktop, narrower on mobile.
 const CHAOS_W = 9.5;
@@ -220,7 +220,7 @@ export function frameDrawProgress(p: number): number {
   return smoothInOut(invLerp(0.64, 0.90, p));
 }
 
-// ─── SGC beacon mark (Phase D) ──────────────────────────────────────────
+// ─── Tachimao beacon mark (Phase D) ──────────────────────────────────────────
 export function markOpacity(p: number): number {
   return smoothInOut(invLerp(0.86, 0.95, p));
 }

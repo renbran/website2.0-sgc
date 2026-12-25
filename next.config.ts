@@ -86,7 +86,7 @@ const nextConfig: NextConfig = {
         ],
       },
       {
-        source: "/sgc-logo.png",
+        source: "/:logo(sgc-logo|tachimao-logo|tachimao-logo-light).png",
         headers: [
           {
             key: "Cache-Control",

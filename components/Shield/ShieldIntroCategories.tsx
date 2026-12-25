@@ -154,7 +154,7 @@ export default function ShieldIntroCategories({
                 fontSize: "clamp(1rem, 1.4vw, 1.3rem)",
                 fontWeight: 700,
                 letterSpacing: "0.18em",
-                color: "#F4F1E8",
+                color: "#E8EDF4",
                 textTransform: "uppercase",
               }}
             >
@@ -170,7 +170,7 @@ export default function ShieldIntroCategories({
                 display: "inline-block",
                 width: "clamp(18px, 3vw, 40px)",
                 height: 1,
-                background: "linear-gradient(90deg, transparent, rgba(199,162,58,0.55), transparent)",
+                background: "linear-gradient(90deg, transparent, rgba(104,150,220,0.55), transparent)",
                 opacity: 0,
               }}
             />

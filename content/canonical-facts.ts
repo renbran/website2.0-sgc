@@ -14,7 +14,7 @@
 
 export const ORG = {
   legalName: "Scholarix Global Consultants FZCO", // [LICENSE] license no. 45160
-  tradingName: "SGC Tech AI",
+  tradingName: "Tachimao",
   licenseNumber: "45160", // [LICENSE]
   licensingAuthority: "Dubai Integrated Economic Zones Authority (DIEZ)", // [LICENSE] — trades from IFZA Properties
   licenseIssued: "2024-05-07", // [LICENSE]
@@ -23,7 +23,7 @@ export const ORG = {
   // the firm is ~4 years old as of 2026-09-02 → estimated incorporation date.
   foundingDate: "2022-09-02",
   url: "https://sgctech.ai",
-  logo: "https://sgctech.ai/sgc-logo.png",
+  logo: "https://sgctech.ai/tachimao-logo.png",
   email: "info@sgctech.ai",
   phone: "+971521985231",
   // Registered (free-zone) address differs from the operating office.
@@ -178,7 +178,7 @@ export const CASE_STUDIES = [
       vatOverpaymentAvoided: "AED 10,000–12,000 per repeat filing",
       outcome: "Government-project audit trail and controls in place; repeat incorrect-filing event eliminated",
     },
-    quote: "Spreadsheets and Zoho could not give us the controls our government projects required. SGC replaced the stack with one system that tracks projects end-to-end and removes the risk of another incorrect filing.",
+    quote: "Spreadsheets and Zoho could not give us the controls our government projects required. [Tachimao] replaced the stack with one system that tracks projects end-to-end and removes the risk of another incorrect filing.",
     quoteAttribution: "Construction company · Project Leadership",
   },
 ] as const;
@@ -254,7 +254,7 @@ const ax = CASE_STUDIES.find((c) => c.id === "dubai-brokerage-900");
 
 export const METRICS = {
   salesVolumeProcessed: {
-    label: "Sales volume processed through SGC-built ERP",
+    label: "Sales volume processed through Tachimao-built ERP",
     value: osus?.metrics.revenueProcessed ?? "AED 39.89M",
     source: `${osus?.publicLabel ?? "A 65-person UAE brokerage"} · signed case study, Year 1`,
   },

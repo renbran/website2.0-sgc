@@ -73,7 +73,7 @@ export default function TransformationCompare() {
                   style={{ fontFamily: "var(--font-mono)" }}
                   className="text-[0.72rem] font-semibold uppercase tracking-[0.18em] text-[var(--accent)]"
                 >
-                  SGC — Transformation Partner
+                  Tachimao — Transformation Partner
                 </p>
                 <ul className="mt-5 space-y-4">
                   {SGC.map((item) => (

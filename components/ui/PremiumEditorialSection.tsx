@@ -161,7 +161,7 @@ export default function PremiumEditorialSection({
                   className="absolute inset-0"
                   style={{
                     background:
-                      "linear-gradient(180deg, rgba(8,11,17,0.3) 0%, rgba(8,11,17,0.7) 50%, rgba(8,11,17,0.9) 100%)",
+                      "linear-gradient(180deg, rgba(7,18,41,0.3) 0%, rgba(7,18,41,0.7) 50%, rgba(7,18,41,0.9) 100%)",
                   }}
                 />
                 {/* Text overlay */}

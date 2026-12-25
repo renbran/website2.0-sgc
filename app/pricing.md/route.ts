@@ -8,7 +8,7 @@ function tierLine(index: number): string {
 }
 
 export function GET() {
-  const body = `# Pricing — SGC Tech AI
+  const body = `# Pricing — Tachimao
 
 > ${ORG.legalName} (${ORG.licensingAuthority} license ${ORG.licenseNumber}), Dubai, UAE.
 > Practitioner-led Odoo ERP and AI automation for UAE mid-market companies.

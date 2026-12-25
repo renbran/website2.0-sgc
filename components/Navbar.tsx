@@ -75,14 +75,14 @@ function NavDropdown({ group, isActive }: { group: NavGroup; isActive: (href: st
         <ul className="relative rounded-xl border border-[var(--border)] bg-[var(--surface)] p-2 shadow-[0_24px_60px_-20px_rgba(0,0,0,0.6)]">
           <span
             aria-hidden
-            className="absolute inset-x-6 top-0 h-px bg-[linear-gradient(90deg,transparent,rgba(199,162,58,0.85),transparent)]"
+            className="absolute inset-x-6 top-0 h-px bg-[linear-gradient(90deg,transparent,rgba(104,150,220,0.85),transparent)]"
           />
           {group.items.map((item) => (
             <li key={item.href}>
               <a
                 href={item.href}
                 aria-current={isActive(item.href) ? "page" : undefined}
-                className="block rounded-lg px-4 py-3 transition-colors duration-200 hover:bg-[rgba(199,162,58,0.08)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]"
+                className="block rounded-lg px-4 py-3 transition-colors duration-200 hover:bg-[rgba(104,150,220,0.08)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]"
               >
                 <span className="block text-[13px] font-bold text-[var(--text-primary)]">{item.label}</span>
                 {item.description && (
@@ -153,17 +153,18 @@ export default function Navbar() {
         <div className="mx-auto flex h-full max-w-[1600px] items-center justify-between">
           <Link
             href="/"
-            aria-label="SGC Tech AI - home"
+            aria-label="Tachimao - home"
             className="group inline-flex items-center gap-[10px] rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]"
           >
             <Image
-              src="/images/diamonds/final-logo-nav.png"
-              alt="SGC Tech AI"
+              src="/images/diamonds/tachimao-nav.png"
+              alt="Tachimao"
               width={783}
-              height={212}
+              height={205}
               priority
               sizes="(max-width: 640px) 132px, (max-width: 1024px) 165px, 207px"
-              className="h-9 w-auto object-contain drop-shadow-[0_0_12px_rgba(199,162,58,0.35)] transition duration-300 group-hover:drop-shadow-[0_0_18px_rgba(199,162,58,0.55)] sm:h-11 lg:h-14"
+              data-over-dark={pathname === "/" && !isScrolled ? "" : undefined}
+              className="brand-logo h-9 w-auto object-contain drop-shadow-[0_0_12px_rgba(104,150,220,0.35)] transition duration-300 group-hover:drop-shadow-[0_0_18px_rgba(104,150,220,0.55)] sm:h-11 lg:h-14"
             />
           </Link>
 
@@ -189,7 +190,7 @@ export default function Navbar() {
               href={APP_PORTAL_URL}
               target="_blank"
               rel="nofollow noopener noreferrer"
-              aria-label="Open the SGC Tech AI workspace app"
+              aria-label="Open the Tachimao workspace app"
               title="App Portal"
               data-phishing-ignore="true"
               className="hidden items-center gap-1.5 whitespace-nowrap rounded-md px-3 py-2 text-[12px] font-bold uppercase tracking-[0.18em] text-[var(--text-secondary)] transition duration-200 hover:text-[var(--accent)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)] xl:inline-flex 2xl:text-[13px]"
@@ -297,7 +298,7 @@ export default function Navbar() {
                 href={APP_PORTAL_URL}
                 target="_blank"
                 rel="nofollow noopener noreferrer"
-                aria-label="Open the SGC Tech AI workspace app"
+                aria-label="Open the Tachimao workspace app"
                 data-phishing-ignore="true"
                 onClick={closeMobile}
                 style={{ animationDelay: `${0.05 + (MENU.length + 1) * 0.05}s` }}

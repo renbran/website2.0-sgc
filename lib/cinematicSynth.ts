@@ -1,4 +1,4 @@
-// Synthesized cinematic ambient engine for SGC Tech AI
+// Synthesized cinematic ambient engine for Tachimao
 // Root: A1 = 55 Hz
 // Chord: A major in just intonation (A–E–C#) — warm, spacious, premium
 // All frequencies are integer multiples of root = zero beating between layers

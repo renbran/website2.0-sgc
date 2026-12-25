@@ -83,14 +83,14 @@ export default function PremiumToggle({
       disabled={disabled}
       className={`group relative inline-flex items-center rounded-full border transition-colors duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--bg)] ${
         interactive
-          ? "hover:scale-[1.02] hover:shadow-[0_0_16px_2px_rgba(199,162,58,0.3)] active:scale-[0.97]"
+          ? "hover:scale-[1.02] hover:shadow-[0_0_16px_2px_rgba(104,150,220,0.3)] active:scale-[0.97]"
           : "transition-transform"
       } ${disabled ? "cursor-not-allowed opacity-50" : "cursor-pointer"} ${className}`}
       style={{
         width: config.width,
         height: config.height,
-        borderColor: checked ? "rgba(199,162,58,0.4)" : "rgba(138,106,30,0.25)",
-        backgroundColor: checked ? "rgba(199,162,58,0.15)" : "rgba(14,18,27,0.6)",
+        borderColor: checked ? "rgba(104,150,220,0.4)" : "rgba(32,86,167,0.25)",
+        backgroundColor: checked ? "rgba(104,150,220,0.15)" : "rgba(14,18,27,0.6)",
       }}
     >
       {/* Animated track background */}
@@ -99,7 +99,7 @@ export default function PremiumToggle({
         className="pointer-events-none absolute inset-0 rounded-full transition-[background] duration-[400ms] ease-[cubic-bezier(0.22,1,0.36,1)]"
         style={{
           background: checked
-            ? "linear-gradient(135deg, rgba(199,162,58,0.25) 0%, rgba(199,162,58,0.08) 100%)"
+            ? "linear-gradient(135deg, rgba(104,150,220,0.25) 0%, rgba(104,150,220,0.08) 100%)"
             : "linear-gradient(135deg, rgba(14,18,27,0.8) 0%, rgba(14,18,27,0.4) 100%)",
         }}
       />
@@ -145,10 +145,10 @@ export default function PremiumToggle({
           margin: 2,
           transform: `translateX(${checked ? thumbTravel : 0}px)`,
           background: checked
-            ? "linear-gradient(135deg, #C7A23A 0%, #9B7B2C 100%)"
+            ? "linear-gradient(135deg, #6896DC 0%, #2563C1 100%)"
             : "linear-gradient(135deg, #1A1F2E 0%, #0E121B 100%)",
           boxShadow: checked
-            ? "0 2px 8px rgba(199,162,58,0.4), 0 0 0 1px rgba(199,162,58,0.3)"
+            ? "0 2px 8px rgba(104,150,220,0.4), 0 0 0 1px rgba(104,150,220,0.3)"
             : "0 2px 6px rgba(0,0,0,0.35), 0 0 0 1px rgba(255,255,255,0.05)",
           transition: reduced
             ? undefined
@@ -196,9 +196,9 @@ export default function PremiumToggle({
 
       <style>{`
         @keyframes sgc-toggle-glow {
-          0%   { box-shadow: 0 0 0 0 rgba(199,162,58,0.4); }
-          50%  { box-shadow: 0 0 20px 4px rgba(199,162,58,0.25); }
-          100% { box-shadow: 0 0 12px 2px rgba(199,162,58,0.15); }
+          0%   { box-shadow: 0 0 0 0 rgba(104,150,220,0.4); }
+          50%  { box-shadow: 0 0 20px 4px rgba(104,150,220,0.25); }
+          100% { box-shadow: 0 0 12px 2px rgba(104,150,220,0.15); }
         }
         .sgc-toggle-glow { animation: sgc-toggle-glow 0.6s ease-out both; }
 

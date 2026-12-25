@@ -127,7 +127,7 @@ export default function ContactForm() {
   if (submitted) {
     return (
       <GlassCard className="h-full" contentClassName="flex flex-col items-center justify-center p-10 text-center min-h-[28rem]">
-        <div className="flex h-16 w-16 items-center justify-center rounded-full border border-[rgba(199,162,58,0.3)] bg-[rgba(199,162,58,0.08)]">
+        <div className="flex h-16 w-16 items-center justify-center rounded-full border border-[rgba(104,150,220,0.3)] bg-[rgba(104,150,220,0.08)]">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="h-8 w-8 text-[var(--accent)]">
             <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
           </svg>
@@ -154,7 +154,7 @@ export default function ContactForm() {
   }
 
   const inputBase =
-    "w-full rounded-lg border border-[var(--border)] bg-[var(--surface-high)] px-4 py-3 text-[0.9rem] text-[var(--text-primary)] placeholder:text-[var(--text-muted)] transition duration-200 focus:outline-none focus:border-[rgba(199,162,58,0.5)] focus:ring-1 focus:ring-[rgba(199,162,58,0.25)]";
+    "w-full rounded-lg border border-[var(--border)] bg-[var(--surface-high)] px-4 py-3 text-[0.9rem] text-[var(--text-primary)] placeholder:text-[var(--text-muted)] transition duration-200 focus:outline-none focus:border-[rgba(104,150,220,0.5)] focus:ring-1 focus:ring-[rgba(104,150,220,0.25)]";
   const labelBase =
     "mb-1.5 block text-[0.72rem] font-semibold uppercase tracking-[0.14em] text-[var(--text-muted)]";
 
@@ -176,7 +176,7 @@ export default function ContactForm() {
         {errorMsg && (
           <p
             role="alert"
-            className="rounded-lg border border-[rgba(199,90,58,0.4)] bg-[rgba(199,90,58,0.08)] px-4 py-3 text-[0.85rem] text-[var(--accent-copper)]"
+            className="rounded-lg border border-[rgba(104,150,220,0.4)] bg-[rgba(104,150,220,0.08)] px-4 py-3 text-[0.85rem] text-[var(--accent-copper)]"
           >
             {errorMsg}
           </p>
@@ -294,7 +294,7 @@ export default function ContactForm() {
           <button
             type="submit"
             disabled={submitting}
-            className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-gold-gradient px-6 py-3.5 text-[0.9rem] font-bold text-[var(--bg)] transition duration-300 ease-out hover:scale-[1.02] hover:shadow-[0_0_22px_rgba(199,162,58,0.35)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)] disabled:opacity-60 disabled:cursor-not-allowed sm:w-auto sm:px-10"
+            className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-gold-gradient px-6 py-3.5 text-[0.9rem] font-bold text-[var(--bg)] transition duration-300 ease-out hover:scale-[1.02] hover:shadow-[0_0_22px_rgba(104,150,220,0.35)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)] disabled:opacity-60 disabled:cursor-not-allowed sm:w-auto sm:px-10"
           >
             {submitting ? "Sending..." : "Send Message →"}
           </button>

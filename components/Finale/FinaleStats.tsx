@@ -52,7 +52,7 @@ export default function FinaleStats({ reducedMotion }: FinaleStatsProps) {
               fontFamily: "var(--font-fraunces, serif)",
               fontSize: "clamp(1.4rem, 2.6vw, 2.1rem)",
               fontWeight: 600,
-              color: "#D4A574",
+              color: "#8BAFE4",
               lineHeight: 1.1,
               marginBottom: "0.35rem",
             }}

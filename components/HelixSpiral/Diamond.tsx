@@ -64,7 +64,7 @@ const Diamond = forwardRef<DiamondHandle, DiamondProps>(
 
         <pointLight
           ref={lightRef}
-          color="#C7A23A"
+          color="#6896DC"
           intensity={0.4}
           distance={6}
           position={[0, 0, 1]}

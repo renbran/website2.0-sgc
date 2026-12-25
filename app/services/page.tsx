@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/services" },
   robots: { index: true, follow: true },
   keywords: [
-    "SGC Tech AI services",
+    "Tachimao services",
     "Odoo services UAE",
     "AI finance services Dubai",
     "UAE corporate tax compliance service",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     "finance operations audit UAE",
   ],
   openGraph: {
-    title: "Services — SGC Tech AI",
+    title: "Services — Tachimao",
     description: DESCRIPTION,
     url: "https://sgctech.ai/services",
     type: "website",
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Services — SGC Tech AI",
+    title: "Services — Tachimao",
     description: DESCRIPTION,
     images: ["/opengraph-image"],
   },

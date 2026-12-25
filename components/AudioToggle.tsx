@@ -76,7 +76,7 @@ export default function AudioToggle() {
       onClick={() => void onToggle()}
       aria-label={isPlaying ? "Pause ambient soundtrack" : "Play ambient soundtrack"}
       aria-pressed={isPlaying}
-      className={`flex h-10 w-10 items-center justify-center rounded-full border border-[rgba(199,162,58,0.3)] bg-[rgba(8,11,17,0.45)] text-[var(--sgc-cyan)] transition duration-300 ease-out hover:scale-105 hover:border-[var(--sgc-cyan)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--sgc-cyan)] ${
+      className={`flex h-10 w-10 items-center justify-center rounded-full border border-[rgba(104,150,220,0.3)] bg-[rgba(7,18,41,0.45)] text-[var(--sgc-cyan)] transition duration-300 ease-out hover:scale-105 hover:border-[var(--sgc-cyan)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--sgc-cyan)] ${
         isPlaying && !shouldReduceMotion ? "sgc-audio-pulse" : ""
       }`}
     >
@@ -84,9 +84,9 @@ export default function AudioToggle() {
           matching the old transition) so the library stays out of the bundle. */}
       <style>{`
         @keyframes sgc-audio-pulse {
-          0%   { transform: scale(1);   box-shadow: 0 0 0 rgba(199,162,58,0); }
-          50%  { transform: scale(1.06); box-shadow: 0 0 22px rgba(199,162,58,0.42); }
-          100% { transform: scale(1);   box-shadow: 0 0 0 rgba(199,162,58,0); }
+          0%   { transform: scale(1);   box-shadow: 0 0 0 rgba(104,150,220,0); }
+          50%  { transform: scale(1.06); box-shadow: 0 0 22px rgba(104,150,220,0.42); }
+          100% { transform: scale(1);   box-shadow: 0 0 0 rgba(104,150,220,0); }
         }
         .sgc-audio-pulse { animation: sgc-audio-pulse 2s ease-in-out infinite; }
       `}</style>

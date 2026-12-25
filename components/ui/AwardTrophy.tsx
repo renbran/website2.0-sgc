@@ -17,7 +17,7 @@ import { useId } from "react";
  *     Date (bold)
  *
  * SVG paths extracted from eiger src/components/ui/award.tsx.
- * viewBox: 0 0 892.77 688.08, gradient: #F5D98A → #E8C36A → #C9A14A.
+ * viewBox: 0 0 892.77 688.08, gradient: #AABBD5 → #8BAFE4 → #76A0DF.
  */
 
 type CnArg = string | number | null | undefined | false;
@@ -30,7 +30,7 @@ function cn(...args: CnArg[]): string {
 
 // Brand gold ramp + neutral steel tones — no generic Tailwind amber/gray/yellow/slate.
 const levelColors: Record<string, string> = {
-  bronze: "from-[var(--antique-bronze)] to-[#6B5015]",
+  bronze: "from-[var(--antique-bronze)] to-[#194585]",
   silver: "from-[var(--text-secondary)] to-[var(--text-muted)]",
   gold: "from-[var(--champagne)] to-[var(--refined-gold)]",
   platinum: "from-[var(--text-primary)] to-[var(--text-secondary)]",
@@ -99,9 +99,9 @@ export function AwardTrophy({
       >
         <defs>
           <linearGradient id={gradientId} x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stopColor="#EFDBA0" />
-            <stop offset="50%" stopColor="#C7A23A" />
-            <stop offset="100%" stopColor="#8A6A1E" />
+            <stop offset="0%" stopColor="#B5C4DA" />
+            <stop offset="50%" stopColor="#6896DC" />
+            <stop offset="100%" stopColor="#2056A7" />
           </linearGradient>
         </defs>
         <path fill={`url(#${gradientId})`} d={RIGHT_BRANCH} />

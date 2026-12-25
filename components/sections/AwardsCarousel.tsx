@@ -89,7 +89,7 @@ export default function AwardsCarousel() {
         layout="lumiere"
         background="dark"
         pullQuote="Every claim is verifiable because every engagement was real — no borrowed logos, no purchased awards."
-        pullQuoteAttribution="SGC Tech AI · Track Record"
+        pullQuoteAttribution="Tachimao · Track Record"
         ctaText="Discover the story"
         ctaHref="#contact"
       >

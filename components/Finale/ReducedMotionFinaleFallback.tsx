@@ -9,11 +9,11 @@ export default function ReducedMotionFinaleFallback() {
   return (
     <section
       id="finale"
-      aria-label="The SGC journey, summarized"
+      aria-label="The Tachimao journey, summarized"
       style={{
         position: "relative",
         minHeight: "100dvh",
-        background: "#080B11",
+        background: "#071229",
         display: "flex",
         flexDirection: "column",
         justifyContent: "center",
@@ -21,13 +21,13 @@ export default function ReducedMotionFinaleFallback() {
         overflow: "hidden",
       }}
     >
-      <h2 className="sr-only">The SGC journey, summarized</h2>
+      <h2 className="sr-only">The Tachimao journey, summarized</h2>
       <div style={{ maxWidth: "46rem", margin: "0 auto", width: "100%" }}>
         {FINALE_CAPTIONS.map((caption) => (
           <div
             key={caption.eyebrow}
             style={{
-              borderLeft: "2px solid rgba(199,162,58,0.4)",
+              borderLeft: "2px solid rgba(104,150,220,0.4)",
               paddingLeft: "1.5rem",
               marginBottom: "2.5rem",
             }}
@@ -37,7 +37,7 @@ export default function ReducedMotionFinaleFallback() {
                 fontFamily: "var(--font-mono, monospace)",
                 fontSize: "0.65rem",
                 letterSpacing: "0.22em",
-                color: "rgba(199,162,58,0.75)",
+                color: "rgba(104,150,220,0.75)",
                 marginBottom: "0.5rem",
               }}
             >
@@ -48,7 +48,7 @@ export default function ReducedMotionFinaleFallback() {
                 fontFamily: "var(--font-fraunces, serif)",
                 fontSize: "clamp(1.3rem, 2.4vw, 1.8rem)",
                 fontWeight: 600,
-                color: "#F4F1EA",
+                color: "#EAEEF4",
                 marginBottom: "0.4rem",
                 lineHeight: 1.2,
               }}

@@ -1,26 +1,26 @@
 :root {
-  /* SGC Tech AI Design Tokens — institutional luxury: vault ink + gold */
+  /* Tachimao Design Tokens — institutional luxury: vault ink + gold */
 
   /* Foundation (~80% of UI) */
-  --vault-ink: #080B11;
-  --graphite-navy: #10161F;
-  --slate-steel: #1A2230;
-  --bronze-hairline: #3A3220;
-  --bg: #080B11;
-  --surface: #10161F;
-  --surface-high: #1A2230;
-  --border: #3A3220;
+  --vault-ink: #071229;
+  --graphite-navy: #0C1B3A;
+  --slate-steel: #15294F;
+  --bronze-hairline: #2B3F63;
+  --bg: #071229;
+  --surface: #0C1B3A;
+  --surface-high: #15294F;
+  --border: #2B3F63;
 
   /* Gold system (~15% — apply as gradient; flat refined-gold only for tiny marks) */
-  --champagne: #EFDBA0;
-  --refined-gold: #C7A23A;
-  --antique-bronze: #8A6A1E;
-  --gold-gradient: linear-gradient(180deg, #EFDBA0 0%, #C7A23A 50%, #8A6A1E 100%);
-  --accent: #C7A23A;
-  --accent-soft: rgba(199, 162, 58, 0.13);
+  --champagne: #B5C4DA;
+  --refined-gold: #6896DC;
+  --antique-bronze: #2056A7;
+  --gold-gradient: linear-gradient(180deg, #B5C4DA 0%, #6896DC 50%, #2056A7 100%);
+  --accent: #6896DC;
+  --accent-soft: rgba(104, 150, 220, 0.13);
 
   /* Text (never pure white) */
-  --text-primary: #F4F1E8;
+  --text-primary: #E8EDF4;
   --text-secondary: #A7AAB0;
   --text-muted: #7A7F88;
 
@@ -28,42 +28,42 @@
   --accent-teal: #3E96B3;
   --accent-cool: #3E96B3;
   --accent-sage: #6FA877;
-  --accent-copper: #B57A44;
+  --accent-copper: #6192DA;
 
   /* Helix material (now gold) */
-  --helix-glow: #C7A23A;
+  --helix-glow: #6896DC;
 
   /* Translucent accent tokens — used by section borders, hover glows, and
      decorative rings. Components must key off these instead of hardcoding
-     rgba(199, 162, 58, …) so the theme toggle actually applies. Each rung
+     rgba(104, 150, 220, …) so the theme toggle actually applies. Each rung
      is paired in :root[data-theme="light"] below for the bronze variant. */
-  --accent-faint:   rgba(199, 162, 58, 0.06);
-  --accent-soft-2:  rgba(199, 162, 58, 0.13); /* already exists as --accent-soft */
-  --accent-border:  rgba(199, 162, 58, 0.22);
-  --accent-strong:  rgba(199, 162, 58, 0.35);
-  --accent-glow:    rgba(199, 162, 58, 0.55);
-  --accent-bright:  rgba(199, 162, 58, 0.85);
+  --accent-faint:   rgba(104, 150, 220, 0.06);
+  --accent-soft-2:  rgba(104, 150, 220, 0.13); /* already exists as --accent-soft */
+  --accent-border:  rgba(104, 150, 220, 0.22);
+  --accent-strong:  rgba(104, 150, 220, 0.35);
+  --accent-glow:    rgba(104, 150, 220, 0.55);
+  --accent-bright:  rgba(104, 150, 220, 0.85);
 
   /* Translucent foundation tokens — replaces rgba(255,255,255,…) hairlines
-     and rgba(8,11,17,…) alpha overlays. Inverts under :root[data-theme=light]. */
+     and rgba(7,18,41,…) alpha overlays. Inverts under :root[data-theme=light]. */
   --hairline-faint: rgba(255, 255, 255, 0.06);
   --hairline-soft:  rgba(255, 255, 255, 0.10);
-  --surface-glass:  rgba(8, 11, 17, 0.55);
+  --surface-glass:  rgba(7, 18, 41, 0.55);
 
   /* Legacy aliases — remapped from the old cyan brand era onto the new palette */
-  --sgc-gradient-bg: #080B11;
-  --sgc-text-primary: #F4F1E8;
-  --sgc-text-muted: rgba(244, 241, 232, 0.6);
-  --sgc-black: #080B11;                 /* was near-black → vault-ink */
-  --sgc-cyan: #C7A23A;                  /* old cyan accent → refined-gold */
+  --sgc-gradient-bg: #071229;
+  --sgc-text-primary: #E8EDF4;
+  --sgc-text-muted: rgba(232, 237, 244, 0.6);
+  --sgc-black: #071229;                 /* was near-black → vault-ink */
+  --sgc-cyan: #6896DC;                  /* old cyan accent → refined-gold */
   --sgc-gradient-brand: var(--gold-gradient);
-  --sgc-glow-cyan: 0 0 22px rgba(199, 162, 58, 0.35);
+  --sgc-glow-cyan: 0 0 22px rgba(104, 150, 220, 0.35);
 
   /* Lumière editorial page — cream magazine surface (consistent across themes) */
-  --sgc-cream: #F4EFE0;
+  --sgc-cream: #E3E9F1;
   --sgc-cream-text: #0E121B;
   --sgc-cream-muted: #5B6474;
-  --sgc-cream-border: rgba(138, 106, 30, 0.22);
+  --sgc-cream-border: rgba(32, 86, 167, 0.22);
 }
 
 /* ── Light theme — ivory/cream surface, navy text, antique-bronze accent ──
@@ -75,44 +75,44 @@
    scenes (Helix/Shield) read raw hex directly, never these vars, so they are
    unaffected by the toggle regardless. */
 :root[data-theme="light"] {
-  --bg: #FAF6EC;
+  --bg: #EFF2F7;
   --surface: #FFFFFF;
-  --surface-high: #F3EEE1;
-  --border: rgba(138, 106, 30, 0.18);
+  --surface-high: #E3E9F1;
+  --border: rgba(32, 86, 167, 0.18);
 
   /* Accent moves to the darker antique-bronze rung of the same gold ramp —
-     refined-gold (#C7A23A) only hits ~2.4:1 on cream, antique-bronze hits
+     refined-gold (#6896DC) only hits ~2.4:1 on cream, antique-bronze hits
      ~5:1, clearing WCAG AA for heading/sub-heading text. */
-  --accent: #8A6A1E;
-  --accent-soft: rgba(138, 106, 30, 0.10);
-  --gold-gradient: linear-gradient(180deg, #C7A23A 0%, #8A6A1E 55%, #6B5015 100%);
+  --accent: #2056A7;
+  --accent-soft: rgba(32, 86, 167, 0.10);
+  --gold-gradient: linear-gradient(180deg, #6896DC 0%, #2056A7 55%, #194585 100%);
 
-  --text-primary: #10161F;
+  --text-primary: #0C1B3A;
   --text-secondary: #3D4658;
   --text-muted: #5B6474;
 
-  --sgc-gradient-bg: #FAF6EC;
-  --sgc-text-primary: #10161F;
-  --sgc-text-muted: rgba(16, 22, 31, 0.6);
+  --sgc-gradient-bg: #EFF2F7;
+  --sgc-text-primary: #0C1B3A;
+  --sgc-text-muted: rgba(12, 27, 58, 0.6);
 
   /* Lumière editorial page — slightly warmer cream in light theme */
-  --sgc-cream: #FAF6EC;
+  --sgc-cream: #EFF2F7;
   --sgc-cream-text: #0E121B;
   --sgc-cream-muted: #5B6474;
-  --sgc-cream-border: rgba(138, 106, 30, 0.22);
+  --sgc-cream-border: rgba(32, 86, 167, 0.22);
 
   /* Bronze translucent rungs (mirror the gold tokens above for light theme,
      where the accent flips to antique-bronze for WCAG AA contrast on cream). */
-  --accent-faint:   rgba(138, 106, 30, 0.05);
-  --accent-soft-2:  rgba(138, 106, 30, 0.10);
-  --accent-border:  rgba(138, 106, 30, 0.18);
-  --accent-strong:  rgba(138, 106, 30, 0.32);
-  --accent-glow:    rgba(138, 106, 30, 0.50);
-  --accent-bright:  rgba(138, 106, 30, 0.80);
+  --accent-faint:   rgba(32, 86, 167, 0.05);
+  --accent-soft-2:  rgba(32, 86, 167, 0.10);
+  --accent-border:  rgba(32, 86, 167, 0.18);
+  --accent-strong:  rgba(32, 86, 167, 0.32);
+  --accent-glow:    rgba(32, 86, 167, 0.50);
+  --accent-bright:  rgba(32, 86, 167, 0.80);
 
   /* Light theme inverts the dark-on-dark hairlines and overlays. */
-  --hairline-faint: rgba(138, 106, 30, 0.10);
-  --hairline-soft:  rgba(138, 106, 30, 0.18);
+  --hairline-faint: rgba(32, 86, 167, 0.10);
+  --hairline-soft:  rgba(32, 86, 167, 0.18);
   --surface-glass:  rgba(255, 255, 255, 0.55);
 }
 
@@ -123,7 +123,7 @@
 }
 
 .overlay-text-shadow {
-  text-shadow: 0 2px 18px rgba(8, 11, 17, 0.65);
+  text-shadow: 0 2px 18px rgba(7, 18, 41, 0.65);
 }
 
 .hide-scrollbar::-webkit-scrollbar {

@@ -6,7 +6,7 @@ import AccountingSubscribeForm from "@/components/accounting/AccountingSubscribe
 import { packageByCode } from "@/content/accounting-packages";
 
 export const metadata: Metadata = {
-  title: "Start your accounting package — SGC Tech AI",
+  title: "Start your accounting package — Tachimao",
   description: "Choose your package, sign your Order Form and pay. Your accounting portal opens as soon as payment clears.",
   alternates: { canonical: "/accounting/subscribe" },
   robots: { index: false, follow: true },

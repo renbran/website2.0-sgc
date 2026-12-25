@@ -5,19 +5,19 @@ import SectionEyebrow from "@/components/ui/SectionEyebrow";
 import SubscribeForm from "@/components/layer3/SubscribeForm";
 
 export const metadata: Metadata = {
-  title: "Start your 14-day free trial — SGC Tech AI",
+  title: "Start your 14-day free trial — Tachimao",
   description: "Register your company, choose your workspace address and start 14 days free — nothing is charged today.",
   alternates: { canonical: "/subscribe" },
   robots: { index: false, follow: true },
   openGraph: {
-    title: "Start your 14-day free trial — SGC Tech AI",
+    title: "Start your 14-day free trial — Tachimao",
     description: "Register your company, choose your workspace address and start 14 days free — nothing is charged today.",
     url: "/subscribe",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Start your subscription — SGC Tech AI",
+    title: "Start your subscription — Tachimao",
     description: "Register your company and choose your workspace address.",
   },
 };

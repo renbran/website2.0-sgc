@@ -25,9 +25,9 @@ function metricValue(v: unknown): string {
 }
 
 export function GET() {
-  const body = `# SGC Tech AI — Full Context
+  const body = `# Tachimao — Full Context
 
-> ${ORG.legalName}, trading as SGC Tech AI. A ${ORG.licensingAuthority}-licensed
+> ${ORG.legalName}, trading as Tachimao, formerly SGC Tech AI. A ${ORG.licensingAuthority}-licensed
 > (trade license ${ORG.licenseNumber}) Odoo ERP and AI automation implementation
 > firm based in Dubai, United Arab Emirates. Practitioner-led by CPAs and CIAs.
 

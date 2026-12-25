@@ -6,7 +6,7 @@ import GlassCard from "@/components/ui/GlassCard";
 import { ONBOARDING_FEE, PACKAGES, VAT_PERCENT, aed, packageByCode, type PackageCode } from "@/content/accounting-packages";
 
 const inputBase =
-  "w-full rounded-lg border border-[var(--border)] bg-[var(--surface-high)] px-4 py-3 text-[0.9rem] text-[var(--text-primary)] placeholder:text-[var(--text-muted)] transition duration-200 focus:outline-none focus:border-[rgba(199,162,58,0.5)] focus:ring-1 focus:ring-[rgba(199,162,58,0.25)]";
+  "w-full rounded-lg border border-[var(--border)] bg-[var(--surface-high)] px-4 py-3 text-[0.9rem] text-[var(--text-primary)] placeholder:text-[var(--text-muted)] transition duration-200 focus:outline-none focus:border-[rgba(104,150,220,0.5)] focus:ring-1 focus:ring-[rgba(104,150,220,0.25)]";
 const labelBase = "mb-1.5 block text-[0.72rem] font-semibold uppercase tracking-[0.14em] text-[var(--text-muted)]";
 
 const EMIRATES: [string, string][] = [
@@ -105,7 +105,7 @@ export default function AccountingSubscribeForm({
         {error && (
           <p
             role="alert"
-            className="rounded-lg border border-[rgba(199,90,58,0.4)] bg-[rgba(199,90,58,0.08)] px-4 py-3 text-[0.85rem] text-[var(--accent-copper)]"
+            className="rounded-lg border border-[rgba(104,150,220,0.4)] bg-[rgba(104,150,220,0.08)] px-4 py-3 text-[0.85rem] text-[var(--accent-copper)]"
           >
             {error}
           </p>
@@ -285,7 +285,7 @@ export default function AccountingSubscribeForm({
           <button
             type="submit"
             disabled={submitting}
-            className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-gold-gradient px-6 py-3.5 text-[0.9rem] font-bold text-[var(--bg)] transition duration-300 ease-out hover:shadow-[0_0_22px_rgba(199,162,58,0.35)] disabled:opacity-60"
+            className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-gold-gradient px-6 py-3.5 text-[0.9rem] font-bold text-[var(--bg)] transition duration-300 ease-out hover:shadow-[0_0_22px_rgba(104,150,220,0.35)] disabled:opacity-60"
           >
             {submitting ? "Preparing your Order Form…" : "Continue to Order Form and payment"}
           </button>

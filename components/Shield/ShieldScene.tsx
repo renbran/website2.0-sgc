@@ -245,7 +245,7 @@ export default function ShieldScene({ scrollProgressRef, reducedMotion, viewport
     <>
       <ambientLight intensity={0.4} />
       {/* warm key light (top‑front) — gives the gold bevels their glint */}
-      <directionalLight position={[3, 6, 8]} intensity={1.0} color="#FFF1DA" />
+      <directionalLight position={[3, 6, 8]} intensity={1.0} color="#E6EBF3" />
       {/* gold rim light from behind — edge separation */}
       <directionalLight position={[-4, 2, -6]} intensity={0.6} color={GOLD} />
       {/* cool fill so the navy glass keeps depth on the shadow side */}
@@ -310,7 +310,7 @@ export default function ShieldScene({ scrollProgressRef, reducedMotion, viewport
               border: `1px solid ${GOLD}77`,
               borderRadius: "4px",
               padding: "1rem 1.15rem 1.1rem",
-              background: "rgba(8, 11, 17, 0.94)",
+              background: "rgba(7, 18, 41, 0.94)",
               backdropFilter: "blur(14px)",
               boxShadow: `0 0 28px ${GOLD}2e, inset 0 1px 0 ${GOLD}2e`,
             }}
@@ -324,7 +324,7 @@ export default function ShieldScene({ scrollProgressRef, reducedMotion, viewport
               borderBottom: `9px solid ${GOLD}`,
             }} />
             <p ref={bandBadgeRef} style={{ fontFamily: "var(--font-mono,'JetBrains Mono',monospace)", fontSize: "0.66rem", fontWeight: 700, letterSpacing: "0.22em", color: GOLD, marginBottom: "0.45rem" }} />
-            <p ref={bandTitleRef} style={{ fontFamily: "var(--font-fraunces,Georgia,serif)", fontSize: "1.28rem", fontWeight: 600, color: "#F8F5EE", lineHeight: 1.28, marginBottom: "0.4rem", minHeight: "1.28em" }} />
+            <p ref={bandTitleRef} style={{ fontFamily: "var(--font-fraunces,Georgia,serif)", fontSize: "1.28rem", fontWeight: 600, color: "#EFF2F7", lineHeight: 1.28, marginBottom: "0.4rem", minHeight: "1.28em" }} />
             <p ref={bandBodyRef} style={{ fontFamily: "var(--font-inter,sans-serif)", fontSize: "0.86rem", color: "#A7AAB0", lineHeight: 1.55, minHeight: "2.3em" }} />
           </div>
         </Html>

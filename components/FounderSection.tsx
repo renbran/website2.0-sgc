@@ -38,7 +38,7 @@ const founders = [
     credentialsGold: false,
     domains: ["Real Estate", "Petrochemicals", "Healthcare", "International Groups", "UAE Mid-Market"],
     message:
-      "I own the financial strategy, decision-making, and compliance at SGC — the CFO-level judgment that keeps clients protected and in control. Across 15+ years in senior finance seats I've seen what quietly breaks businesses, and I bring the partnerships and advisory depth that turn good intentions into sound decisions.",
+      "I own the financial strategy, decision-making, and compliance at Tachimao — the CFO-level judgment that keeps clients protected and in control. Across 15+ years in senior finance seats I've seen what quietly breaks businesses, and I bring the partnerships and advisory depth that turn good intentions into sound decisions.",
     quote: "Compliance isn't paperwork. It's the difference between a business that lasts and one that gets blindsided.",
   },
   {
@@ -77,7 +77,7 @@ export default function FounderSection() {
         layout="lumiere"
         background="dark"
         pullQuote="Two founders, one firm — finance strategy and the system that delivers it. Because we both speak finance, nothing is lost between advice and execution."
-        pullQuoteAttribution="SGC Tech AI · Founders"
+        pullQuoteAttribution="Tachimao · Founders"
         ctaText="Discover the story"
         ctaHref="#contact"
       >

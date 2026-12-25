@@ -271,7 +271,7 @@ export default function ShieldSection() {
           height: "calc(100dvh - 5.5rem)",
           width: "100%",
           overflow: "hidden",
-          backgroundColor: "#080B11",
+          backgroundColor: "#071229",
           opacity: (reducedMotion || entranceVisible) ? 1 : 0,
           transform: (reducedMotion || entranceVisible) ? "scale(1)" : "scale(0.94)",
           transition: reducedMotion ? undefined : "opacity 0.7s ease-out, transform 0.7s ease-out",
@@ -294,7 +294,7 @@ export default function ShieldSection() {
             playsInline
             loop={false}
             preload="metadata"
-            src="/shield/Cinematic 3D animation of a blank heraldic shield_2.mp4"
+            src="/shield/shield-blue.mp4"
             style={{
               position: "absolute",
               inset: 0,
@@ -340,7 +340,7 @@ export default function ShieldSection() {
             pointerEvents: "none",
             zIndex: 2,
             background:
-              "radial-gradient(ellipse 70% 70% at 50% 50%, transparent 45%, rgba(8,11,17,0.7) 100%)",
+              "radial-gradient(ellipse 70% 70% at 50% 50%, transparent 45%, rgba(7,18,41,0.7) 100%)",
           }}
         />
 

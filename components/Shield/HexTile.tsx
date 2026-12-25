@@ -246,7 +246,7 @@ export default function HexTile({
         <meshStandardMaterial
           ref={innerMatRef}
           attach="material-0"
-          color="#0A1A2E"
+          color="#0A1D42"
           emissive="#1E4A6E"
           emissiveIntensity={0.1}
           metalness={0.3}
@@ -329,7 +329,7 @@ export default function HexTile({
           </bufferGeometry>
           <pointsMaterial
             ref={burstMatRef}
-            color="#FFE9A8"
+            color="#C5D1E2"
             size={0.09}
             transparent
             opacity={0}

@@ -3,13 +3,13 @@ import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 
 export const alt =
-  "SGC Tech AI — Practitioner-Led Odoo & AI for UAE Mid-Market";
+  "Tachimao — Practitioner-Led Odoo & AI for UAE Mid-Market";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
 export default async function OpengraphImage() {
   const logoData = await readFile(
-    join(process.cwd(), "public", "sgc-logo.png")
+    join(process.cwd(), "public", "tachimao-logo-light.png")
   );
   const logoSrc = `data:image/png;base64,${logoData.toString("base64")}`;
 
@@ -24,7 +24,7 @@ export default async function OpengraphImage() {
           alignItems: "center",
           justifyContent: "center",
           background:
-            "linear-gradient(160deg, #0B0F14 0%, #101720 60%, #0B0F14 100%)",
+            "linear-gradient(160deg, #081630 0%, #101720 60%, #081630 100%)",
           padding: "80px",
         }}
       >
@@ -51,17 +51,17 @@ export default async function OpengraphImage() {
           style={{
             fontSize: 84,
             fontWeight: 700,
-            color: "#D4A574",
+            color: "#8BAFE4",
             textAlign: "center",
             lineHeight: 1.1,
           }}
         >
-          SGC Tech AI
+          Tachimao
         </div>
         <div
           style={{
             fontSize: 36,
-            color: "#F4F1EA",
+            color: "#EAEEF4",
             textAlign: "center",
             marginTop: 32,
             maxWidth: 900,
@@ -74,14 +74,14 @@ export default async function OpengraphImage() {
           style={{
             width: 220,
             height: 2,
-            background: "#D4A574",
+            background: "#8BAFE4",
             marginTop: 48,
           }}
         />
         <div
           style={{
             fontSize: 24,
-            color: "#F4F1EA",
+            color: "#EAEEF4",
             opacity: 0.7,
             marginTop: 32,
           }}

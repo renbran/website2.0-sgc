@@ -7,7 +7,7 @@ export interface DiamondBinding {
 // SectionOne–Seven were removed (Phase 1 collapse), so the per-diamond anchors
 // no longer exist. All diamonds now funnel to the quantified Problem section.
 export const DIAMOND_BINDINGS: DiamondBinding[] = [
-  { index: 0, image: "sgc-logo-beacon.png", targetSection: "#problem" },
+  { index: 0, image: "tachimao-beacon.png", targetSection: "#problem" },
   { index: 1, image: "excel.png",           targetSection: "#problem" },
   { index: 2, image: "manual.png",          targetSection: "#problem" },
   { index: 3, image: "6pm.png",             targetSection: "#problem" },

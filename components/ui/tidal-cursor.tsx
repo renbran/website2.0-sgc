@@ -27,8 +27,8 @@
  *   - Wave ring grows on hover over hoverSelectors, ripples on click.
  *
  * Brand tuning: "champagne" preset uses brand palette hexes
- * (#F5E6C8 / #E8C45A / #C7A23A / #B8924D) to match the rest of the
- * SGC Tech AI site; remaining presets use the spec's exact hexes.
+ * (#D3DCEA / #8BAFE4 / #6896DC / #6B98DC) to match the rest of the
+ * Tachimao site; remaining presets use the spec's exact hexes.
  * Explicit color props always take precedence over the preset.
  */
 
@@ -57,29 +57,29 @@ export interface TidalCursorProps {
 const PRESETS: Record<GoldTone, Pick<TidalCursorProps, "highlightColor" | "midColor" | "warmColor" | "edgeColor">> = {
   // Brand-tuned: matches existing site palette
   champagne: {
-    highlightColor: "#F5E6C8",
-    midColor: "#E8C45A",
-    warmColor: "#C7A23A",
-    edgeColor: "#B8924D",
+    highlightColor: "#D3DCEA",
+    midColor: "#8BAFE4",
+    warmColor: "#6896DC",
+    edgeColor: "#6B98DC",
   },
   // Spec defaults
   classic: {
-    highlightColor: "#F5E6C8",
-    midColor: "#D4AF37",
-    warmColor: "#A67C52",
-    edgeColor: "#8B6914",
+    highlightColor: "#D3DCEA",
+    midColor: "#709CDD",
+    warmColor: "#6091DA",
+    edgeColor: "#1E529F",
   },
   roseGold: {
-    highlightColor: "#FFE4D6",
+    highlightColor: "#E4E9F1",
     midColor: "#E0BFB8",
     warmColor: "#B76E79",
     edgeColor: "#7B4B5A",
   },
   bronze: {
-    highlightColor: "#E8C9A0",
-    midColor: "#B0823D",
-    warmColor: "#7B5429",
-    edgeColor: "#3C2A1A",
+    highlightColor: "#B0C0D8",
+    midColor: "#588BD8",
+    warmColor: "#1F54A3",
+    edgeColor: "#133262",
   },
 };
 
@@ -271,7 +271,7 @@ export default function TidalCursor(props: TidalCursorProps) {
   const gradientBg = `linear-gradient(135deg, ${palette.highlight} 0%, ${palette.mid} 45%, ${palette.warm} 100%)`;
   const ringBg = `radial-gradient(circle, ${palette.mid}55 0%, ${palette.warm}22 60%, transparent 100%)`;
   const specular = `radial-gradient(circle at 30% 30%, ${palette.highlight} 0%, ${palette.mid} 60%, transparent 100%)`;
-  const glow = `${12 * glowIntensity}px ${12 * glowIntensity}px ${24 * glowIntensity}px rgba(232,196,90,${0.55 * glowIntensity}), 0 0 ${48 * glowIntensity}px rgba(212,165,116,${0.4 * glowIntensity})`;
+  const glow = `${12 * glowIntensity}px ${12 * glowIntensity}px ${24 * glowIntensity}px rgba(139,175,228,${0.55 * glowIntensity}), 0 0 ${48 * glowIntensity}px rgba(139,175,228,${0.4 * glowIntensity})`;
 
   return (
     <div
@@ -294,7 +294,7 @@ export default function TidalCursor(props: TidalCursorProps) {
           height: ringSize,
           borderRadius: "50%",
           background: ringBg,
-          border: `1px solid rgba(212,165,116,${0.5 * glowIntensity})`,
+          border: `1px solid rgba(139,175,228,${0.5 * glowIntensity})`,
           boxShadow: glow,
           willChange: "transform",
           transition: "transform 200ms cubic-bezier(0.22, 1, 0.36, 1)",
@@ -316,7 +316,7 @@ export default function TidalCursor(props: TidalCursorProps) {
             height: dotSize,
             borderRadius: "50%",
             background: gradientBg,
-            boxShadow: `0 0 ${8 * glowIntensity}px rgba(232,196,90,${0.5 * glowIntensity})`,
+            boxShadow: `0 0 ${8 * glowIntensity}px rgba(139,175,228,${0.5 * glowIntensity})`,
             willChange: "transform, opacity",
             opacity: 0,
             pointerEvents: "none",

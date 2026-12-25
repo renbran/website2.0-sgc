@@ -49,7 +49,7 @@ export default function FinaleCaption({ activeIndex, reducedMotion, hideOnMobile
               fontFamily: "var(--font-mono, monospace)",
               fontSize: "0.68rem",
               letterSpacing: "0.22em",
-              color: "rgba(199,162,58,0.75)",
+              color: "rgba(104,150,220,0.75)",
               marginBottom: "0.9rem",
             }}
           >
@@ -61,7 +61,7 @@ export default function FinaleCaption({ activeIndex, reducedMotion, hideOnMobile
               fontSize: "clamp(1.6rem, 3.2vw, 2.6rem)",
               fontWeight: 600,
               lineHeight: 1.15,
-              color: "#F4F1EA",
+              color: "#EAEEF4",
               marginBottom: "0.8rem",
             }}
           >

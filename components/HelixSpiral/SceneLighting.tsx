@@ -7,11 +7,11 @@ export default function SceneLighting() {
 
   return (
     <>
-      <ambientLight color="#1A1510" intensity={1.8} />
-      <directionalLight color="#F4ECD8" intensity={0.45} position={[0, 10, 5]} />
+      <ambientLight color="#0C1F3D" intensity={1.8} />
+      <directionalLight color="#DEE4EE" intensity={0.45} position={[0, 10, 5]} />
       {activeDiamondId && (
         <spotLight
-          color="#fffae5"
+          color="#EEF1F6"
           intensity={2}
           angle={0.3}
           penumbra={0.5}
@@ -19,8 +19,8 @@ export default function SceneLighting() {
           distance={10}
         />
       )}
-      <pointLight color="#EFDBA0" intensity={1.2} position={[-7, 0, 2]} distance={16} />
-      <pointLight color="#B57A44" intensity={0.6} position={[7, 0, 2]} distance={16} />
+      <pointLight color="#B5C4DA" intensity={1.2} position={[-7, 0, 2]} distance={16} />
+      <pointLight color="#6192DA" intensity={0.6} position={[7, 0, 2]} distance={16} />
     </>
   );
 }

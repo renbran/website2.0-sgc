@@ -129,7 +129,7 @@ export default function ReducedMotionFallback() {
     <section
       style={{
         minHeight: "100dvh",
-        background: "#080B11",
+        background: "#071229",
         position: "relative",
         overflow: "hidden",
       }}
@@ -168,7 +168,7 @@ export default function ReducedMotionFallback() {
             position: "absolute",
             inset: 0,
             background:
-              "radial-gradient(ellipse 70% 70% at 50% 40%, rgba(199,162,58,0.14) 0%, transparent 65%)",
+              "radial-gradient(ellipse 70% 70% at 50% 40%, rgba(104,150,220,0.14) 0%, transparent 65%)",
             pointerEvents: "none",
           }}
         />
@@ -180,7 +180,7 @@ export default function ReducedMotionFallback() {
           style={{
             position: "absolute",
             inset: 0,
-            background: "linear-gradient(180deg, transparent 40%, #080B11 94%)",
+            background: "linear-gradient(180deg, transparent 40%, #071229 94%)",
             pointerEvents: "none",
           }}
         />
@@ -202,7 +202,7 @@ export default function ReducedMotionFallback() {
             style={{
               fontFamily: "var(--font-fraunces, serif)",
               fontSize: "clamp(1.4rem, 3.5vw, 2.25rem)",
-              color: "#F4F1E8",
+              color: "#E8EDF4",
               fontWeight: 600,
               marginBottom: "0.5rem",
               lineHeight: 1.2,
@@ -216,7 +216,7 @@ export default function ReducedMotionFallback() {
               fontFamily: "monospace",
               fontSize: "0.72rem",
               letterSpacing: "0.12em",
-              color: "#C7A23A",
+              color: "#6896DC",
             }}
           >
             PRACTITIONER-LED&nbsp;·&nbsp;DUBAI,&nbsp;UAE
@@ -245,8 +245,8 @@ export default function ReducedMotionFallback() {
             <FadeInCard key={diamond.image} index={index}>
               <div
                 style={{
-                  borderTop: "1px solid rgba(199,162,58,0.45)",
-                  background: "rgba(244,241,232,0.03)",
+                  borderTop: "1px solid rgba(104,150,220,0.45)",
+                  background: "rgba(232,237,244,0.03)",
                   borderRadius: "0.375rem",
                   padding: "1.5rem",
                 }}
@@ -257,7 +257,7 @@ export default function ReducedMotionFallback() {
                     fontSize: "0.7rem",
                     fontWeight: 600,
                     letterSpacing: "0.15em",
-                    color: "#C7A23A",
+                    color: "#6896DC",
                     marginBottom: "0.6rem",
                   }}
                 >
@@ -268,7 +268,7 @@ export default function ReducedMotionFallback() {
                     fontFamily: "var(--font-inter, sans-serif)",
                     fontSize: "0.95rem",
                     fontWeight: 600,
-                    color: "#F4F1E8",
+                    color: "#E8EDF4",
                     marginBottom: "0.5rem",
                     lineHeight: 1.35,
                   }}
@@ -279,7 +279,7 @@ export default function ReducedMotionFallback() {
                   style={{
                     fontFamily: "var(--font-inter, sans-serif)",
                     fontSize: "0.8rem",
-                    color: "rgba(244,241,232,0.55)",
+                    color: "rgba(232,237,244,0.55)",
                     lineHeight: 1.6,
                   }}
                 >

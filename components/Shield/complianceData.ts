@@ -6,7 +6,7 @@ export interface ComplianceModule {
 }
 
 export const MODULES: ComplianceModule[] = [
-  { id: "ubo",        label: "UBO",          shortLabel: "UBO",   color: "#D4A574" },
+  { id: "ubo",        label: "UBO",          shortLabel: "UBO",   color: "#8BAFE4" },
   { id: "vat",        label: "VAT",          shortLabel: "VAT",   color: "#6FA8C3" },
   { id: "corp-tax",   label: "Corporate Tax", shortLabel: "TAX",  color: "#6FA8C3" },
   { id: "pdpl",       label: "PDPL",         shortLabel: "PDPL",  color: "#6FA8C3" },
@@ -15,9 +15,9 @@ export const MODULES: ComplianceModule[] = [
   { id: "rera",       label: "RERA",         shortLabel: "RERA",  color: "#6FA8C3" },
 ];
 
-export const GOLD = "#D4A574";
-export const NAVY = "#0D1520";
-export const GLASS_BG = "rgba(13, 21, 32, 0.85)";
+export const GOLD = "#8BAFE4";
+export const NAVY = "#0A1A38";
+export const GLASS_BG = "rgba(10, 26, 56, 0.85)";
 
 // ─── Narrative stage accents (callouts, dots, eyebrows) ────────────────
 // PROBLEM = warm red (danger), SOLUTION = green (resolution), RESULT = gold.

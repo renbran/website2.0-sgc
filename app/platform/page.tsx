@@ -9,27 +9,27 @@ import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
 import { IDS } from "@/lib/schema";
 
 const DESCRIPTION =
-  "What app.sgctech.ai is, who uses it, and how it connects to your Google account for sign-in, calendar, Meet, and automated backup storage.";
+  "What app.tachimao.com is, who uses it, and how it connects to your Google account for sign-in, calendar, Meet, and automated backup storage.";
 
 export const metadata: Metadata = {
-  title: "SGC Platform — Hosted Odoo for UAE Real-Estate Operators",
+  title: "Tachimao Platform — Hosted Odoo for UAE Real-Estate Operators",
   description: DESCRIPTION,
   alternates: { canonical: "/platform" },
   robots: { index: true, follow: true },
   keywords: [
-    "SGC platform UAE",
+    "Tachimao platform UAE",
     "hosted Odoo UAE",
     "white-label ERP Dubai",
     "subscription rent Odoo UAE",
     "AED 875 monthly Odoo subscription",
     "Odoo for UAE brokers",
     "real-estate ERP hosting",
-    "app.sgctech.ai",
+    "app.tachimao.com",
     "managed Odoo UAE",
     "brokerage operating system Dubai",
   ],
   openGraph: {
-    title: "The SGC Tech AI Platform — app.sgctech.ai",
+    title: "The Tachimao Platform — app.tachimao.com",
     description: DESCRIPTION,
     url: "https://sgctech.ai/platform",
     type: "website",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "The SGC Tech AI Platform",
+    title: "The Tachimao Platform",
     description: DESCRIPTION,
     images: ["/opengraph-image"],
   },
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
 const structuredData = {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  name: "The SGC Tech AI Platform",
+  name: "The Tachimao Platform",
   url: "https://sgctech.ai/platform",
   inLanguage: "en-AE",
   isPartOf: { "@id": IDS.website },
@@ -79,7 +79,7 @@ export default function PlatformPage() {
               style={{ fontFamily: "var(--font-fraunces)" }}
               className="mt-3 text-[clamp(2rem,4.5vw,3.5rem)] font-bold leading-[1.1] text-[var(--sgc-text-primary)]"
             >
-              The SGC Tech AI Platform
+              The Tachimao Platform
             </h1>
             <p className="mt-6 text-[0.98rem] leading-[1.75] text-text-secondary">
               <span className="font-semibold text-[var(--sgc-text-primary)]">
@@ -87,15 +87,15 @@ export default function PlatformPage() {
               </span>{" "}
               (trading as{" "}
               <span className="font-semibold text-[var(--sgc-text-primary)]">
-                SGC Tech AI
+                Tachimao
               </span>
               ) is a UAE-based Odoo + AI implementation firm led by CPAs and
               CIAs. This page describes{" "}
               <a
-                href="https://app.sgctech.ai"
+                href="https://app.tachimao.com"
                 className="text-[var(--sgc-cyan)] underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]"
               >
-                app.sgctech.ai
+                app.tachimao.com
               </a>
               , the workspace behind that consulting practice, for anyone
               reviewing what it does — including Google&apos;s app
@@ -105,9 +105,9 @@ export default function PlatformPage() {
 
           <GoldDrawIn />
 
-          <PlatformSection number="01" title="What app.sgctech.ai is">
+          <PlatformSection number="01" title="What app.tachimao.com is">
             <p>
-              app.sgctech.ai is SGC Tech AI&apos;s Odoo-based operations
+              app.tachimao.com is Tachimao&apos;s Odoo-based operations
               workspace. Our team uses it to run the consulting practice, and
               client-portal users sign in to the same system for the parts of
               an engagement relevant to them.
@@ -116,7 +116,7 @@ export default function PlatformPage() {
 
           <PlatformSection number="02" title="Signing in with Google">
             <p>
-              The app.sgctech.ai login screen offers &quot;Sign in with
+              The app.tachimao.com login screen offers &quot;Sign in with
               Google&quot; alongside email/password and passkey sign-in. If
               you use Google to sign in, we request your name, email address,
               and profile photo to create and authenticate your account.
@@ -125,7 +125,7 @@ export default function PlatformPage() {
 
           <PlatformSection number="03" title="Calendar, Meet & backup">
             <p>
-              Once signed in, app.sgctech.ai can connect to three more Google
+              Once signed in, app.tachimao.com can connect to three more Google
               services, each for a single narrow purpose:
             </p>
             <ul className="mt-3 space-y-2">
@@ -147,7 +147,7 @@ export default function PlatformPage() {
                 <span className="font-semibold text-[var(--sgc-text-primary)]">
                   Google Drive —
                 </span>{" "}
-                stores automated database backup files that app.sgctech.ai
+                stores automated database backup files that app.tachimao.com
                 itself creates. This access can&apos;t see any other file
                 already in your Drive.
               </li>

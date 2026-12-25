@@ -4,20 +4,20 @@ import Footer from "@/components/Footer";
 import SectionEyebrow from "@/components/ui/SectionEyebrow";
 
 export const metadata: Metadata = {
-  title: "Subscription terms — SGC Tech AI",
-  description: "The agreements that apply to an SGC subscription: Master Subscription Agreement, Service Description and Rate Card, SLA and DPA.",
+  title: "Subscription terms — Tachimao",
+  description: "The agreements that apply to a Tachimao subscription: Master Subscription Agreement, Service Description and Rate Card, SLA and DPA.",
   alternates: { canonical: "/legal/subscription" },
   robots: { index: true, follow: true },
   openGraph: {
-    title: "Subscription terms — SGC Tech AI",
-    description: "Master Subscription Agreement, Service Description and Rate Card, SLA and DPA — the agreements that apply to an SGC subscription.",
+    title: "Subscription terms — Tachimao",
+    description: "Master Subscription Agreement, Service Description and Rate Card, SLA and DPA — the agreements that apply to a Tachimao subscription.",
     url: "/legal/subscription",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Subscription terms — SGC Tech AI",
-    description: "Master Subscription Agreement, Service Description and Rate Card, SLA and DPA — the agreements that apply to an SGC subscription.",
+    title: "Subscription terms — Tachimao",
+    description: "Master Subscription Agreement, Service Description and Rate Card, SLA and DPA — the agreements that apply to a Tachimao subscription.",
   },
 };
 

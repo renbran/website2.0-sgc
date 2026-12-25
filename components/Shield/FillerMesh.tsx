@@ -217,7 +217,7 @@ export default function FillerMesh({
       <mesh geometry={plateGeometry} position={[0, 0, -0.08]}>
         <meshStandardMaterial
           ref={plateMatRef}
-          color="#0A1A2E"
+          color="#0A1D42"
           emissive="#13314A"
           emissiveIntensity={0.04}
           metalness={0.2}
@@ -232,7 +232,7 @@ export default function FillerMesh({
         {/* material-0: inner faces (front + back) — dark emissive */}
         <meshStandardMaterial
           attach="material-0"
-          color="#0A1A2E"
+          color="#0A1D42"
           emissive="#1E4A6E"
           emissiveIntensity={0.1}
           metalness={0.3}
@@ -259,7 +259,7 @@ export default function FillerMesh({
         <meshStandardMaterial
           ref={fullHexMatRef}
           attach="material-0"
-          color="#0A1A2E"
+          color="#0A1D42"
           emissive="#1E4A6E"
           emissiveIntensity={0.1}
           metalness={0.3}

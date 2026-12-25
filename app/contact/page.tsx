@@ -7,27 +7,27 @@ import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
 import { ORG } from "@/content/canonical-facts";
 
 const DESCRIPTION =
-  "Get in touch with SGC Tech AI. Book a Finance Operations Audit, start Direct Implementation, or schedule a Founder Call. Dubai, UAE.";
+  "Get in touch with Tachimao. Book a Finance Operations Audit, start Direct Implementation, or schedule a Founder Call. Dubai, UAE.";
 
 export const metadata: Metadata = {
-  title: "Contact SGC Tech AI — Audit, Implementation or Founder Call",
+  title: "Contact Tachimao — Audit, Implementation or Founder Call",
   description: DESCRIPTION,
   alternates: { canonical: "/contact" },
   robots: { index: true, follow: true },
   keywords: [
-    "contact SGC Tech AI",
+    "contact Tachimao",
     "Odoo consultant Dubai contact",
     "book founder call UAE",
     "finance operations audit Dubai",
     "Odoo implementation inquiry UAE",
     "Dubai ERP consultant",
     "AI automation enquiry UAE",
-    "SGC Tech AI WhatsApp",
+    "Tachimao WhatsApp",
     "UAE mid-market ERP contact",
     "CFO advisory contact Dubai",
   ],
   openGraph: {
-    title: "Contact — SGC Tech AI",
+    title: "Contact — Tachimao",
     description: DESCRIPTION,
     url: "https://sgctech.ai/contact",
     type: "website",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Contact — SGC Tech AI",
+    title: "Contact — Tachimao",
     description: DESCRIPTION,
     images: ["/opengraph-image"],
   },
@@ -61,7 +61,7 @@ const contactChannels = [
   {
     label: "WhatsApp",
     value: "+971 52 198 5231",
-    href: `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Hi SGC, I'd like to discuss a project.")}`,
+    href: `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Hi Tachimao, I'd like to discuss a project.")}`,
     icon: (
       <svg viewBox="0 0 24 24" fill="currentColor" className="h-5 w-5">
         <path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276.992 4.974 0 5.46-3.95 7.296-9.51 1.79-12.99-3.404-2.155-8.213-.775-10.218 2.706-1.79 3.115-.79 7.564 2.454 9.32l-.61 2.23 1.61-.766zm10.18-9.36c-.05-.084-.182-.135-.382-.236-.2-.1-.5-.247-.96-.473-1.61-.8-2.485-1.34-2.844-1.605-.42-.31-.55-.247-.91-.247-.36 0-.71.05-.96.247-.25.198-.96.937-1.07 1.087-.11.15-.21.198-.41.05-.2-.148-1.6-.588-3.05-1.873-1.13-.99-1.89-2.21-2.11-2.585-.22-.37-.02-.57.16-.755.16-.165.36-.42.54-.63.18-.21.24-.36.36-.61.12-.247.06-.46-.03-.645-.08-.184-1.07-2.585-1.47-3.535-.39-.93-.78-.81-1.07-.82-.27-.01-.59-.01-.91-.01-.32 0-.84.12-1.28.59-.44.47-1.69 1.65-1.69 4.025 0 2.375 1.73 4.66 1.97 4.985.24.32 3.4 5.197 8.24 7.29 1.15.5 2.05.8 2.75 1.025 1.16.37 2.21.32 3.04.19.93-.14 2.86-1.17 3.27-2.3.4-1.13.4-2.1.28-2.3z" />
@@ -103,7 +103,7 @@ export default function ContactPage() {
           className="pointer-events-none absolute inset-0"
           style={{
             background:
-              "radial-gradient(circle at 50% 0%, rgba(199,162,58,0.06) 0%, transparent 55%)",
+              "radial-gradient(circle at 50% 0%, rgba(104,150,220,0.06) 0%, transparent 55%)",
           }}
         />
 
@@ -145,7 +145,7 @@ export default function ContactPage() {
                         rel={ch.href.startsWith("http") ? "noreferrer noopener" : undefined}
                         className="group flex items-center gap-3 text-[var(--text-secondary)] transition duration-200 hover:text-[var(--accent)]"
                       >
-                        <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-[var(--border)] bg-[var(--surface-high)] text-[var(--accent)] transition duration-200 group-hover:border-[rgba(199,162,58,0.3)]">
+                        <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-[var(--border)] bg-[var(--surface-high)] text-[var(--accent)] transition duration-200 group-hover:border-[rgba(104,150,220,0.3)]">
                           {ch.icon}
                         </span>
                         <span className="min-w-0">

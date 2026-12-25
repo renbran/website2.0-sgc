@@ -11,7 +11,7 @@ const DESCRIPTION =
   "We don't sell financial reporting as a separate retainer — it's built into Implementation and AMC. Cost basis verified against a signed client result.";
 
 export const metadata: Metadata = {
-  title: "Outsourced Financial Reporting Dubai — SGC Tech AI",
+  title: "Outsourced Financial Reporting Dubai — Tachimao",
   description: DESCRIPTION,
   alternates: { canonical: "/services/outsourced-financial-reporting" },
   robots: { index: true, follow: true },
@@ -96,7 +96,7 @@ export default function OutsourcedFinancialReportingPage() {
             headline: TITLE,
             summary: DESCRIPTION,
             slug: "outsourced-financial-reporting",
-            authorName: "SGC Tech AI",
+            authorName: "Tachimao",
             authorHref: "/about",
             publishedDate: "2026-09-02",
             updatedDate: "2026-09-02",
@@ -132,7 +132,7 @@ export default function OutsourcedFinancialReportingPage() {
           },
         ]}
         faqs={faqs}
-        authorName="SGC Tech AI"
+        authorName="Tachimao"
         authorHref="/about"
         authorCredentials="Practitioner-led · Dubai, UAE · DIEZ Licensed"
         publishedDate="2026-09-02"

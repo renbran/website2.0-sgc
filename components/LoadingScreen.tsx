@@ -115,8 +115,8 @@ export default function LoadingScreen() {
     <div
       role="status"
       aria-live="polite"
-      aria-label="Loading SGC Tech AI"
-      className="sgc-splash-in fixed inset-0 z-[9999] flex flex-col items-center justify-center bg-[#080B11] overflow-hidden"
+      aria-label="Loading Tachimao"
+      className="sgc-splash-in fixed inset-0 z-[9999] flex flex-col items-center justify-center bg-[#071229] overflow-hidden"
     >
       {/* Layer 1 — radial gold wash (matches the hero's brand cue) */}
       <div
@@ -124,7 +124,7 @@ export default function LoadingScreen() {
         className="pointer-events-none absolute inset-0"
         style={{
           background:
-            "radial-gradient(circle at 50% 45%, rgba(199,162,58,0.10) 0%, rgba(8,11,17,0) 55%)",
+            "radial-gradient(circle at 50% 45%, rgba(104,150,220,0.10) 0%, rgba(7,18,41,0) 55%)",
         }}
       />
 
@@ -138,7 +138,7 @@ export default function LoadingScreen() {
           className="pointer-events-none absolute inset-0 opacity-[0.06]"
           style={{
             backgroundImage:
-              "linear-gradient(rgba(199,162,58,0.55) 1px, transparent 1px), linear-gradient(90deg, rgba(199,162,58,0.55) 1px, transparent 1px)",
+              "linear-gradient(rgba(104,150,220,0.55) 1px, transparent 1px), linear-gradient(90deg, rgba(104,150,220,0.55) 1px, transparent 1px)",
             backgroundSize: "44px 44px",
             animation: "sgc-load-drift 14s linear infinite",
           }}
@@ -154,7 +154,7 @@ export default function LoadingScreen() {
           style={{
             top: 0,
             background:
-              "linear-gradient(90deg, transparent 0%, rgba(199,162,58,0.6) 50%, transparent 100%)",
+              "linear-gradient(90deg, transparent 0%, rgba(104,150,220,0.6) 50%, transparent 100%)",
             animation: "sgc-load-scan 2.6s cubic-bezier(0.55,0,0.45,1) infinite",
           }}
         />
@@ -163,11 +163,11 @@ export default function LoadingScreen() {
       {/* Layer 4 — top/bottom hairline borders, signature navbar cue */}
       <div
         aria-hidden
-        className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[rgba(199,162,58,0.55)] to-transparent"
+        className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[rgba(104,150,220,0.55)] to-transparent"
       />
       <div
         aria-hidden
-        className="absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-[rgba(199,162,58,0.35)] to-transparent"
+        className="absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-[rgba(104,150,220,0.35)] to-transparent"
       />
 
       <div className="relative flex flex-col items-center gap-7 px-6">
@@ -187,15 +187,15 @@ export default function LoadingScreen() {
           </div>
         )}
 
-        {/* Monogram mark — credential-framed: two corner brackets + SGC. */}
+        {/* Monogram mark — credential-framed: two corner brackets + Tachimao. */}
         <div
           className={`sgc-fade-up relative flex flex-col items-center gap-3 ${reduced ? "opacity-100" : ""}`}
         >
           <p
             style={{ fontFamily: "var(--font-mono, 'JetBrains Mono', monospace)" }}
-            className="text-[0.62rem] uppercase tracking-[0.42em] text-[rgba(199,162,58,0.55)]"
+            className="text-[0.62rem] uppercase tracking-[0.42em] text-[rgba(104,150,220,0.55)]"
           >
-            SGC TECH AI
+            ACCOUNTING, SYSTEMS &amp; AI
           </p>
 
           {/* Monogram with corner brackets and gold shimmer sweep */}
@@ -205,28 +205,28 @@ export default function LoadingScreen() {
               <>
                 <span
                   aria-hidden
-                  className="absolute left-0 top-0 h-3 w-3 border-l border-t border-[rgba(199,162,58,0.65)]"
+                  className="absolute left-0 top-0 h-3 w-3 border-l border-t border-[rgba(104,150,220,0.65)]"
                 />
                 <span
                   aria-hidden
-                  className="absolute right-0 top-0 h-3 w-3 border-r border-t border-[rgba(199,162,58,0.65)]"
+                  className="absolute right-0 top-0 h-3 w-3 border-r border-t border-[rgba(104,150,220,0.65)]"
                 />
                 <span
                   aria-hidden
-                  className="absolute bottom-0 left-0 h-3 w-3 border-b border-l border-[rgba(199,162,58,0.65)]"
+                  className="absolute bottom-0 left-0 h-3 w-3 border-b border-l border-[rgba(104,150,220,0.65)]"
                 />
                 <span
                   aria-hidden
-                  className="absolute bottom-0 right-0 h-3 w-3 border-b border-r border-[rgba(199,162,58,0.65)]"
+                  className="absolute bottom-0 right-0 h-3 w-3 border-b border-r border-[rgba(104,150,220,0.65)]"
                 />
               </>
             )}
 
             <p
               style={{ fontFamily: "var(--font-fraunces, Georgia, serif)" }}
-              className="text-gold-gradient relative text-[clamp(2.5rem,6vw,4rem)] font-extrabold leading-none tracking-[0.18em]"
+              className="text-gold-gradient relative text-[clamp(2.5rem,6vw,4rem)] font-extrabold leading-none tracking-[0.06em]"
             >
-              SGC
+              Tachimao
               {/* Gold shimmer sweep — diagonal highlight that crosses the type */}
               {!reduced && (
                 <span
@@ -238,7 +238,7 @@ export default function LoadingScreen() {
                     className="absolute inset-y-0 -left-1/2 w-1/3"
                     style={{
                       background:
-                        "linear-gradient(115deg, transparent 0%, rgba(255,236,179,0.55) 50%, transparent 100%)",
+                        "linear-gradient(115deg, transparent 0%, rgba(204,214,230,0.55) 50%, transparent 100%)",
                       animation: "sgc-shimmer 2.4s ease-in-out infinite",
                     }}
                   />
@@ -260,7 +260,7 @@ export default function LoadingScreen() {
         <div className="relative mt-4 h-px w-56 overflow-hidden md:w-72">
           <div
             aria-hidden
-            className="absolute inset-0 bg-[rgba(199,162,58,0.18)]"
+            className="absolute inset-0 bg-[rgba(104,150,220,0.18)]"
           />
           {!reduced && (
             <div

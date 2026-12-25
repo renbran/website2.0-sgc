@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-const TITLE = "SGC Tech AI — Odoo & AI Automation for UAE Businesses";
+const TITLE = "Tachimao — Odoo & AI Automation for UAE Businesses";
 const DESCRIPTION =
   "Practitioner-led Odoo ERP and AI implementation for UAE mid-market firms. CPAs and CIAs, diagnosis-first, fixed price and timeline.";
 

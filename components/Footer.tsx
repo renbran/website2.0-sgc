@@ -23,15 +23,15 @@ export default function Footer() {
           <div>
             <Link
               href="/"
-              aria-label="SGC Tech AI - home"
+              aria-label="Tachimao - home"
               className="inline-flex items-center rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]"
             >
               <Image
-                src="/images/diamonds/final-logo-nav.png"
-                alt="SGC Tech AI"
+                src="/images/diamonds/tachimao-nav.png"
+                alt="Tachimao"
                 width={783}
-                height={212}
-                className="h-10 w-auto object-contain drop-shadow-[0_0_10px_rgba(199,162,58,0.3)]"
+                height={205}
+                className="brand-logo h-10 w-auto object-contain drop-shadow-[0_0_10px_rgba(104,150,220,0.3)]"
               />
             </Link>
             <p className="mt-4 text-[0.82rem] leading-[1.7] text-[var(--sgc-text-muted)]">
@@ -94,7 +94,7 @@ export default function Footer() {
       {/* Bottom bar */}
       <div className="border-t border-[var(--border)]">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-6 py-5 text-[0.78rem] text-[var(--sgc-text-muted)] md:flex-row md:px-10">
-          <p>© 2026 Scholarix Global Consultants FZCO (SGC Tech AI) · All prices exclusive of 5% UAE VAT.</p>
+          <p>© 2026 Scholarix Global Consultants FZCO (Tachimao) · All prices exclusive of 5% UAE VAT.</p>
           <nav aria-label="Footer legal links" className="flex items-center gap-5">
             <Link href="/privacy" className="inline-block py-2 transition duration-200 hover:text-[var(--accent)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]">Privacy</Link>
             <Link href="/terms" className="inline-block py-2 transition duration-200 hover:text-[var(--accent)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]">Terms</Link>

@@ -38,12 +38,12 @@ export default function TransitionCanvas({
       camera={{ position: [0, 0, 6], fov: 50, near: 0.1, far: 100 }}
       style={{ position: "absolute", inset: 0, zIndex: 1, pointerEvents: "none" }}
     >
-      <color attach="background" args={["#080B11"]} />
+      <color attach="background" args={["#071229"]} />
       <ambientLight intensity={0.45} />
       <pointLight
         position={[0, 0, 4]}
         intensity={1.2}
-        color="#C7A23A"
+        color="#6896DC"
         distance={9}
         decay={2}
       />
@@ -103,7 +103,7 @@ function Scene({
     () =>
       new THREE.PointsMaterial({
         size: 0.045,
-        color: "#F4F1E8",
+        color: "#E8EDF4",
         transparent: true,
         opacity: 0.95,
         depthWrite: false,
@@ -160,7 +160,7 @@ function Scene({
         <torusGeometry args={[1.0, 0.06, 24, 96]} />
         <meshBasicMaterial
           ref={shieldMatRef}
-          color="#C7A23A"
+          color="#6896DC"
           transparent
           opacity={0}
           depthWrite={false}

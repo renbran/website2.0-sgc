@@ -11,12 +11,12 @@ const DESCRIPTION =
   "Website terms of use for sgctech.ai — site usage, professional advice disclaimer, engagement scope, IP, and dispute resolution under UAE law.";
 
 export const metadata: Metadata = {
-  title: "Terms of Service — SGC Tech AI",
+  title: "Terms of Service — Tachimao",
   description: DESCRIPTION,
   alternates: { canonical: "/terms" },
   robots: { index: true, follow: true },
   openGraph: {
-    title: "Terms of Service — SGC Tech AI",
+    title: "Terms of Service — Tachimao",
     description: DESCRIPTION,
     url: "https://sgctech.ai/terms",
     type: "website",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Terms of Service — SGC Tech AI",
+    title: "Terms of Service — Tachimao",
     description: DESCRIPTION,
     images: ["/opengraph-image"],
   },
@@ -39,7 +39,7 @@ const LAST_UPDATED = "Effective 1 July 2026";
 const structuredData = {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  name: "Terms of Service — SGC Tech AI",
+  name: "Terms of Service — Tachimao",
   url: "https://sgctech.ai/terms",
   inLanguage: "en-AE",
   isPartOf: { "@id": IDS.website },
@@ -82,7 +82,7 @@ export default function TermsPage() {
               </span>{" "}
               and any engagement you enter into with{" "}
               <span className="font-semibold text-[var(--sgc-text-primary)]">
-                Scholarix Global Consultants FZCO (trading as SGC Tech AI)
+                Scholarix Global Consultants FZCO (trading as Tachimao, formerly SGC Tech AI)
               </span>
               . They sit alongside any Order Form or written agreement you sign
               with us.
@@ -126,7 +126,7 @@ export default function TermsPage() {
               All text, designs, code, and brand marks on sgctech.ai belong to
               Scholarix Global Consultants FZCO or our licensors. You may quote
               or link to our content for legitimate evaluation or press
-              purposes; please attribute to SGC Tech AI.
+              purposes; please attribute to Tachimao.
             </p>
           </TermsSection>
 

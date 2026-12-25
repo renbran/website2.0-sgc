@@ -24,7 +24,7 @@ export function organizationSchema() {
     "@id": IDS.org,
     name: ORG.tradingName,
     legalName: ORG.legalName,
-    alternateName: ["SGC Tech", "Scholarix Global Consultants"],
+    alternateName: ["SGC Tech AI", "SGC Tech", "Scholarix Global Consultants"],
     url: BASE,
     logo: { "@type": "ImageObject", url: ORG.logo },
     email: ORG.email,
@@ -179,7 +179,7 @@ export function pricingServiceSchema() {
     "@id": `${BASE}/pricing#service`,
     name: "Odoo implementation and managed platform pricing",
     description:
-      "Published pricing for SGC Tech AI's Odoo implementation, annual maintenance and hosted-subscription layers for UAE mid-market firms.",
+      "Published pricing for Tachimao's Odoo implementation, annual maintenance and hosted-subscription layers for UAE mid-market firms.",
     provider: { "@id": IDS.org },
     areaServed: ORG.serviceArea.map((n) => ({ "@type": "Place", name: n })),
     serviceType: "Odoo ERP implementation and support",

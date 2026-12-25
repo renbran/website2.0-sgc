@@ -53,7 +53,7 @@ export default function ProximityCtaButton({
   const proximityStyle: CSSProperties =
     !reduced && !isCoarse && glow > 0
       ? {
-          boxShadow: `0 0 ${Math.round(8 + glow * 28)}px rgba(199,162,58,${(0.12 + glow * 0.28).toFixed(2)})`,
+          boxShadow: `0 0 ${Math.round(8 + glow * 28)}px rgba(104,150,220,${(0.12 + glow * 0.28).toFixed(2)})`,
         }
       : {};
 

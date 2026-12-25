@@ -10,10 +10,10 @@ import { getPricing, type Pricing } from "@/lib/layer3";
 
 export const revalidate = 300;
 
-const TITLE = "Odoo & AI Pricing UAE — SGC Tech AI";
+const TITLE = "Odoo & AI Pricing UAE — Tachimao";
 
 const DESCRIPTION =
-  "The SGC real estate operating system, hosted and maintained for you. Priced per company with five users included; prices exclude 5% VAT.";
+  "The Tachimao real estate operating system, hosted and maintained for you. Priced per company with five users included; prices exclude 5% VAT.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: TITLE,
     description:
-      "SGC Tech AI Odoo pricing for UAE mid-market: Implementation AED 14,000 foundation (min. AED 24,000), mandatory 20%/yr AMC, AED 875/month subscription. Prices exclude 5% UAE VAT.",
+      "Tachimao Odoo pricing for UAE mid-market: Implementation AED 14,000 foundation (min. AED 24,000), mandatory 20%/yr AMC, AED 875/month subscription. Prices exclude 5% UAE VAT.",
     url: "https://sgctech.ai/pricing",
     type: "website",
     images: ["/opengraph-image"],
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: TITLE,
     description:
-      "SGC Tech AI Odoo pricing for UAE mid-market: Implementation AED 14,000, AMC 20%/yr, AED 875/month subscription.",
+      "Tachimao Odoo pricing for UAE mid-market: Implementation AED 14,000, AMC 20%/yr, AED 875/month subscription.",
     images: ["/opengraph-image"],
   },
 };

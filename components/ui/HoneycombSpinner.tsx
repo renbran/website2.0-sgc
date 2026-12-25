@@ -88,7 +88,7 @@ export function HoneycombSpinner({
           cy="50"
           r="42"
           fill="none"
-          stroke="rgba(212,165,116,0.18)"
+          stroke="rgba(139,175,228,0.18)"
           strokeWidth="0.4"
         />
 
@@ -116,7 +116,7 @@ export function HoneycombSpinner({
                 y1={y1}
                 x2={x2}
                 y2={y2}
-                stroke="rgba(212,165,116,0.4)"
+                stroke="rgba(139,175,228,0.4)"
                 strokeWidth="0.25"
               />
             );
@@ -144,8 +144,8 @@ export function HoneycombSpinner({
             <path
               key={index}
               d={hexPath}
-              fill="rgba(184,146,77,0.05)"
-              stroke="rgba(212,165,116,0.85)"
+              fill="rgba(107,152,220,0.05)"
+              stroke="rgba(139,175,228,0.85)"
               strokeWidth="0.5"
               style={{
                 transformOrigin: `${cx}px ${cy}px`,
@@ -160,8 +160,8 @@ export function HoneycombSpinner({
         {/* Centre marker — static anchor */}
         <path
           d="M 50 44 L 55 47 L 55 53 L 50 56 L 45 53 L 45 47 Z"
-          fill="rgba(232,196,90,1)"
-          stroke="rgba(212,165,116,1)"
+          fill="rgba(139,175,228,1)"
+          stroke="rgba(139,175,228,1)"
           strokeWidth="0.4"
         />
       </svg>
@@ -176,9 +176,9 @@ export function HoneycombSpinner({
           to   { transform: rotate(-360deg); }
         }
         @keyframes sgc-spinner-cell {
-          0%, 35%   { fill: rgba(184,146,77,0.05); }
-          50%       { fill: rgba(232,196,90,0.95); }
-          65%, 100% { fill: rgba(184,146,77,0.05); }
+          0%, 35%   { fill: rgba(107,152,220,0.05); }
+          50%       { fill: rgba(139,175,228,0.95); }
+          65%, 100% { fill: rgba(107,152,220,0.05); }
         }
       `}</style>
     </div>

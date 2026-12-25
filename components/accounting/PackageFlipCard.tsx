@@ -10,7 +10,7 @@ import { aed, type AccountingPackage } from "@/content/accounting-packages";
 // focused or read out, and real <button>s (not a role="button" wrapper) do the
 // flipping, so the links inside stay valid and the inclusions stay readable.
 const face =
-  "relative flex flex-col rounded-2xl border p-6 [grid-area:1/1] [backface-visibility:hidden] transition-shadow duration-500 group-hover:shadow-[0_22px_60px_-20px_rgba(199,162,58,0.35)]";
+  "relative flex flex-col rounded-2xl border p-6 [grid-area:1/1] [backface-visibility:hidden] transition-shadow duration-500 group-hover:shadow-[0_22px_60px_-20px_rgba(104,150,220,0.35)]";
 const cta =
   "inline-flex w-full items-center justify-center rounded-full px-5 py-3 text-[0.85rem] font-bold transition duration-300";
 const turn =
@@ -41,8 +41,8 @@ export default function PackageFlipCard({ pkg }: { pkg: AccountingPackage }) {
       aria-label={`Get started with ${pkg.name}`}
       className={`${cta} ${
         pkg.featured
-          ? "border border-transparent bg-gold-gradient text-[var(--bg)] hover:shadow-[0_0_22px_rgba(199,162,58,0.35)]"
-          : "border border-[rgba(199,162,58,0.5)] text-[var(--accent)] hover:bg-[rgba(199,162,58,0.06)]"
+          ? "border border-transparent bg-gold-gradient text-[var(--bg)] hover:shadow-[0_0_22px_rgba(104,150,220,0.35)]"
+          : "border border-[rgba(104,150,220,0.5)] text-[var(--accent)] hover:bg-[rgba(104,150,220,0.06)]"
       }`}
     >
       Get started
@@ -59,7 +59,7 @@ export default function PackageFlipCard({ pkg }: { pkg: AccountingPackage }) {
         <div
           inert={flipped}
           className={`${face} bg-[var(--surface)] ${
-            pkg.featured ? "border-[rgba(199,162,58,0.55)]" : "border-[var(--border)]"
+            pkg.featured ? "border-[rgba(104,150,220,0.55)]" : "border-[var(--border)]"
           }`}
         >
           {pkg.featured && <SheenLayer />}
@@ -95,11 +95,11 @@ export default function PackageFlipCard({ pkg }: { pkg: AccountingPackage }) {
         <div
           inert={!flipped}
           onKeyDown={(e) => e.key === "Escape" && flip(false)}
-          className={`${face} border-[rgba(199,162,58,0.55)] bg-[var(--surface-high)] [transform:rotateY(180deg)]`}
+          className={`${face} border-[rgba(104,150,220,0.55)] bg-[var(--surface-high)] [transform:rotateY(180deg)]`}
         >
           <div
             aria-hidden
-            className="absolute inset-x-8 top-0 h-px bg-[linear-gradient(90deg,transparent,rgba(199,162,58,0.9),transparent)]"
+            className="absolute inset-x-8 top-0 h-px bg-[linear-gradient(90deg,transparent,rgba(104,150,220,0.9),transparent)]"
           />
           <p className="text-[0.75rem] font-bold uppercase tracking-[0.18em] text-[var(--accent)]">
             {pkg.name} · {aed(pkg.monthly)}/mo

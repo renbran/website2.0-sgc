@@ -31,7 +31,7 @@ interface FinaleSceneProps {
   shardCount: number;
 }
 
-const MARK_TEXTURE = "/images/diamonds/sgc-logo-beacon-tex.webp";
+const MARK_TEXTURE = "/images/diamonds/tachimao-beacon-tex.webp";
 
 // ─── Flat hexagon outline in the XY plane (flat-top, matches shield) ─────
 function hexOutlineGeometry(radius: number): THREE.BufferGeometry {
@@ -52,7 +52,7 @@ const frameCurve = new THREE.CatmullRomCurve3(
 const FRAME_GEO = new THREE.TubeGeometry(frameCurve, 220, 0.052, 10, true);
 const FRAME_INDEX_COUNT = FRAME_GEO.index ? FRAME_GEO.index.count : 0;
 
-// Soft halo ring that lives behind the SGC mark — subtle, never the focal point.
+// Soft halo ring that lives behind the Tachimao mark — subtle, never the focal point.
 const HALO_GEO = new THREE.RingGeometry(0.95, 1.6, 64);
 
 const dummy = new THREE.Object3D();
@@ -145,7 +145,7 @@ export default function FinaleScene({
       frameMatRef.current.opacity = f > 0 ? 0.95 : 0;
     }
 
-    // SGC beacon mark resolves last; soft halo behind it breathes.
+    // Tachimao beacon mark resolves last; soft halo behind it breathes.
     if (markRef.current && markMatRef.current) {
       markMatRef.current.opacity = markOpacity(p);
       markRef.current.scale.setScalar(markScale(p) * 2.4);
@@ -208,7 +208,7 @@ export default function FinaleScene({
         />
       </mesh>
 
-      {/* Soft halo behind the SGC beacon mark */}
+      {/* Soft halo behind the Tachimao beacon mark */}
       <mesh ref={haloRef} position={[0, 0, 0.08]} geometry={HALO_GEO}>
         <meshBasicMaterial
           ref={haloMatRef}
@@ -221,7 +221,7 @@ export default function FinaleScene({
         />
       </mesh>
 
-      {/* SGC beacon mark — the destination of the whole story */}
+      {/* Tachimao beacon mark — the destination of the whole story */}
       <mesh ref={markRef} position={[0, 0, 0.15]}>
         <planeGeometry args={[1, 1]} />
         <meshBasicMaterial

@@ -271,7 +271,7 @@ export default function TrackingCallout({
               style={{
                 position: "relative",
                 width: "clamp(290px, 22vw, 370px)",
-                background: "rgba(8, 11, 17, 0.88)",
+                background: "rgba(7, 18, 41, 0.88)",
                 backdropFilter: "blur(14px)",
                 WebkitBackdropFilter: "blur(14px)",
                 border: `1px solid ${accent}50`,
@@ -295,7 +295,7 @@ export default function TrackingCallout({
                 <p className="callout-title" style={{
                   fontFamily: "var(--font-fraunces,Georgia,serif)",
                   fontSize: "clamp(1.25rem,1.55vw,1.5rem)", fontWeight: 600,
-                  color: "#F4F1E8", lineHeight: 1.25,
+                  color: "#E8EDF4", lineHeight: 1.25,
                   margin: "0 0 0.45rem", minHeight: "1.25em",
                 }} />
 

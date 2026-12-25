@@ -182,7 +182,7 @@ function CommercialSlab({ layer, index, registerRef }: SlabProps) {
       <div
         ref={registerRef}
         style={{ transition: "transform 0.25s ease-out" }}
-        className={`relative rounded-xl border-[1px] border-l-2 p-0 transition-shadow duration-300 hover:shadow-[0_8px_32px_rgba(199,162,58,0.1)] ${
+        className={`relative rounded-xl border-[1px] border-l-2 p-0 transition-shadow duration-300 hover:shadow-[0_8px_32px_rgba(104,150,220,0.1)] ${
           layer.optional
             ? "border-[var(--accent)] border-l-[var(--accent)] opacity-60 hover:opacity-75"
             : "border-[var(--border)] border-l-[var(--accent)]"
@@ -246,7 +246,7 @@ export default function CommercialModelSection() {
         layout="lumiere"
         background="dark"
         pullQuote="No hidden fees. No scope creep. Three clear layers that scale with you — and every price is published."
-        pullQuoteAttribution="SGC Tech AI · Commercial Model"
+        pullQuoteAttribution="Tachimao · Commercial Model"
         ctaText="Talk through pricing"
         ctaHref="#contact"
       >

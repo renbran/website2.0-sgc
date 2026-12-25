@@ -35,19 +35,19 @@ export const viewport = {
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover" as const,
-  themeColor: "#080B11",
+  themeColor: "#071229",
 };
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://sgctech.ai"),
-  title: "SGC Tech AI — Odoo & AI for UAE Mid-Market in Dubai",
+  title: "Tachimao — Odoo & AI for UAE Mid-Market in Dubai",
   description:
     "Practitioner-led Odoo ERP and AI implementation for UAE mid-market firms in Dubai. CPAs and CIAs, diagnosis-first, fixed price and timeline.",
   alternates: {
     canonical: "/",
   },
   appleWebApp: {
-    title: "SGC Tech AI",
+    title: "Tachimao",
     statusBarStyle: "black-translucent",
   },
   keywords: [
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
   ],
   robots: { index: true, follow: true },
   openGraph: {
-    title: "SGC Tech AI — The Odoo Firm Your CFO Would Have Founded",
+    title: "Tachimao — The Odoo Firm Your CFO Would Have Founded",
     description:
       "Practitioner-led Odoo ERP and AI implementation. CPAs and CIAs who have sat in UAE finance chairs. Fixed price. Fixed timeline.",
     type: "website",
@@ -70,7 +70,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "SGC Tech AI",
+    title: "Tachimao",
     description:
       "UAE-based, finance-credentialed Odoo + AI implementation firm. We've sat in your finance chair.",
   },
@@ -155,7 +155,7 @@ export default function RootLayout({
               padding: "6rem 1.5rem 4rem",
               maxWidth: "640px",
               margin: "0 auto",
-              color: "#F4F1EA",
+              color: "#EAEEF4",
               fontFamily: "var(--font-fraunces, Georgia, serif)",
             }}
           >
@@ -164,12 +164,12 @@ export default function RootLayout({
                 fontFamily: "var(--font-mono, 'JetBrains Mono', monospace)",
                 fontSize: "0.7rem",
                 letterSpacing: "0.32em",
-                color: "#D4A574",
+                color: "#8BAFE4",
                 textTransform: "uppercase",
                 marginBottom: "0.75rem",
               }}
             >
-              SGC Tech AI
+              Tachimao
             </p>
             <p style={{ fontSize: "clamp(1.5rem, 4vw, 2.25rem)", lineHeight: 1.1, margin: "0 0 1rem", fontWeight: 700 }}>
               Practitioner-Led Odoo &amp; AI for UAE Mid-Market
@@ -182,14 +182,14 @@ export default function RootLayout({
             <p style={{ marginTop: "1.5rem" }}>
               <a
                 href="mailto:info@sgctech.ai"
-                style={{ color: "#D4A574", textDecoration: "underline" }}
+                style={{ color: "#8BAFE4", textDecoration: "underline" }}
               >
                 Email info@sgctech.ai
               </a>
               {" · "}
               <a
                 href="https://wa.me/971521985231"
-                style={{ color: "#D4A574", textDecoration: "underline" }}
+                style={{ color: "#8BAFE4", textDecoration: "underline" }}
               >
                 WhatsApp +971 52 198 5231
               </a>

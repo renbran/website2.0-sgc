@@ -10,7 +10,7 @@ const DESCRIPTION =
   "Score your operations in 8 minutes. 12 questions across Finance, Sales, Operations, and People. Get a personalised report with prioritised next moves.";
 
 export const metadata: Metadata = {
-  title: "Free Operational Diagnostic UAE — SGC Tech AI",
+  title: "Free Operational Diagnostic UAE — Tachimao",
   description: DESCRIPTION,
   alternates: { canonical: "/diagnostic" },
   robots: { index: true, follow: true },
@@ -23,11 +23,11 @@ export const metadata: Metadata = {
     "free ERP audit checklist",
     "operations scorecard UAE",
     "finance sales operations people assessment",
-    "SGC diagnostic",
+    "Tachimao diagnostic",
     "Odoo suitability score UAE",
   ],
   openGraph: {
-    title: "Operational Health Diagnostic — SGC Tech AI",
+    title: "Operational Health Diagnostic — Tachimao",
     description: DESCRIPTION,
     url: "https://sgctech.ai/diagnostic",
     type: "website",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Operational Health Diagnostic — SGC Tech AI",
+    title: "Operational Health Diagnostic — Tachimao",
     description: DESCRIPTION,
     images: ["/opengraph-image"],
   },
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
 const structuredData = {
   "@context": "https://schema.org",
   "@type": "Quiz",
-  name: "Operational Health Diagnostic — SGC Tech AI",
+  name: "Operational Health Diagnostic — Tachimao",
   description:
     "A free 8-minute diagnostic that scores your business across Finance, Sales, Operations, and People, and produces a personalised report with prioritised next moves.",
   url: "https://sgctech.ai/diagnostic",

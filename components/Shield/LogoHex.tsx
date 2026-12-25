@@ -10,7 +10,7 @@ interface LogoHexProps {
 }
 
 function LogoHexInner({ finaleAngleRef }: LogoHexProps) {
-  const texture = useTexture("/sgc-logo-tex.webp");
+  const texture = useTexture("/tachimao-logo-tex.webp");
   const logoMatRef = useRef<THREE.MeshBasicMaterial>(null!);
   const rimMatRef = useRef<THREE.MeshBasicMaterial>(null!);
 
@@ -28,8 +28,8 @@ function LogoHexInner({ finaleAngleRef }: LogoHexProps) {
       <mesh rotation={[-Math.PI / 2, 0, 0]}>
         <cylinderGeometry args={[1.0, 1.0, 0.10, 6]} />
         <meshStandardMaterial
-          color="#0D1520"
-          emissive="#D4A574"
+          color="#0A1A38"
+          emissive="#8BAFE4"
           emissiveIntensity={0.35}
           metalness={0.75}
           roughness={0.25}
@@ -45,7 +45,7 @@ function LogoHexInner({ finaleAngleRef }: LogoHexProps) {
           transparent
           alphaTest={0.04}
           depthWrite={false}
-          color="#F4D5A8"
+          color="#BDCBDF"
         />
       </mesh>
 
@@ -54,7 +54,7 @@ function LogoHexInner({ finaleAngleRef }: LogoHexProps) {
         <ringGeometry args={[0.97, 1.03, 6]} />
         <meshBasicMaterial
           ref={rimMatRef}
-          color="#D4A574"
+          color="#8BAFE4"
           transparent
           opacity={0.55}
           side={THREE.DoubleSide}
@@ -62,7 +62,7 @@ function LogoHexInner({ finaleAngleRef }: LogoHexProps) {
       </mesh>
 
       {/* Subtle rim glow */}
-      <pointLight color="#D4A574" intensity={1.4} distance={6} decay={2} />
+      <pointLight color="#8BAFE4" intensity={1.4} distance={6} decay={2} />
     </group>
   );
 }

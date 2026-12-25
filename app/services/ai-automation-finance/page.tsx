@@ -12,7 +12,7 @@ const DESCRIPTION =
   "Invoice and PO data extraction, contract summarization, and low-risk decision routing — each with a defined human-verification tier and published cost.";
 
 export const metadata: Metadata = {
-  title: "AI Finance Automation UAE — SGC Tech AI",
+  title: "AI Finance Automation UAE — Tachimao",
   description: DESCRIPTION,
   alternates: { canonical: "/services/ai-automation-finance" },
   robots: { index: true, follow: true },
@@ -104,7 +104,7 @@ export default function AiAutomationFinancePage() {
             headline: TITLE,
             summary: DESCRIPTION,
             slug: "ai-automation-finance",
-            authorName: "SGC Tech AI",
+            authorName: "Tachimao",
             authorHref: "/about",
             publishedDate: "2026-09-02",
             updatedDate: "2026-09-02",
@@ -153,7 +153,7 @@ export default function AiAutomationFinancePage() {
           ],
         }}
         faqs={faqs}
-        authorName="SGC Tech AI"
+        authorName="Tachimao"
         authorHref="/about"
         authorCredentials="Practitioner-led · Dubai, UAE · DIEZ Licensed"
         publishedDate="2026-09-02"

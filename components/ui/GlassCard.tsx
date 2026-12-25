@@ -53,13 +53,13 @@ export default function GlassCard({
         }`}
         style={{
           background:
-            "linear-gradient(90deg, transparent 0%, rgba(244,241,234,0.55) 50%, transparent 100%)",
+            "linear-gradient(90deg, transparent 0%, rgba(234,238,244,0.55) 50%, transparent 100%)",
         }}
       />
       <Wrap
         className={`relative h-full overflow-hidden rounded-2xl border backdrop-blur-md transition-shadow duration-300 ${
           featured
-            ? "border-[rgba(244,241,234,0.18)] bg-[rgba(26,34,48,0.7)] shadow-[0_0_30px_rgba(199,162,58,0.18)] hover:shadow-[0_8px_36px_rgba(199,162,58,0.28)]"
+            ? "border-[rgba(234,238,244,0.18)] bg-[rgba(21,41,79,0.7)] shadow-[0_0_30px_rgba(104,150,220,0.18)] hover:shadow-[0_8px_36px_rgba(104,150,220,0.28)]"
             : "border-[var(--border)] bg-[var(--surface)]"
         } ${contentClassName ?? ""}`}
       >

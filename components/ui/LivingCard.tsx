@@ -35,7 +35,7 @@ export default function LivingCard({ children, className }: LivingCardProps) {
       innerRef.current.style.transform = `rotateX(${-(y - 0.5) * 6}deg) rotateY(${(x - 0.5) * 6}deg)`;
     }
     if (glowRef.current) {
-      glowRef.current.style.background = `radial-gradient(circle at ${x * 100}% ${y * 100}%, rgba(199,162,58,0.12) 0%, transparent 65%)`;
+      glowRef.current.style.background = `radial-gradient(circle at ${x * 100}% ${y * 100}%, rgba(104,150,220,0.12) 0%, transparent 65%)`;
       glowRef.current.style.opacity = "1";
     }
   }, []);

@@ -39,7 +39,7 @@ export const HERO_SCENES: HeroScene[] = [
     problemHeadline: "Excel, Tally, WhatsApp?",
     problemSubtext: "Work keeps breaking across too many tools.",
     solutionHeadline: "Unify operations in Odoo with AI.",
-    solutionSubtext: "SGC Tech AI centralizes CRM, documents, and approvals.",
+    solutionSubtext: "Tachimao centralizes CRM, documents, and approvals.",
     highlightNumber: "AED 72M Recovered",
     industryTag: "all"
   },
@@ -63,7 +63,7 @@ export const HERO_SCENES: HeroScene[] = [
     problemHeadline: "Commission disputes slowing cashflow?",
     problemSubtext: "Approvals stall when numbers do not match.",
     solutionHeadline: "Automate commissions and approvals.",
-    solutionSubtext: "SGC Tech AI locks the rules before the payout stage.",
+    solutionSubtext: "Tachimao locks the rules before the payout stage.",
     highlightNumber: "−90% disputes",
     industryTag: "real-estate"
   },
@@ -87,7 +87,7 @@ export const HERO_SCENES: HeroScene[] = [
     problemHeadline: "Facing UAE compliance drift?",
     problemSubtext: "VAT, CT, PDPL, and goAML need structure.",
     solutionHeadline: "Lock in controls before risk grows.",
-    solutionSubtext: "SGC Tech AI sets the compliance layer around your process.",
+    solutionSubtext: "Tachimao sets the compliance layer around your process.",
     highlightNumber: "Law 7-2025",
     industryTag: "all"
   },
@@ -99,7 +99,7 @@ export const HERO_SCENES: HeroScene[] = [
     problemHeadline: "Can you trust the latest numbers?",
     problemSubtext: "Reports are stale before decisions are made.",
     solutionHeadline: "Track live KPIs in one command center.",
-    solutionSubtext: "SGC Tech AI keeps finance and ops on the same view.",
+    solutionSubtext: "Tachimao keeps finance and ops on the same view.",
     highlightNumber: "real time",
     industryTag: "trading"
   },

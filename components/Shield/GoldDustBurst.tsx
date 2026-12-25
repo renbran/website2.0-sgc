@@ -14,7 +14,7 @@ interface GoldDustBurstProps {
 // Brighter/warmer than the ambient GoldDustParticles' muted GOLD — this is a
 // foreground impact cue and needs to read clearly against the shield, not
 // blend into the background scatter.
-const BURST_COLOR = "#FFE9A8";
+const BURST_COLOR = "#C5D1E2";
 const COUNT = 160;
 const MAX_RADIUS = 4.2;
 

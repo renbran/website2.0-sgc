@@ -36,7 +36,7 @@ export default function GoldDrawIn() {
     return (
       <div
         aria-hidden
-        className="mx-auto mb-2 h-px w-full max-w-md bg-gradient-to-r from-transparent via-[rgba(199,162,58,0.12)] to-transparent"
+        className="mx-auto mb-2 h-px w-full max-w-md bg-gradient-to-r from-transparent via-[rgba(104,150,220,0.12)] to-transparent"
       />
     );
   }
@@ -44,7 +44,7 @@ export default function GoldDrawIn() {
     <div
       ref={ref}
       aria-hidden
-      className="mx-auto mb-2 h-px w-full max-w-md origin-left bg-gradient-to-r from-transparent via-[rgba(199,162,58,0.25)] to-transparent"
+      className="mx-auto mb-2 h-px w-full max-w-md origin-left bg-gradient-to-r from-transparent via-[rgba(104,150,220,0.25)] to-transparent"
       style={{
         transform: shown ? "scaleX(1)" : "scaleX(0)",
         transition: "transform 1.2s cubic-bezier(0.22, 1, 0.36, 1)",

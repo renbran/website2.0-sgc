@@ -8,15 +8,15 @@ import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
 import { IDS } from "@/lib/schema";
 
 const DESCRIPTION =
-  "How Scholarix Global Consultants FZCO (SGC Tech AI) collects, uses and protects personal data on sgctech.ai under UAE PDPL.";
+  "How Scholarix Global Consultants FZCO (Tachimao) collects, uses and protects personal data on sgctech.ai under UAE PDPL.";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy — SGC Tech AI",
+  title: "Privacy Policy — Tachimao",
   description: DESCRIPTION,
   alternates: { canonical: "/privacy" },
   robots: { index: true, follow: true },
   openGraph: {
-    title: "Privacy Policy — SGC Tech AI",
+    title: "Privacy Policy — Tachimao",
     description: DESCRIPTION,
     url: "https://sgctech.ai/privacy",
     type: "website",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Privacy Policy — SGC Tech AI",
+    title: "Privacy Policy — Tachimao",
     description: DESCRIPTION,
     images: ["/opengraph-image"],
   },
@@ -71,7 +71,7 @@ const yourRights = [
 const structuredData = {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  name: "Privacy Policy — SGC Tech AI",
+  name: "Privacy Policy — Tachimao",
   url: "https://sgctech.ai/privacy",
   inLanguage: "en-AE",
   isPartOf: { "@id": IDS.website },
@@ -110,7 +110,7 @@ export default function PrivacyPage() {
             <p className="mt-6 text-[0.98rem] leading-[1.75] text-text-secondary">
               This policy explains how{" "}
               <span className="font-semibold text-[var(--sgc-text-primary)]">
-                Scholarix Global Consultants FZCO (trading as SGC Tech AI)
+                Scholarix Global Consultants FZCO (trading as Tachimao, formerly SGC Tech AI)
               </span>{" "}
               handles personal data collected through{" "}
               <Link
@@ -165,7 +165,7 @@ export default function PrivacyPage() {
                 >
                   <span
                     style={{ fontFamily: "var(--font-mono)" }}
-                    className="mt-0.5 inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-[rgba(199,162,58,0.3)] text-[0.78rem] font-bold text-[var(--accent)]"
+                    className="mt-0.5 inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-[rgba(104,150,220,0.3)] text-[0.78rem] font-bold text-[var(--accent)]"
                   >
                     {String(i + 1).padStart(2, "0")}
                   </span>
@@ -301,13 +301,13 @@ export default function PrivacyPage() {
 
           <PrivacySection
             number="09"
-            title="Google user data (app.sgctech.ai)"
-            intro="This section applies specifically to app.sgctech.ai, our Odoo-based workspace for team members and client-portal users. It does not apply to sgctech.ai, which does not request Google sign-in or any Google API access."
+            title="Google user data (app.tachimao.com)"
+            intro="This section applies specifically to app.tachimao.com, our Odoo-based workspace for team members and client-portal users. It does not apply to sgctech.ai, which does not request Google sign-in or any Google API access."
           >
             <p className="text-[0.92rem] leading-[1.7] text-[var(--sgc-text-muted)]">
-              app.sgctech.ai offers &quot;Sign in with Google&quot; as one login
+              app.tachimao.com offers &quot;Sign in with Google&quot; as one login
               option for its workspace, alongside email/password and passkey
-              sign-in. Once signed in, app.sgctech.ai can also connect to
+              sign-in. Once signed in, app.tachimao.com can also connect to
               Google Calendar, Google Meet, and Google Drive for the specific,
               narrow purposes below. We request only the following:
             </p>
@@ -341,7 +341,7 @@ export default function PrivacyPage() {
                   Drive (.../auth/drive.file) —
                 </span>{" "}
                 used only to store and retrieve automated database backup
-                files that app.sgctech.ai itself creates in your Drive. This
+                files that app.tachimao.com itself creates in your Drive. This
                 scope cannot see or touch any other file already in your
                 Drive.
               </li>
@@ -351,11 +351,11 @@ export default function PrivacyPage() {
               <span className="font-semibold text-[var(--sgc-text-primary)]">
                 Storage and security —
               </span>{" "}
-              app.sgctech.ai is self-hosted on SGC Tech AI&apos;s own server
+              app.tachimao.com is self-hosted on Tachimao&apos;s own server
               infrastructure, not a third-party cloud platform. Your Google
               profile data and OAuth tokens are stored in the Odoo database on
               that infrastructure, and access is restricted to authorized
-              SGC Tech AI administrators. Calendar events and Meet spaces
+              Tachimao administrators. Calendar events and Meet spaces
               created through the app live in your own Google Account, the
               same as if you created them yourself. Backup files created by
               the Drive integration are stored in your connected Google
@@ -367,9 +367,8 @@ export default function PrivacyPage() {
                 Sharing —
               </span>{" "}
               We do not sell Google user data or use it for advertising. Because
-              app.sgctech.ai is self-hosted, no third-party platform processor
-              handles this data on our behalf; it is not shared beyond SGC Tech
-              AI, except if compelled by a lawful UAE order.
+              app.tachimao.com is self-hosted, no third-party platform processor
+              handles this data on our behalf; it is not shared beyond Tachimao, except if compelled by a lawful UAE order.
             </p>
 
             <p className="mt-4 text-[0.92rem] leading-[1.7] text-[var(--sgc-text-muted)]">
@@ -390,7 +389,7 @@ export default function PrivacyPage() {
               <span className="font-semibold text-[var(--sgc-text-primary)]">
                 Your control —
               </span>{" "}
-              You can review or revoke app.sgctech.ai&apos;s access to your
+              You can review or revoke app.tachimao.com&apos;s access to your
               Google account at any time at{" "}
               <a
                 href="https://myaccount.google.com/permissions"
@@ -398,7 +397,7 @@ export default function PrivacyPage() {
               >
                 myaccount.google.com/permissions
               </a>
-              . To request deletion of data already synced to app.sgctech.ai,
+              . To request deletion of data already synced to app.tachimao.com,
               email{" "}
               <a
                 href="mailto:privacy@sgctech.ai"
@@ -413,7 +412,7 @@ export default function PrivacyPage() {
               <span className="font-semibold text-[var(--sgc-text-primary)]">
                 Limited Use disclosure —
               </span>{" "}
-              SGC Tech AI&apos;s use and transfer to any other app of
+              Tachimao&apos;s use and transfer to any other app of
               information received from Google APIs will adhere to the{" "}
               <a
                 href="https://developers.google.com/terms/api-services-user-data-policy"

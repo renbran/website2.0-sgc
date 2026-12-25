@@ -81,7 +81,7 @@ function PulsingDot() {
   return (
     <mesh>
       <sphereGeometry args={[0.12, 16, 16]} />
-      <meshBasicMaterial color="#C7A23A" />
+      <meshBasicMaterial color="#6896DC" />
     </mesh>
   );
 }
@@ -102,7 +102,7 @@ export default function HelixCanvas({
       frameloop="demand"
       dpr={isMobile ? [1, 1.25] : [1, 1.75]}
       camera={{ position: [0, -5.25, 7.5], fov: 65 }}
-      style={{ background: "#080B11", width: "100%", height: "100%" }}
+      style={{ background: "#071229", width: "100%", height: "100%" }}
     >
       <DemandInvalidator />
       <Suspense fallback={<PulsingDot />}>

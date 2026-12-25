@@ -12,13 +12,13 @@ import EngagementTiers from "@/components/about/EngagementTiers";
 import AboutCTA from "@/components/about/AboutCTA";
 
 export const metadata: Metadata = {
-  title: "About — SGC Tech AI | CPA-Led Odoo & AI Team in Dubai",
+  title: "About — Tachimao | CPA-Led Odoo & AI Team in Dubai",
   description:
-    "SGC Tech AI is a Dubai-based team of CPAs and CIAs delivering Odoo ERP, AI finance automation and CFO advisory for UAE mid-market companies.",
+    "Tachimao is a Dubai-based team of CPAs and CIAs delivering Odoo ERP, AI finance automation and CFO advisory for UAE mid-market companies.",
   alternates: { canonical: "/about" },
   robots: { index: true, follow: true },
   keywords: [
-    "SGC Tech AI team",
+    "Tachimao team",
     "Odoo consultant Dubai",
     "CPA CIA practitioners UAE",
     "UAE mid-market consultancy",
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     "UAE finance operations team",
   ],
   openGraph: {
-    title: "About Us — SGC Tech AI",
+    title: "About Us — Tachimao",
     description:
       "A Dubai-based team of CPAs and CIAs delivering Odoo ERP, AI automation and CFO advisory for UAE mid-market companies.",
     type: "website",
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "About SGC Tech AI",
+    title: "About Tachimao",
     description:
       "Built by operators, not consultants. CPAs and CIAs who diagnose before they prescribe.",
     images: ["/opengraph-image"],

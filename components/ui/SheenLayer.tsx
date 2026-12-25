@@ -15,7 +15,7 @@ export default function SheenLayer() {
         className="absolute inset-y-0 left-0 w-1/3 sgc-sheen"
         style={{
           background:
-            "linear-gradient(90deg, transparent 0%, rgba(199,162,58,0.06) 50%, transparent 100%)",
+            "linear-gradient(90deg, transparent 0%, rgba(104,150,220,0.06) 50%, transparent 100%)",
         }}
       />
       <style>{`

@@ -212,11 +212,11 @@ export default function DiamondScrollHero() {
           height: "100dvh",
           width: "100%",
           overflow: "hidden",
-          backgroundColor: "#080B11",
+          backgroundColor: "#071229",
           zIndex: 1,
         }}
       >
-        {/* Deferred canvas wrapper — fades in over the #080B11 ground once the
+        {/* Deferred canvas wrapper — fades in over the #071229 ground once the
             splash clears, so the WebGL mount is never visible as a pop.
             Normal-flow (height:100%) rather than absolute: the sticky div is
             only positioned after GSAP pinning, so an absolute wrapper would
@@ -251,10 +251,10 @@ export default function DiamondScrollHero() {
             inset: 0,
             pointerEvents: "none",
             zIndex: 2,
-            background: "radial-gradient(ellipse 70% 70% at 50% 50%, transparent 50%, rgba(8,11,17,0.65) 100%)",
+            background: "radial-gradient(ellipse 70% 70% at 50% 50%, transparent 50%, rgba(7,18,41,0.65) 100%)",
           }}
         />
-        {/* SGC brand watermark — near-invisible, sits above canvas, below all UI.
+        {/* Tachimao brand watermark — near-invisible, sits above canvas, below all UI.
             Rendered as a CSS background rather than an <img>: it is decorative
             at 5.5% opacity, and as an <img> it was the measured LCP element —
             blocking the real content's paint. Background images are not LCP
@@ -269,7 +269,7 @@ export default function DiamondScrollHero() {
             transform: "translate(-50%, -50%)",
             width: "clamp(260px, 38vw, 520px)",
             aspectRatio: "1 / 1",
-            backgroundImage: "url('/images/sgc-logo-mark.webp')",
+            backgroundImage: "url('/images/tachimao-logo-mark.webp')",
             backgroundSize: "contain",
             backgroundRepeat: "no-repeat",
             backgroundPosition: "center",
@@ -314,7 +314,7 @@ export default function DiamondScrollHero() {
           }}
         >
           <p style={{
-            color: "#C7A23A",
+            color: "#6896DC",
             fontSize: "0.65rem",
             letterSpacing: "0.2em",
             textTransform: "uppercase",
@@ -331,7 +331,7 @@ export default function DiamondScrollHero() {
             fill="none"
             style={{ margin: "0 auto", display: "block", animation: "sgc-bounce 1.8s ease-in-out infinite" }}
           >
-            <path d="M12 5v14M5 12l7 7 7-7" stroke="#C7A23A" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+            <path d="M12 5v14M5 12l7 7 7-7" stroke="#6896DC" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
           </svg>
           <style>{`
             @keyframes sgc-bounce {

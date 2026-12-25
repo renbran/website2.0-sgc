@@ -8,7 +8,7 @@
 // A — Chaos:      scattered shards drift (echo of the pre-Odoo mess)
 // B — One System: shards spiral into a mini double-helix (echo of Act 1)
 // C — Protected:  shards lock onto the hex cluster + frame draws (echo of Act 2)
-// D — Outcome:    SGC beacon mark + stat counters, handoff to SectionEight
+// D — Outcome:    Tachimao beacon mark + stat counters, handoff to SectionEight
 export const PHASE_A_END = 0.30;
 export const PHASE_B_END = 0.58;
 export const PHASE_C_END = 0.84;
@@ -82,7 +82,7 @@ export function activeCaptionIndex(p: number): number {
 export const STATS_AT = 0.88;
 
 // ─── Palette (design tokens, 3D-legal colors only) ──────────────────────
-export const GOLD = "#C7A23A";
-export const GOLD_SOFT = "#D4A574";
+export const GOLD = "#6896DC";
+export const GOLD_SOFT = "#8BAFE4";
 export const CYAN = "#3FA9F5";
-export const BG = "#080B11";
+export const BG = "#071229";

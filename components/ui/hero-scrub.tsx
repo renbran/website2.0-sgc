@@ -64,8 +64,8 @@ export function HeroScrub({
   frameUrl,
   titleTop,
   titleBottom,
-  bgClassName = "bg-[#080B11]",
-  accentHex = "#C7A23A",
+  bgClassName = "bg-[#071229]",
+  accentHex = "#6896DC",
   defaultAspect = 16 / 9,
   titleTopFontFamily,
   titleTopClassName,
@@ -399,7 +399,7 @@ export function HeroScrub({
                 className="absolute inset-y-0 -left-1/2 w-1/3"
                 style={{
                   background:
-                    "linear-gradient(115deg, transparent 0%, rgba(255,236,179,0.55) 50%, transparent 100%)",
+                    "linear-gradient(115deg, transparent 0%, rgba(204,214,230,0.55) 50%, transparent 100%)",
                   animation: "sgc-shimmer 2.4s ease-in-out infinite",
                 }}
               />
@@ -433,7 +433,7 @@ export function HeroScrub({
                 className="absolute inset-y-0 -left-1/2 w-1/3"
                 style={{
                   background:
-                    "linear-gradient(115deg, transparent 0%, rgba(255,236,179,0.55) 50%, transparent 100%)",
+                    "linear-gradient(115deg, transparent 0%, rgba(204,214,230,0.55) 50%, transparent 100%)",
                   animation: "sgc-shimmer 2.4s ease-in-out infinite",
                   animationDelay: "1.2s",
                 }}

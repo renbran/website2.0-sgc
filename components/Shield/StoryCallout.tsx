@@ -65,7 +65,7 @@ export default function StoryCallout({
               border: `1px solid ${GOLD}55`,
               borderRadius: "3px",
               padding: "1.1rem 1.3rem 1.2rem",
-              background: "rgba(8, 11, 17, 0.88)",
+              background: "rgba(7, 18, 41, 0.88)",
               backdropFilter: "blur(12px)",
               boxShadow: `0 0 30px ${GOLD}15, inset 0 1px 0 ${GOLD}20`,
             }}
@@ -107,7 +107,7 @@ export default function StoryCallout({
                 fontFamily: "var(--font-fraunces, Georgia, serif)",
                 fontSize: "clamp(0.95rem, 1.4vw, 1.15rem)",
                 fontWeight: 600,
-                color: "#F4F1EA",
+                color: "#EAEEF4",
                 lineHeight: 1.3,
                 marginBottom: "0.5rem",
               }}
@@ -119,7 +119,7 @@ export default function StoryCallout({
               style={{
                 fontFamily: "var(--font-inter, sans-serif)",
                 fontSize: "0.78rem",
-                color: "rgba(244, 241, 234, 0.6)",
+                color: "rgba(234, 238, 244, 0.6)",
                 lineHeight: 1.7,
               }}
             >

@@ -55,9 +55,9 @@ const BASE =
 
 const VARIANTS: Record<Variant, string> = {
   primary:
-    "bg-gold-gradient text-[var(--bg)] hover:scale-[1.03] hover:shadow-[0_0_22px_rgba(199,162,58,0.35)]",
+    "bg-gold-gradient text-[var(--bg)] hover:scale-[1.03] hover:shadow-[0_0_22px_rgba(104,150,220,0.35)]",
   secondary:
-    "border border-[rgba(199,162,58,0.35)] text-[var(--sgc-cyan)] hover:border-[var(--accent)] hover:bg-[rgba(199,162,58,0.08)]",
+    "border border-[rgba(104,150,220,0.35)] text-[var(--sgc-cyan)] hover:border-[var(--accent)] hover:bg-[rgba(104,150,220,0.08)]",
 };
 
 const TONES: Record<Tone, string> = {

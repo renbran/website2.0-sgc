@@ -36,7 +36,7 @@ export default function CinematicCaption({ activeIndex }: CinematicCaptionProps)
             fontWeight: 600,
             letterSpacing: "0.22em",
             textTransform: "uppercase",
-            color: "rgba(199,162,58,0.6)",
+            color: "rgba(104,150,220,0.6)",
           }}
         >
           {String(activeIndex + 1).padStart(2, "0")}&nbsp;/&nbsp;08
@@ -46,7 +46,7 @@ export default function CinematicCaption({ activeIndex }: CinematicCaptionProps)
           style={{
             width: "4rem",
             height: "1px",
-            background: "rgba(199,162,58,0.2)",
+            background: "rgba(104,150,220,0.2)",
             position: "relative",
             overflow: "hidden",
           }}
@@ -55,7 +55,7 @@ export default function CinematicCaption({ activeIndex }: CinematicCaptionProps)
             style={{
               position: "absolute",
               inset: 0,
-              background: "#C7A23A",
+              background: "#6896DC",
               transformOrigin: "left",
               transform: `scaleX(${(activeIndex + 1) / 8})`,
               transition: "transform 0.6s cubic-bezier(0.4, 0, 0.2, 1)",
@@ -95,7 +95,7 @@ export default function CinematicCaption({ activeIndex }: CinematicCaptionProps)
               height: "36px",
               margin: "0 auto 0.875rem",
               background:
-                "repeating-linear-gradient(to bottom, #C7A23A 0px, #C7A23A 4px, transparent 4px, transparent 8px)",
+                "repeating-linear-gradient(to bottom, #6896DC 0px, #6896DC 4px, transparent 4px, transparent 8px)",
               opacity: 0.5,
             }}
           />
@@ -105,7 +105,7 @@ export default function CinematicCaption({ activeIndex }: CinematicCaptionProps)
               fontSize: "clamp(1.1rem, 2vw, 1.65rem)",
               fontWeight: 700,
               lineHeight: 1.25,
-              color: "#F4F1E8",
+              color: "#E8EDF4",
               textShadow: "0 2px 24px rgba(0,0,0,0.85)",
               marginBottom: "0.5rem",
             }}
@@ -117,7 +117,7 @@ export default function CinematicCaption({ activeIndex }: CinematicCaptionProps)
               fontFamily: "var(--font-inter, sans-serif)",
               fontSize: "clamp(0.8rem, 1vw, 0.95rem)",
               lineHeight: 1.7,
-              color: "rgba(199,162,58,0.8)",
+              color: "rgba(104,150,220,0.8)",
               textShadow: "0 1px 12px rgba(0,0,0,0.9)",
             }}
           >
@@ -132,8 +132,8 @@ export default function CinematicCaption({ activeIndex }: CinematicCaptionProps)
                 gap: "0.5rem",
                 marginTop: "1.5rem",
                 padding: "0.7rem 1.5rem",
-                background: "#C7A23A",
-                color: "#080B11",
+                background: "#6896DC",
+                color: "#071229",
                 fontFamily: "var(--font-inter, sans-serif)",
                 fontSize: "0.875rem",
                 fontWeight: 600,

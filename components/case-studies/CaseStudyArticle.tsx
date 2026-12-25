@@ -90,7 +90,7 @@ export default function CaseStudyArticle({
 
         <div className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1 text-[0.78rem] text-[var(--sgc-text-muted)]">
           <a href="/about" className="font-semibold text-[var(--accent)] hover:underline">
-            SGC Tech AI
+            Tachimao
           </a>
           <span>· Client anonymized on request · figures from a signed case study</span>
           <span>· Published {formatDate(publishedDate)}</span>

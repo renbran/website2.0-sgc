@@ -87,7 +87,7 @@ export default function IndustriesGrid() {
                     />
                     <div
                       aria-hidden
-                      className="absolute inset-0 bg-gradient-to-t from-[var(--surface)] via-[rgba(16,22,31,0.15)] to-transparent"
+                      className="absolute inset-0 bg-gradient-to-t from-[var(--surface)] via-[rgba(12,27,58,0.15)] to-transparent"
                     />
                     <div className="absolute bottom-3 left-3 flex h-11 w-11 items-center justify-center rounded-lg bg-[var(--sgc-black)] shadow-[0_4px_14px_rgba(0,0,0,0.4)]">
                       <Icon size={18} aria-hidden className="text-[var(--accent)]" />

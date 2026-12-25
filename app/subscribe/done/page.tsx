@@ -5,7 +5,7 @@ import SectionEyebrow from "@/components/ui/SectionEyebrow";
 import SubscribeStatus from "@/components/layer3/SubscribeStatus";
 
 export const metadata: Metadata = {
-  title: "Your subscription — SGC Tech AI",
+  title: "Your subscription — Tachimao",
   robots: { index: false, follow: false },
 };
 

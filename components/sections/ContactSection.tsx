@@ -10,9 +10,9 @@ import CtaButton from "@/components/ui/CtaButton";
 
 const WHATSAPP_NUMBER = "971521985231";
 const WHATSAPP_PRESET = {
-  audit: "Hi SGC, I'd like to book a Finance Operations Audit.",
-  implementation: "Hi SGC, we're ready to start Direct Implementation.",
-  founder: "Hi SGC, I'd like to book a Founder Call.",
+  audit: "Hi Tachimao, I'd like to book a Finance Operations Audit.",
+  implementation: "Hi Tachimao, we're ready to start Direct Implementation.",
+  founder: "Hi Tachimao, I'd like to book a Founder Call.",
 };
 
 type ContactOption = {

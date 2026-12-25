@@ -11,7 +11,7 @@ const DESCRIPTION =
   "A 6-stage recovery methodology — Stabilize, Audit, Recovery Plan, Rescue/Rebuild, Validate, Handover — for broken or abandoned Odoo deployments.";
 
 export const metadata: Metadata = {
-  title: "Odoo Implementation Rescue Dubai — SGC Tech AI",
+  title: "Odoo Implementation Rescue Dubai — Tachimao",
   description: DESCRIPTION,
   alternates: { canonical: "/services/odoo-implementation-rescue" },
   robots: { index: true, follow: true },
@@ -96,7 +96,7 @@ export default function OdooRescuePage() {
             headline: TITLE,
             summary: DESCRIPTION,
             slug: "odoo-implementation-rescue",
-            authorName: "SGC Tech AI",
+            authorName: "Tachimao",
             authorHref: "/about",
             publishedDate: "2026-09-02",
             updatedDate: "2026-09-02",
@@ -141,7 +141,7 @@ export default function OdooRescuePage() {
           },
         ]}
         faqs={faqs}
-        authorName="SGC Tech AI"
+        authorName="Tachimao"
         authorHref="/about"
         authorCredentials="Practitioner-led · Dubai, UAE · DIEZ Licensed"
         publishedDate="2026-09-02"

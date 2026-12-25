@@ -188,7 +188,7 @@ export default function CaseStudySection() {
         <p className="mt-3">
           This brokerage was running on spreadsheets, handwritten records, and a Bitrix CRM
           disconnected from accounting, invoicing, or deal management — an estimated 247.5
-          back-office staff-hours a week lost to manual admin. SGC implemented an end-to-end Odoo
+          back-office staff-hours a week lost to manual admin. Tachimao implemented an end-to-end Odoo
           ERP, integrating Bitrix rather than replacing it.
         </p>
         <p>

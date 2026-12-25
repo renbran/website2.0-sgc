@@ -56,7 +56,7 @@ function HeroHeadlineH1({
         fontWeight: 700,
         lineHeight: 1.2,
         letterSpacing,
-        color: "#D4A574",
+        color: "#8BAFE4",
         margin: 0,
         ...(textAlign ? { textAlign } : {}),
       }}
@@ -185,7 +185,7 @@ export default function HeroIntroOverlay({
         width: "2px",
         marginLeft: "2px",
         animation: "sgc-blink 0.9s step-end infinite",
-        color: "#D4A574",
+        color: "#8BAFE4",
       }}
     >
       |
@@ -208,7 +208,7 @@ export default function HeroIntroOverlay({
             position: "absolute",
             inset: 0,
             background:
-              "radial-gradient(ellipse 90% 75% at 50% 50%, rgba(8,11,17,0.92) 0%, rgba(8,11,17,0.60) 65%, rgba(8,11,17,0.15) 100%)",
+              "radial-gradient(ellipse 90% 75% at 50% 50%, rgba(7,18,41,0.92) 0%, rgba(7,18,41,0.60) 65%, rgba(7,18,41,0.15) 100%)",
             pointerEvents: "none",
           }}
         />
@@ -227,14 +227,14 @@ export default function HeroIntroOverlay({
           }}
         >
           {gracefulImg({
-            src: "/images/diamonds/final-logo-nav.png",
-            alt: "SGC Tech AI",
+            src: "/images/diamonds/tachimao-nav.png",
+            alt: "Tachimao",
             style: { width: "clamp(160px, 28vw, 280px)", height: "auto", display: "block" },
           })}
           <p
             style={{
               fontFamily: "var(--font-mono)",
-              color: "#F4F1E8",
+              color: "#E8EDF4",
               fontSize: "clamp(0.6rem, 1vw, 0.78rem)",
               letterSpacing: "0.22em",
               textTransform: "uppercase",
@@ -256,7 +256,7 @@ export default function HeroIntroOverlay({
               fontFamily: "var(--font-inter, sans-serif)",
               fontSize: "clamp(0.9rem, 1.5vw, 1.05rem)",
               lineHeight: 1.7,
-              color: "#C8B89A",
+              color: "#8BAFE4",
               letterSpacing: "0.01em",
               textAlign: "center",
               margin: 0,
@@ -268,7 +268,7 @@ export default function HeroIntroOverlay({
         </div>
         {gracefulImg({
           ref: markRef,
-          src: "/images/sgc-logo-mark.webp",
+          src: "/images/tachimao-logo-mark.webp",
           width: 160,
           height: 160,
           alt: "",
@@ -297,7 +297,7 @@ export default function HeroIntroOverlay({
         style={{
           position: "absolute",
           inset: 0,
-          background: "rgba(8,11,17,0.45)",
+          background: "rgba(7,18,41,0.45)",
           pointerEvents: "none",
         }}
       />
@@ -307,7 +307,7 @@ export default function HeroIntroOverlay({
           position: "absolute",
           inset: 0,
           background:
-            "radial-gradient(ellipse 90% 75% at 50% 50%, rgba(8,11,17,0.88) 0%, rgba(8,11,17,0.55) 60%, rgba(8,11,17,0.10) 100%)",
+            "radial-gradient(ellipse 90% 75% at 50% 50%, rgba(7,18,41,0.88) 0%, rgba(7,18,41,0.55) 60%, rgba(7,18,41,0.10) 100%)",
           pointerEvents: "none",
         }}
       />
@@ -319,7 +319,7 @@ export default function HeroIntroOverlay({
           position: "absolute",
           top: 0, left: 0,
           width: "50%", height: "100%",
-          borderRight: "1px solid rgba(199,162,58,0.1)",
+          borderRight: "1px solid rgba(104,150,220,0.1)",
         }}
       />
 
@@ -330,7 +330,7 @@ export default function HeroIntroOverlay({
           position: "absolute",
           top: 0, right: 0,
           width: "50%", height: "100%",
-          borderLeft: "1px solid rgba(199,162,58,0.1)",
+          borderLeft: "1px solid rgba(104,150,220,0.1)",
         }}
       />
 
@@ -349,8 +349,8 @@ export default function HeroIntroOverlay({
         }}
       >
         {gracefulImg({
-          src: "/images/diamonds/final-logo-nav.webp",
-          alt: "SGC Tech AI",
+          src: "/images/diamonds/tachimao-nav.webp",
+          alt: "Tachimao",
           width: 560,
           height: 152,
           style: { width: "clamp(160px, 28vw, 280px)", height: "auto", display: "block" },
@@ -358,7 +358,7 @@ export default function HeroIntroOverlay({
         <p
           style={{
             fontFamily: "var(--font-mono)",
-            color: "#F4F1E8",
+            color: "#E8EDF4",
             fontSize: "clamp(0.6rem, 1vw, 0.78rem)",
             letterSpacing: "0.22em",
             textTransform: "uppercase",
@@ -427,7 +427,7 @@ export default function HeroIntroOverlay({
             fontFamily: "var(--font-inter, sans-serif)",
             fontSize: "clamp(0.9rem, 1.5vw, 1.05rem)",
             lineHeight: 1.7,
-            color: "#C8B89A",
+            color: "#8BAFE4",
             letterSpacing: "0.01em",
             margin: 0,
             maxWidth: "62ch",
@@ -440,7 +440,7 @@ export default function HeroIntroOverlay({
       {/* MARK */}
       {gracefulImg({
         ref: markRef,
-        src: "/images/sgc-logo-mark.webp",
+        src: "/images/tachimao-logo-mark.webp",
         width: 160,
         height: 160,
         alt: "",

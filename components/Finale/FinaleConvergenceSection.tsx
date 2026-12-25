@@ -24,7 +24,7 @@ const prefetchFinaleCanvas = () => import("./FinaleCanvas");
 
 // Act 3 — "Convergence": a 400vh pinned recap of the whole site story.
 // Chaos shards → mini helix (Act 1 echo) → hex shield (Act 2 echo) →
-// SGC mark + outcomes, releasing into the SectionEight letter + CTA.
+// Tachimao mark + outcomes, releasing into the SectionEight letter + CTA.
 export default function FinaleConvergenceSection() {
   const containerRef = useRef<HTMLDivElement>(null);
   const scrollProgressRef = useRef(0);
@@ -189,7 +189,7 @@ export default function FinaleConvergenceSection() {
       id="finale"
       style={{ height: "400vh", position: "relative", scrollMarginTop: "5rem" }}
     >
-      <h2 className="sr-only">The SGC journey, summarized</h2>
+      <h2 className="sr-only">The Tachimao journey, summarized</h2>
       <div
         style={{
           position: "sticky",
@@ -197,7 +197,7 @@ export default function FinaleConvergenceSection() {
           height: "100dvh",
           width: "100%",
           overflow: "hidden",
-          backgroundColor: "#080B11",
+          backgroundColor: "#071229",
           zIndex: 1,
           opacity: entranceVisible ? 1 : 0,
           transform: entranceVisible ? "scale(1)" : "scale(0.96)",
@@ -223,7 +223,7 @@ export default function FinaleConvergenceSection() {
             pointerEvents: "none",
             zIndex: 2,
             background:
-              "radial-gradient(ellipse 70% 70% at 50% 50%, transparent 48%, rgba(8,11,17,0.7) 100%)",
+              "radial-gradient(ellipse 70% 70% at 50% 50%, transparent 48%, rgba(7,18,41,0.7) 100%)",
           }}
         />
 

@@ -38,7 +38,7 @@ export const PRIMARY_NAV: NavEntry[] = [
 /** Every page in the menu, dropdowns flattened, in menu order (the footer lists these). */
 export const NAV_LINKS: NavItem[] = PRIMARY_NAV.flatMap((entry) => (isNavGroup(entry) ? entry.items : [entry]));
 
-export const APP_PORTAL_URL = "https://app.sgctech.ai/web/login";
+export const APP_PORTAL_URL = "https://app.tachimao.com/web/login";
 
 /** A menu item is current on its own page and on the pages below it (/subscribe/done). */
 export function isActivePath(pathname: string | null, href: string): boolean {

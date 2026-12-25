@@ -11,7 +11,7 @@ const DESCRIPTION =
   "Real, published pricing: Odoo implementation from AED 14,000 (min. AED 24,000), a mandatory 20%/year AMC, and an AED 875/month subscription tier.";
 
 export const metadata: Metadata = {
-  title: "Odoo Implementation Cost UAE — SGC Tech AI",
+  title: "Odoo Implementation Cost UAE — Tachimao",
   description: DESCRIPTION,
   alternates: { canonical: "/services/odoo-implementation-uae" },
   robots: { index: true, follow: true },
@@ -107,7 +107,7 @@ export default function OdooImplementationCostPage() {
             headline: TITLE,
             summary: DESCRIPTION,
             slug: "odoo-implementation-uae",
-            authorName: "SGC Tech AI",
+            authorName: "Tachimao",
             authorHref: "/about",
             publishedDate: "2026-09-02",
             updatedDate: "2026-09-02",
@@ -117,7 +117,7 @@ export default function OdooImplementationCostPage() {
       <ServiceArticle
         eyebrow="ODOO IMPLEMENTATION · PRICING"
         h1={TITLE}
-        answerBlock="Odoo implementation at SGC Tech AI starts at AED 14,000 for the foundation build, with a minimum qualifying deal of AED 24,000 once module blocks are scoped in Discovery. Every implementation carries a mandatory Annual Maintenance Contract priced at 20% of the implementation price per year — fixed, published, no hidden fees."
+        answerBlock="Odoo implementation at Tachimao starts at AED 14,000 for the foundation build, with a minimum qualifying deal of AED 24,000 once module blocks are scoped in Discovery. Every implementation carries a mandatory Annual Maintenance Contract priced at 20% of the implementation price per year — fixed, published, no hidden fees."
         shortAnswer={[
           "Foundation build: AED 14,000, ~25-hour base scope, fixed price",
           "Minimum qualifying deal: AED 24,000 once module blocks are scoped",
@@ -157,7 +157,7 @@ export default function OdooImplementationCostPage() {
           ],
         }}
         faqs={faqs}
-        authorName="SGC Tech AI"
+        authorName="Tachimao"
         authorHref="/about"
         authorCredentials="Practitioner-led · Dubai, UAE · DIEZ Licensed"
         publishedDate="2026-09-02"

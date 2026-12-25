@@ -50,7 +50,7 @@ export default function ProblemSection() {
   return (
     <section id="problem" aria-label="THE PROBLEM" className="relative scroll-mt-20 bg-[var(--bg)] pt-10 pb-14 md:pt-14 md:pb-20">
       <ScrollParallax amplitude={20} className="pointer-events-none absolute inset-0">
-        <div aria-hidden className="absolute inset-x-0 top-0 h-1/2 bg-[radial-gradient(ellipse_at_50%_0%,rgba(199,162,58,0.05)_0%,transparent_70%)]" />
+        <div aria-hidden className="absolute inset-x-0 top-0 h-1/2 bg-[radial-gradient(ellipse_at_50%_0%,rgba(104,150,220,0.05)_0%,transparent_70%)]" />
       </ScrollParallax>
       <GoldDrawIn />
 
@@ -69,7 +69,7 @@ export default function ProblemSection() {
         layout="lumiere"
         background="dark"
         pullQuote="Three problems compound quietly inside UAE mid-market firms. They look like busy weeks on the surface."
-        pullQuoteAttribution="SGC Tech AI · Operations Audit"
+        pullQuoteAttribution="Tachimao · Operations Audit"
         ctaText="Get your diagnosis"
         ctaHref="#contact"
       >

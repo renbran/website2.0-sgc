@@ -1,5 +1,5 @@
 // Accounting packages — production copy from "Vol 2 Commercial Packages, Pricing Page"
-// (SGC TECH AI Complete Business System v3.1, 22 Oct 2026). Prices exclude 5% VAT.
+// (TACHIMAO Complete Business System v3.1, 22 Oct 2026). Prices exclude 5% VAT.
 // The charge itself comes from the Odoo products (sgc_accounting_checkout): change a
 // price there and here together.
 

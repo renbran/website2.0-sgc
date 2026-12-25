@@ -8,7 +8,7 @@ import RevealOnScroll from "@/components/ui/RevealOnScroll";
 import PackageFlipCard from "@/components/accounting/PackageFlipCard";
 import { FAQ, MATRIX, ONBOARDING_FEE, PACKAGES, aed } from "@/content/accounting-packages";
 
-const TITLE = "Accounting Packages UAE from AED 399/month — SGC Tech AI";
+const TITLE = "Accounting Packages UAE from AED 399/month — Tachimao";
 const DESCRIPTION =
   "Professional accounting for UAE startups and SMEs with the system, the portal and the deadlines included. Five packages from AED 399 to AED 1,999 a month, excl. 5% VAT.";
 
@@ -136,13 +136,13 @@ export default function AccountingPage() {
           <div className="mx-auto mt-16 flex max-w-md flex-col gap-3">
             <Link
               href="/accounting/subscribe?package=start"
-              className={`${cta} bg-gold-gradient py-3.5 text-[var(--bg)] hover:shadow-[0_0_22px_rgba(199,162,58,0.35)]`}
+              className={`${cta} bg-gold-gradient py-3.5 text-[var(--bg)] hover:shadow-[0_0_22px_rgba(104,150,220,0.35)]`}
             >
               Get started from AED 399/month
             </Link>
             <Link
               href="/contact"
-              className={`${cta} border border-[rgba(199,162,58,0.5)] text-[var(--accent)] hover:bg-[rgba(199,162,58,0.06)]`}
+              className={`${cta} border border-[rgba(104,150,220,0.5)] text-[var(--accent)] hover:bg-[rgba(104,150,220,0.06)]`}
             >
               Book a 15-minute call
             </Link>

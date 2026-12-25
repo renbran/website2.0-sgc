@@ -26,11 +26,11 @@ export default function SectionEight() {
         subheading="Diagnose before we sell · Dubai 2026"
         imageSrc="/images/sections/human-team-collaboration.jpg"
         imageAlt="Team collaborating around a table in a modern office, representing hands-on finance partnership"
-        imageCaption="DUBAI, 2026 · SGC Tech AI"
+        imageCaption="DUBAI, 2026 · Tachimao"
         layout="lumiere"
         background="dark"
         pullQuote="We diagnose before we sell. If we can help, we'll show you exactly how. If we can't, we'll tell you that too."
-        pullQuoteAttribution="SGC Tech AI · Finance Operations Audit"
+        pullQuoteAttribution="Tachimao · Finance Operations Audit"
         ctaText="Meet the practitioners"
         ctaHref="#contact"
       >
@@ -38,7 +38,7 @@ export default function SectionEight() {
           <p key={i}>{para}</p>
         ))}
         <p className="!mt-8 font-semibold text-[var(--sgc-text-primary)]">
-          — The SGC Tech AI Team
+          — The Tachimao Team
         </p>
       </PremiumEditorialSection>
 
