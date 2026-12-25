@@ -95,7 +95,7 @@ export default function RootLayout({
       <head>
         {/* Site-wide entity graph — Organization (legal entity, DIEZ
             registered address, trade license) + LocalBusiness/ProfessionalService
-            (operating office, Al Rigga address, hours, parentOrganization →
+            (operating office, Murraqabat Road address, hours, parentOrganization →
             org) + WebSite. Stable @id values (lib/schema.ts) let per-page
             nodes (Service, BreadcrumbList, FAQPage) reference these via
             @id only. Two nodes exist because Google LocalBusiness requires

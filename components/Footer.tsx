@@ -69,8 +69,8 @@ export default function Footer() {
             <ul className="space-y-2 text-[0.82rem] leading-[1.7] text-[var(--sgc-text-muted)]">
               <li className="font-medium text-[var(--text-primary)]">Scholarix Global Consultants FZCO</li>
               <li>UAE Incorporated · Dubai</li>
-              <li>Maseed Building Office No. 304</li>
-              <li>119/12st, Al Rigga</li>
+              <li>Office 504, Al Hathboor</li>
+              <li>Murraqabat Road</li>
               <li>Dubai (AE) · United Arab Emirates</li>
               <li className="pt-1">Data processed per UAE PDPL</li>
             </ul>

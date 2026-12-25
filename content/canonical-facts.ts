@@ -47,13 +47,11 @@ export const ORG = {
   // that profile reinforces entity resolution; a single wrong word here
   // undermines it everywhere at once.
   operatingAddress: {
-    street: "Maseed Building Office No. 304, 119/12st, Al Rigga",
+    street: "Office 504, Al Hathboor, Murraqabat Road",
     locality: "Dubai",
     region: "Dubai",
     country: "AE",
-    // Al Rigga office, provided by founder via Google Maps pin (2026-09-02).
-    latitude: 25.266647311631466,
-    longitude: 55.31027795271349,
+    // Address given by founder 2026-12-26. No map pin yet; add latitude/longitude when provided.
   },
   hours: [
     { days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], opens: "09:00", closes: "18:00" },

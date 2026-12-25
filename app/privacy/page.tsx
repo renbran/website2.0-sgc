@@ -436,7 +436,7 @@ export default function PrivacyPage() {
               <span className="font-semibold text-[var(--sgc-text-primary)]">
                 Scholarix Global Consultants FZCO
               </span>
-              , Maseed Building Office No. 304, 119/12st, Al Rigga, Dubai (AE), United Arab Emirates.
+              , Office 504, Al Hathboor, Murraqabat Road, Dubai (AE), United Arab Emirates.
             </p>
             <p className="mt-3 text-[0.92rem] leading-[1.7] text-[var(--sgc-text-muted)]">
               Privacy enquiries:{" "}
