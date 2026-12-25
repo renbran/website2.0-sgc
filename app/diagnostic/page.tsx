@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Operational Health Diagnostic — Tachimao",
     description: DESCRIPTION,
-    url: "https://sgctech.ai/diagnostic",
+    url: "https://tachimao.com/diagnostic",
     type: "website",
     images: ["/opengraph-image"],
   },
@@ -51,7 +51,7 @@ const structuredData = {
   name: "Operational Health Diagnostic — Tachimao",
   description:
     "A free 8-minute diagnostic that scores your business across Finance, Sales, Operations, and People, and produces a personalised report with prioritised next moves.",
-  url: "https://sgctech.ai/diagnostic",
+  url: "https://tachimao.com/diagnostic",
   isPartOf: { "@id": IDS.website },
   publisher: { "@id": IDS.org },
 };

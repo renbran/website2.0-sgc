@@ -1,5 +1,5 @@
 // Operational Health Diagnostic — question bank, scoring, and
-// recommendation engine. Content mirrors the original sgctech.ai/diagnostic
+// recommendation engine. Content mirrors the original tachimao.com/diagnostic
 // tool: 12 questions across Finance, Sales, Operations, People, each scored
 // 0–4, rolled up into per-system percentages and an overall health band.
 

@@ -17,7 +17,7 @@ export default function robots(): MetadataRoute.Robots {
       { userAgent: "*", allow: "/", disallow: ["/api/"] },
       ...AI_AGENTS.map((ua) => ({ userAgent: ua, allow: "/", disallow: ["/api/"] })),
     ],
-    sitemap: "https://sgctech.ai/sitemap.xml",
-    host: "https://sgctech.ai",
+    sitemap: "https://tachimao.com/sitemap.xml",
+    host: "https://tachimao.com",
   };
 }

@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: TITLE,
     description: DESCRIPTION,
-    url: "https://sgctech.ai/services/odoo-implementation-uae",
+    url: "https://tachimao.com/services/odoo-implementation-uae",
     type: "article",
     images: ["/opengraph-image"],
   },

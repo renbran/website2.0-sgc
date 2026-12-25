@@ -32,7 +32,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: number,
     changeFrequency: "monthly" | "yearly",
   ): MetadataRoute.Sitemap[number] => ({
-    url: `https://sgctech.ai${path === "/" ? "" : path}`,
+    url: `https://tachimao.com${path === "/" ? "" : path}`,
     lastModified: new Date(UPDATED[path] ?? "2026-09-29"),
     changeFrequency,
     priority,

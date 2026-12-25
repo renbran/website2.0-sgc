@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: CASE_STUDIES_HUB.title,
     description: CASE_STUDIES_HUB.description,
-    url: "https://sgctech.ai/case-studies",
+    url: "https://tachimao.com/case-studies",
     type: "website",
     images: ["/opengraph-image"],
   },

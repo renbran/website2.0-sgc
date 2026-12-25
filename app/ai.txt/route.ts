@@ -8,7 +8,7 @@ export function GET() {
 Company: ${ORG.legalName} (${ORG.licensingAuthority} license ${ORG.licenseNumber})
 Location: ${ORG.operatingAddress.street}, ${ORG.operatingAddress.locality}, UAE
 Contact: ${ORG.email} | ${ORG.phone}
-Website: https://sgctech.ai
+Website: https://tachimao.com
 
 Summary:
 Tachimao is a Dubai-based Odoo ERP and AI automation implementation firm

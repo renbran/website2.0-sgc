@@ -8,7 +8,7 @@
 //
 // Usage: node scripts/indexnow-submit.mjs
 
-const HOST = "sgctech.ai";
+const HOST = "tachimao.com";
 const KEY = "ef82664e0b985e967198cb07ef30bfcd";
 const SITEMAP_URL = `https://${HOST}/sitemap.xml`;
 const ENDPOINT = "https://api.indexnow.org/indexnow";

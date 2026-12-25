@@ -11,7 +11,7 @@ export default function BreadcrumbJsonLd({ crumbs }: { crumbs: Crumb[] }) {
       "@type": "ListItem",
       position: i + 1,
       name: crumb.name,
-      item: `https://sgctech.ai${crumb.path}`,
+      item: `https://tachimao.com${crumb.path}`,
     })),
   };
 

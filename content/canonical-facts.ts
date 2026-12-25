@@ -22,8 +22,8 @@ export const ORG = {
   // Founding predates the 2024-05-07 license amendment; founder confirmed
   // the firm is ~4 years old as of 2026-09-02 → estimated incorporation date.
   foundingDate: "2022-09-02",
-  url: "https://sgctech.ai",
-  logo: "https://sgctech.ai/tachimao-logo.png",
+  url: "https://tachimao.com",
+  logo: "https://tachimao.com/tachimao-logo.png",
   email: "info@sgctech.ai",
   phone: "+971521985231",
   // Registered (free-zone) address differs from the operating office.

@@ -92,7 +92,7 @@ export async function POST(req: NextRequest) {
   const descriptionLines = [
     service && `<p><strong>Service:</strong> ${escapeHtml(service)}</p>`,
     `<p><strong>Message:</strong></p><p>${escapeHtml(message).replace(/\n/g, "<br/>")}</p>`,
-    `<p><em>Submitted via sgctech.ai contact form.</em></p>`,
+    `<p><em>Submitted via tachimao.com contact form.</em></p>`,
   ].filter(Boolean);
 
   try {

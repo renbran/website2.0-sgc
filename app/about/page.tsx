@@ -35,7 +35,7 @@ export const metadata: Metadata = {
       "A Dubai-based team of CPAs and CIAs delivering Odoo ERP, AI automation and CFO advisory for UAE mid-market companies.",
     type: "website",
     locale: "en_AE",
-    url: "https://sgctech.ai/about",
+    url: "https://tachimao.com/about",
     // Route-level `openGraph` replaces (not merges with) the root layout's
     // openGraph object, so the shared /opengraph-image must be re-declared
     // here — otherwise this page silently ships with no social preview image.

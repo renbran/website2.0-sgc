@@ -8,7 +8,7 @@ import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
 import { IDS } from "@/lib/schema";
 
 const DESCRIPTION =
-  "Website terms of use for sgctech.ai — site usage, professional advice disclaimer, engagement scope, IP, and dispute resolution under UAE law.";
+  "Website terms of use for tachimao.com — site usage, professional advice disclaimer, engagement scope, IP, and dispute resolution under UAE law.";
 
 export const metadata: Metadata = {
   title: "Terms of Service — Tachimao",
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Terms of Service — Tachimao",
     description: DESCRIPTION,
-    url: "https://sgctech.ai/terms",
+    url: "https://tachimao.com/terms",
     type: "website",
     images: ["/opengraph-image"],
   },
@@ -40,7 +40,7 @@ const structuredData = {
   "@context": "https://schema.org",
   "@type": "WebPage",
   name: "Terms of Service — Tachimao",
-  url: "https://sgctech.ai/terms",
+  url: "https://tachimao.com/terms",
   inLanguage: "en-AE",
   isPartOf: { "@id": IDS.website },
   publisher: { "@id": IDS.org },
@@ -78,7 +78,7 @@ export default function TermsPage() {
             <p className="mt-6 text-[0.98rem] leading-[1.75] text-text-secondary">
               These terms govern your use of{" "}
               <span className="font-semibold text-[var(--sgc-text-primary)]">
-                sgctech.ai
+                tachimao.com
               </span>{" "}
               and any engagement you enter into with{" "}
               <span className="font-semibold text-[var(--sgc-text-primary)]">
@@ -93,7 +93,7 @@ export default function TermsPage() {
 
           <TermsSection number="01" title="Using the site">
             <p>
-              sgctech.ai is provided for general information about our
+              tachimao.com is provided for general information about our
               services. You may browse it for personal or business evaluation
               purposes. You may not scrape, mirror, or otherwise systematically
               copy our content without our written permission.
@@ -123,7 +123,7 @@ export default function TermsPage() {
 
           <TermsSection number="04" title="Intellectual property">
             <p>
-              All text, designs, code, and brand marks on sgctech.ai belong to
+              All text, designs, code, and brand marks on tachimao.com belong to
               Scholarix Global Consultants FZCO or our licensors. You may quote
               or link to our content for legitimate evaluation or press
               purposes; please attribute to Tachimao.
@@ -153,7 +153,7 @@ export default function TermsPage() {
             <p>
               We may update these terms from time to time. Material changes
               will be posted on this page with a new effective date. Your
-              continued use of sgctech.ai after a change indicates acceptance
+              continued use of tachimao.com after a change indicates acceptance
               of the updated terms.
             </p>
           </TermsSection>

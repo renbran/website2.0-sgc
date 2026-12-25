@@ -8,7 +8,7 @@ import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
 import { IDS } from "@/lib/schema";
 
 const DESCRIPTION =
-  "How Scholarix Global Consultants FZCO (Tachimao) collects, uses and protects personal data on sgctech.ai under UAE PDPL.";
+  "How Scholarix Global Consultants FZCO (Tachimao) collects, uses and protects personal data on tachimao.com under UAE PDPL.";
 
 export const metadata: Metadata = {
   title: "Privacy Policy — Tachimao",
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Privacy Policy — Tachimao",
     description: DESCRIPTION,
-    url: "https://sgctech.ai/privacy",
+    url: "https://tachimao.com/privacy",
     type: "website",
     images: ["/opengraph-image"],
   },
@@ -56,7 +56,7 @@ const dataWeCollect = [
 
 const howWeUseIt = [
   "To respond to your enquiry and provide the services you requested.",
-  "To operate, secure, and improve sgctech.ai (e.g. diagnosing outages, blocking abuse).",
+  "To operate, secure, and improve tachimao.com (e.g. diagnosing outages, blocking abuse).",
   "To comply with UAE law and respond to lawful requests from public authorities.",
 ];
 
@@ -72,7 +72,7 @@ const structuredData = {
   "@context": "https://schema.org",
   "@type": "WebPage",
   name: "Privacy Policy — Tachimao",
-  url: "https://sgctech.ai/privacy",
+  url: "https://tachimao.com/privacy",
   inLanguage: "en-AE",
   isPartOf: { "@id": IDS.website },
   publisher: { "@id": IDS.org },
@@ -114,10 +114,10 @@ export default function PrivacyPage() {
               </span>{" "}
               handles personal data collected through{" "}
               <Link
-                href="https://sgctech.ai"
+                href="https://tachimao.com"
                 className="text-[var(--sgc-cyan)] underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]"
               >
-                sgctech.ai
+                tachimao.com
               </Link>{" "}
               and related correspondence. We process data in line with UAE
               Federal Decree-Law No. 45 of 2021 on the Protection of Personal
@@ -199,7 +199,7 @@ export default function PrivacyPage() {
                 <span className="font-semibold text-[var(--sgc-text-primary)]">
                   Hosting & CDN —
                 </span>{" "}
-                Vercel and a CDN provider host and serve sgctech.ai. They
+                Vercel and a CDN provider host and serve tachimao.com. They
                 process request logs on our behalf under written processor
                 terms.
               </li>
@@ -288,7 +288,7 @@ export default function PrivacyPage() {
           <PrivacySection
             number="08"
             title="Cookies and similar technologies"
-            intro="sgctech.ai sets no marketing or advertising cookies. Google Analytics 4 sets first-party analytics cookies (_ga, _ga_*) so we can count visits and distinguish returning visitors; we run it in a configuration that does not use the data for advertising or share it with third parties. We also use a single first-party session marker (a 32-byte opaque value) to remember that you have already seen the loading splash, so we don&apos;t re-flash it on every navigation."
+            intro="tachimao.com sets no marketing or advertising cookies. Google Analytics 4 sets first-party analytics cookies (_ga, _ga_*) so we can count visits and distinguish returning visitors; we run it in a configuration that does not use the data for advertising or share it with third parties. We also use a single first-party session marker (a 32-byte opaque value) to remember that you have already seen the loading splash, so we don&apos;t re-flash it on every navigation."
           >
             <p className="text-[0.92rem] leading-[1.7] text-[var(--sgc-text-muted)]">
               You can clear the session marker and the analytics cookies via
@@ -302,7 +302,7 @@ export default function PrivacyPage() {
           <PrivacySection
             number="09"
             title="Google user data (app.tachimao.com)"
-            intro="This section applies specifically to app.tachimao.com, our Odoo-based workspace for team members and client-portal users. It does not apply to sgctech.ai, which does not request Google sign-in or any Google API access."
+            intro="This section applies specifically to app.tachimao.com, our Odoo-based workspace for team members and client-portal users. It does not apply to tachimao.com, which does not request Google sign-in or any Google API access."
           >
             <p className="text-[0.92rem] leading-[1.7] text-[var(--sgc-text-muted)]">
               app.tachimao.com offers &quot;Sign in with Google&quot; as one login
@@ -427,7 +427,7 @@ export default function PrivacyPage() {
           <PrivacySection
             number="10"
             title="Updates to this policy"
-            intro="When we change this policy in a material way, we will post a notice on sgctech.ai with the new effective date. The previous version is available on request."
+            intro="When we change this policy in a material way, we will post a notice on tachimao.com with the new effective date. The previous version is available on request."
           />
 
           <PrivacySection number="11" title="Contact">

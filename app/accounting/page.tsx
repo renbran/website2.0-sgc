@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   description: DESCRIPTION,
   alternates: { canonical: "/accounting" },
   robots: { index: true, follow: true },
-  openGraph: { title: TITLE, description: DESCRIPTION, url: "https://sgctech.ai/accounting", type: "website", images: ["/opengraph-image"] },
+  openGraph: { title: TITLE, description: DESCRIPTION, url: "https://tachimao.com/accounting", type: "website", images: ["/opengraph-image"] },
   twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION, images: ["/opengraph-image"] },
 };
 

@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: TITLE,
     description: DESCRIPTION,
-    url: "https://sgctech.ai/services/outsourced-financial-reporting",
+    url: "https://tachimao.com/services/outsourced-financial-reporting",
     type: "article",
     images: ["/opengraph-image"],
   },

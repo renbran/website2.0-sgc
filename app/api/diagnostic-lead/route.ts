@@ -119,7 +119,7 @@ export async function POST(req: NextRequest) {
     overallPct !== null &&
       `<p><strong>Overall health score:</strong> ${overallPct}% (${escapeHtml(overallLabel || "")})</p>`,
     systemRows.length && `<p><strong>Per-system breakdown:</strong></p><ul>${systemRows.join("")}</ul>`,
-    `<p><em>Submitted via sgctech.ai Operational Health Diagnostic.</em></p>`,
+    `<p><em>Submitted via tachimao.com Operational Health Diagnostic.</em></p>`,
   ].filter(Boolean);
 
   try {

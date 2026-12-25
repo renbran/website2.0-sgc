@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: TITLE,
     description: DESCRIPTION,
-    url: "https://sgctech.ai",
+    url: "https://tachimao.com",
     type: "website",
     images: ["/opengraph-image"],
   },

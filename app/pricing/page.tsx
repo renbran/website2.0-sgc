@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     title: TITLE,
     description:
       "Tachimao Odoo pricing for UAE mid-market: Implementation AED 14,000 foundation (min. AED 24,000), mandatory 20%/yr AMC, AED 875/month subscription. Prices exclude 5% UAE VAT.",
-    url: "https://sgctech.ai/pricing",
+    url: "https://tachimao.com/pricing",
     type: "website",
     images: ["/opengraph-image"],
   },

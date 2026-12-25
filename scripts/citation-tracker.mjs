@@ -1,6 +1,6 @@
 // Monthly AEO citation check: asks each configured AI answer engine the
 // same set of commercial-intent prompts (with web search / grounding
-// enabled) and checks whether the response cites sgctech.ai or names
+// enabled) and checks whether the response cites tachimao.com or names
 // "SGC Tech AI". Writes a dated JSON + Markdown report under
 // reports/citations/.
 //
@@ -16,7 +16,7 @@
 import { writeFile, mkdir } from "node:fs/promises";
 import path from "node:path";
 
-const DOMAIN = "sgctech.ai";
+const DOMAIN = "tachimao.com";
 const BRAND = "SGC Tech AI";
 
 // Phase 8.2 prompt set — commercial intent, comparison intent, compliance
@@ -192,7 +192,7 @@ async function main() {
   const md = [
     `# Citation report — ${date}`,
     "",
-    `**${citedCount} / ${totalCount}** engine×prompt pairs cited sgctech.ai or "SGC Tech AI".`,
+    `**${citedCount} / ${totalCount}** engine×prompt pairs cited tachimao.com or "SGC Tech AI".`,
     "",
     "| Prompt | Engine | Cited | Position | Snippet |",
     "|---|---|---|---|---|",

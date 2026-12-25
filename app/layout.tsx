@@ -39,7 +39,7 @@ export const viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://sgctech.ai"),
+  metadataBase: new URL("https://tachimao.com"),
   title: "Tachimao — Odoo & AI for UAE Mid-Market in Dubai",
   description:
     "Practitioner-led Odoo ERP and AI implementation for UAE mid-market firms in Dubai. CPAs and CIAs, diagnosis-first, fixed price and timeline.",
@@ -66,7 +66,7 @@ export const metadata: Metadata = {
       "Practitioner-led Odoo ERP and AI implementation. CPAs and CIAs who have sat in UAE finance chairs. Fixed price. Fixed timeline.",
     type: "website",
     locale: "en_AE",
-    url: "https://sgctech.ai",
+    url: "https://tachimao.com",
   },
   twitter: {
     card: "summary_large_image",

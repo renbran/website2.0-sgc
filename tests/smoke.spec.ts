@@ -56,9 +56,9 @@ test.describe("crawl surface", () => {
     const res = await request.get("/sitemap.xml");
     expect(res.status()).toBe(200);
     const body = await res.text();
-    expect(body).toContain("https://sgctech.ai/");
-    expect(body).toContain("https://sgctech.ai/privacy");
-    expect(body).toContain("https://sgctech.ai/terms");
+    expect(body).toContain("https://tachimao.com/");
+    expect(body).toContain("https://tachimao.com/privacy");
+    expect(body).toContain("https://tachimao.com/terms");
   });
 
   test("opengraph-image returns a PNG", async ({ request }) => {

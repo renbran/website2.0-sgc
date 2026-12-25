@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Services — Tachimao",
     description: DESCRIPTION,
-    url: "https://sgctech.ai/services",
+    url: "https://tachimao.com/services",
     type: "website",
     // Route-level `openGraph` replaces (not merges with) the root layout's
     // openGraph object, so the shared /opengraph-image must be re-declared

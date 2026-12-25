@@ -124,7 +124,7 @@ export const HERO_SCENES: HeroScene[] = [
     headline: "Operator-Led Proof",
     proofStats: ["AED 72M recovered · 900-agent Dubai brokerage", "445% Year-1 ROI · UAE brokerage", "2.2-month payback"],
     tagline: "Fixed Price. Fixed Timeline. Operator-Led.",
-    cta: "Book a 30-min scoping call - sgctech.ai",
+    cta: "Book a 30-min scoping call - tachimao.com",
     industryTag: "all"
   }
 ];

@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "The Tachimao Platform — app.tachimao.com",
     description: DESCRIPTION,
-    url: "https://sgctech.ai/platform",
+    url: "https://tachimao.com/platform",
     type: "website",
     images: ["/opengraph-image"],
   },
@@ -51,7 +51,7 @@ const structuredData = {
   "@context": "https://schema.org",
   "@type": "WebPage",
   name: "The Tachimao Platform",
-  url: "https://sgctech.ai/platform",
+  url: "https://tachimao.com/platform",
   inLanguage: "en-AE",
   isPartOf: { "@id": IDS.website },
   publisher: { "@id": IDS.org },

@@ -15,7 +15,7 @@ export function GET() {
 > Contact: ${ORG.email} · ${ORG.phone} · Hours: ${HOURS_TEXT}
 
 All amounts are in AED and exclusive of 5% UAE VAT. Prices are fixed and scoped
-in writing before work starts. Free 14-day trial: https://sgctech.ai/subscribe?trial=1
+in writing before work starts. Free 14-day trial: https://tachimao.com/subscribe?trial=1
 
 ## Layer 1 — Full Implementation (one-time, fixed, three tiers)
 
@@ -40,7 +40,7 @@ work begins; go-live is staged, with hypercare included in delivery.
 - ${PRICING.subscription.label} — ${PRICING.subscription.price}. ${PRICING.subscription.detail}
 - Price scales with the number of licensed users and the billing cycle
   (monthly / quarterly / half-yearly saves 2.5% / annual saves 5%).
-- Start the free 14-day trial: https://sgctech.ai/subscribe?trial=1
+- Start the free 14-day trial: https://tachimao.com/subscribe?trial=1
 
 ## Usage-based add-on
 
@@ -54,10 +54,10 @@ work begins; go-live is staged, with hypercare included in delivery.
 
 ## Links
 
-- Pricing page: https://sgctech.ai/pricing
-- Accounting signup (pay online): https://sgctech.ai/accounting/subscribe
-- Real-estate ERP trial signup: https://sgctech.ai/subscribe?trial=1
-- Diagnostic: https://sgctech.ai/diagnostic · Contact: https://sgctech.ai/contact
+- Pricing page: https://tachimao.com/pricing
+- Accounting signup (pay online): https://tachimao.com/accounting/subscribe
+- Real-estate ERP trial signup: https://tachimao.com/subscribe?trial=1
+- Diagnostic: https://tachimao.com/diagnostic · Contact: https://tachimao.com/contact
 
 Last updated: ${SITE_LAST_UPDATED}
 `;
