@@ -1,8 +1,8 @@
 "use client";
 
+import Image from "next/image";
 import { useState } from "react";
 import { CASE_STUDIES } from "@/content/canonical-facts";
-import { Building, buildingAnchor, Plate } from "./iso";
 
 const by = (id: string) => CASE_STUDIES.find((c) => c.id === id)!;
 
@@ -19,7 +19,7 @@ const RESULTS = [
       { label: "Time spent reconciling accounts", left: 20 },
       { label: "Commission disputes", left: 10 },
     ],
-    art: "deals",
+    art: "finance",
     href: "/case-studies/dubai-brokerage-72m-recovered",
   },
   {
@@ -33,7 +33,7 @@ const RESULTS = [
       { label: "Operating cost", left: 34 },
       { label: "Billing errors", left: 10 },
     ],
-    art: "reports",
+    art: "sales",
     href: "/case-studies/uae-brokerage-445-roi",
   },
   {
@@ -43,12 +43,10 @@ const RESULTS = [
     says: "of VAT overpayment avoided on each repeat filing",
     text: "Spreadsheets and Zoho could not give the controls that government projects need. One system now tracks each project from start to finish.",
     bars: [],
-    art: "projects",
+    art: "operations",
     href: "/case-studies/construction-erp-vat-readiness",
   },
 ] as const;
-
-const PIC = buildingAnchor([0, 0], 2, "deals").middle;
 
 export default function ClientResults() {
   const [open, setOpen] = useState(0);
@@ -57,7 +55,7 @@ export default function ClientResults() {
       <div className="tm-wrap">
         <div className="tm-head">
           <h2 id="results-heading">What changed for our clients</h2>
-          <p>Results from signed case studies. We keep client names private and arrange reference calls under NDA.</p>
+          <p>Results from signed case studies. We keep client names private and arrange reference calls under NDA. The pictures on this page are illustrations, not client offices.</p>
         </div>
         <div className="tm-seg" role="group" aria-label="Choose a client">
           {RESULTS.map((r, i) => (
@@ -68,11 +66,8 @@ export default function ClientResults() {
         </div>
         {RESULTS.map((r, i) => (
           <article key={r.tab} className="tm-result" hidden={i !== open}>
-            <div className="tm-result-img over-dark" aria-hidden="true">
-              <svg viewBox={`${PIC.x - 120} ${PIC.y - 135} 240 250`}>
-                <Plate at={[0, 0]} tone="deep" />
-                <Building at={[0, 0]} slot={2} id={r.art} />
-              </svg>
+            <div className="tm-result-img">
+              <Image src={`/images/building/${r.art}.webp`} alt="" fill sizes="(max-width: 1023px) 180vw, 75vw" />
             </div>
             <div className="tm-result-body">
               <h3>{r.who}</h3>

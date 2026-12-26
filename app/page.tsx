@@ -42,11 +42,11 @@ export const metadata: Metadata = {
   },
 };
 
-// The homepage reads top to bottom as one story: the map of a business, one deal
-// moving through it, what changed for clients, how we work, prices, questions.
+// The homepage reads top to bottom as one story: a building with one floor per
+// department, one deal moving up through it, what changed for clients, how we work, prices, questions.
 // The previous 3D sections stay in components/ and are no longer loaded here.
 import "@/styles/home.css";
-import BusinessMap from "@/components/home/BusinessMap";
+import BuildingTour from "@/components/home/BuildingTour";
 import ClientResults from "@/components/home/ClientResults";
 import DealStory from "@/components/home/DealStory";
 import { ContactRail, HowWeWork, Prices, Questions, Talk } from "@/components/home/HomeSections";
@@ -57,7 +57,7 @@ export default function HomePage() {
   return (
     <main id="main" className="tm-home">
       <Navbar />
-      <BusinessMap />
+      <BuildingTour />
       <DealStory />
       <ClientResults />
       <HowWeWork />
