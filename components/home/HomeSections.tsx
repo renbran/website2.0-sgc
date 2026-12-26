@@ -17,7 +17,7 @@ export function HowWeWork() {
     <section className="tm-section tm-paper" aria-labelledby="work-heading" id="approach">
       <div className="tm-wrap">
         <div className="tm-head">
-          <h2 id="work-heading">How we work with you</h2>
+          <h2 id="work-heading">We look first. Then we build.</h2>
           <p>We find the problem before we suggest software. If your current Odoo can be saved, we will tell you.</p>
         </div>
         <ol className="tm-steps">
@@ -48,7 +48,7 @@ export function Prices() {
     <section className="tm-section tm-navy over-dark" aria-labelledby="pricing-heading" id="pricing">
       <div className="tm-wrap">
         <div className="tm-head">
-          <h2 id="pricing-heading">Prices you can see before you call</h2>
+          <h2 id="pricing-heading">No surprise in the price</h2>
           <p>All prices are in dirhams and do not include 5% VAT.</p>
         </div>
         <div className="tm-prices">
@@ -81,7 +81,7 @@ export function Questions() {
     <section className="tm-section tm-paper" aria-labelledby="faq-heading" id="faq">
       <JsonLd data={faqSchema} />
       <div className="tm-wrap tm-faq">
-        <h2 id="faq-heading">Questions clients ask us</h2>
+        <h2 id="faq-heading">Fair questions. Straight answers.</h2>
         <div>
           {FAQS.map((f) => (
             <details key={f.question}>
@@ -100,7 +100,7 @@ export function Talk() {
     <section className="tm-section tm-tint" aria-labelledby="contact-heading" id="contact">
       <div className="tm-wrap tm-talk">
         <div>
-          <h2 id="contact-heading">What would you ask your business tonight?</h2>
+          <h2 id="contact-heading">What would you ask tonight?</h2>
           <p>Send us the question. We will tell you what stands between you and the answer, within one business day.</p>
           <div className="tm-actions">
             <a className="tm-btn tm-btn-solid" href="/contact">

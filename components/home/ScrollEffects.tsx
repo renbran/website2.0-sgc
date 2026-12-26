@@ -17,16 +17,15 @@ export default function ScrollEffects() {
       undo = () => mm.revert();
 
       mm.add("(min-width: 1024px) and (prefers-reduced-motion: no-preference)", () => {
-        gsap.from(".tm-frame", { y: 90, scale: 0.94, ease: "none", scrollTrigger: { trigger: ".tm-story", start: "top bottom", end: "top 35%", scrub: 0.6 } });
         // Each result card settles back a little as the next one slides over it.
         gsap.utils.toArray<HTMLElement>(".tm-result").slice(0, -1).forEach((card) => {
-          gsap.to(card, { scale: 0.94, filter: "brightness(0.8)", transformOrigin: "50% 0%", ease: "none", scrollTrigger: { trigger: card.nextElementSibling, start: "top 75%", end: "top 130px", scrub: 0.4 } });
+          gsap.to(card, { scale: 0.94, transformOrigin: "50% 0%", ease: "none", scrollTrigger: { trigger: card.nextElementSibling, start: "top 75%", end: "top 130px", scrub: true } });
         });
       });
 
       mm.add("(prefers-reduced-motion: no-preference)", () => {
         // The four stages light up one after another.
-        gsap.fromTo(".tm-steps li", { "--p": 0, opacity: 0.4 }, { "--p": 1, opacity: 1, stagger: 1, duration: 1, ease: "none", scrollTrigger: { trigger: ".tm-steps", start: "top 85%", end: "bottom 65%", scrub: 0.6 } });
+        gsap.fromTo(".tm-steps li", { "--p": 0, opacity: 0.4 }, { "--p": 1, opacity: 1, stagger: 1, duration: 1, ease: "none", scrollTrigger: { trigger: ".tm-steps", start: "top 85%", end: "bottom 65%", scrub: true } });
 
         // The before-and-after bars wait until they can be seen.
         const cards = gsap.utils.toArray<HTMLElement>(".tm-result").filter((c) => c.getBoundingClientRect().top > window.innerHeight);
