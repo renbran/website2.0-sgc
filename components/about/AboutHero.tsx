@@ -6,7 +6,7 @@ import { loadGsap } from "@/lib/lenis";
 import SectionEyebrow from "@/components/ui/SectionEyebrow";
 
 const LICENSE_LINE =
-  "Scholarix Global Consultants FZCO · License 45160 · DIEZ · Dubai Silicon Oasis";
+  "Tachimao · License 45160 · DIEZ · Dubai Silicon Oasis";
 
 export default function AboutHero() {
   const rootRef = useRef<HTMLElement>(null);

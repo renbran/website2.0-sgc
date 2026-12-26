@@ -10,7 +10,7 @@ function tierLine(index: number): string {
 export function GET() {
   const body = `# Pricing — Tachimao
 
-> ${ORG.legalName} (${ORG.licensingAuthority} license ${ORG.licenseNumber}), Dubai, UAE.
+> Tachimao (${ORG.licensingAuthority} license ${ORG.licenseNumber}), Dubai, UAE.
 > Practitioner-led Odoo ERP and AI automation for UAE mid-market companies.
 > Contact: ${ORG.email} · ${ORG.phone} · Hours: ${HOURS_TEXT}
 

@@ -62,7 +62,7 @@ export default function ContactForm() {
       .filter(Boolean)
       .join("\n");
 
-    const mailtoHref = `mailto:info@sgctech.ai?subject=${encodeURIComponent(
+    const mailtoHref = `mailto:info@tachimao.com?subject=${encodeURIComponent(
       `Contact Enquiry — ${form.service || "General"}`,
     )}&body=${encodeURIComponent(body)}`;
 

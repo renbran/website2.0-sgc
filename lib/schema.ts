@@ -23,8 +23,6 @@ export function organizationSchema() {
     "@type": "Organization",
     "@id": IDS.org,
     name: ORG.tradingName,
-    legalName: ORG.legalName,
-    alternateName: ["SGC Tech AI", "SGC Tech", "Scholarix Global Consultants"],
     url: BASE,
     logo: { "@type": "ImageObject", url: ORG.logo },
     email: ORG.email,

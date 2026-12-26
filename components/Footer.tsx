@@ -67,7 +67,7 @@ export default function Footer() {
               Legal
             </p>
             <ul className="space-y-2 text-[0.82rem] leading-[1.7] text-[var(--sgc-text-muted)]">
-              <li className="font-medium text-[var(--text-primary)]">Scholarix Global Consultants FZCO</li>
+              <li className="font-medium text-[var(--text-primary)]">Tachimao</li>
               <li>UAE Incorporated · Dubai</li>
               <li>Office 504, Al Hathboor</li>
               <li>Murraqabat Road</li>
@@ -84,7 +84,7 @@ export default function Footer() {
             <SocialIcons />
             <ul className="mt-5 space-y-1.5 text-[0.78rem] text-[var(--sgc-text-muted)]">
               <li>+971 52 198 5231</li>
-              <li>info@sgctech.ai</li>
+              <li>info@tachimao.com</li>
               <li>Dubai, UAE</li>
             </ul>
           </div>
@@ -94,11 +94,11 @@ export default function Footer() {
       {/* Bottom bar */}
       <div className="border-t border-[var(--border)]">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-6 py-5 text-[0.78rem] text-[var(--sgc-text-muted)] md:flex-row md:px-10">
-          <p>© 2026 Scholarix Global Consultants FZCO (Tachimao) · All prices exclusive of 5% UAE VAT.</p>
+          <p>© 2026 Tachimao · All prices exclusive of 5% UAE VAT.</p>
           <nav aria-label="Footer legal links" className="flex items-center gap-5">
             <Link href="/privacy" className="inline-block py-2 transition duration-200 hover:text-[var(--accent)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]">Privacy</Link>
             <Link href="/terms" className="inline-block py-2 transition duration-200 hover:text-[var(--accent)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]">Terms</Link>
-            <a href="mailto:info@sgctech.ai?subject=Compliance%20Enquiry" className="inline-block py-2 transition duration-200 hover:text-[var(--accent)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]">Compliance</a>
+            <a href="mailto:info@tachimao.com?subject=Compliance%20Enquiry" className="inline-block py-2 transition duration-200 hover:text-[var(--accent)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]">Compliance</a>
           </nav>
         </div>
       </div>

@@ -181,10 +181,10 @@ export default function RootLayout({
             </p>
             <p style={{ marginTop: "1.5rem" }}>
               <a
-                href="mailto:info@sgctech.ai"
+                href="mailto:info@tachimao.com"
                 style={{ color: "#8BAFE4", textDecoration: "underline" }}
               >
-                Email info@sgctech.ai
+                Email info@tachimao.com
               </a>
               {" · "}
               <a

@@ -5,7 +5,7 @@ export const dynamic = "force-static";
 export function GET() {
   const body = `Tachimao — Practitioner-Led Odoo & AI for UAE Mid-Market
 
-Company: ${ORG.legalName} (${ORG.licensingAuthority} license ${ORG.licenseNumber})
+Company: Tachimao (${ORG.licensingAuthority} license ${ORG.licenseNumber})
 Location: ${ORG.operatingAddress.street}, ${ORG.operatingAddress.locality}, UAE
 Contact: ${ORG.email} | ${ORG.phone}
 Website: https://tachimao.com

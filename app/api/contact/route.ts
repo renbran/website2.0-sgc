@@ -119,7 +119,7 @@ export async function POST(req: NextRequest) {
       {
         ok: false,
         error:
-          "We couldn't submit your message right now. Please email info@sgctech.ai directly or try WhatsApp.",
+          "We couldn't submit your message right now. Please email info@tachimao.com directly or try WhatsApp.",
       },
       { status: 502 },
     );

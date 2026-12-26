@@ -83,13 +83,9 @@ export default function PlatformPage() {
             </h1>
             <p className="mt-6 text-[0.98rem] leading-[1.75] text-text-secondary">
               <span className="font-semibold text-[var(--sgc-text-primary)]">
-                Scholarix Global Consultants FZCO
-              </span>{" "}
-              (trading as{" "}
-              <span className="font-semibold text-[var(--sgc-text-primary)]">
                 Tachimao
-              </span>
-              ) is a UAE-based Odoo + AI implementation firm led by CPAs and
+              </span>{" "}
+              is a UAE-based Odoo + AI implementation firm led by CPAs and
               CIAs. This page describes{" "}
               <a
                 href="https://app.tachimao.com"
@@ -179,10 +175,10 @@ export default function PlatformPage() {
             <p>
               Questions about the platform or its data handling:{" "}
               <a
-                href="mailto:privacy@sgctech.ai"
+                href="mailto:privacy@tachimao.com"
                 className="text-[var(--sgc-cyan)] underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]"
               >
-                privacy@sgctech.ai
+                privacy@tachimao.com
               </a>
               . See also our{" "}
               <Link

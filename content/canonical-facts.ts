@@ -24,7 +24,7 @@ export const ORG = {
   foundingDate: "2022-09-02",
   url: "https://tachimao.com",
   logo: "https://tachimao.com/tachimao-logo.png",
-  email: "info@sgctech.ai",
+  email: "info@tachimao.com",
   phone: "+971521985231",
   // Registered (free-zone) address differs from the operating office.
   // State both explicitly — never let them silently contradict (per SEO Phase 0 guidance).

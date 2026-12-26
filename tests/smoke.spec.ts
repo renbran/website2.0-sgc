@@ -1,7 +1,7 @@
 import { test, expect } from "@playwright/test";
 
 /**
- * Smoke tests for the SGC Tech AI marketing site.
+ * Smoke tests for the Tachimao marketing site.
  *
  * Run against `bun run start` (production server on :3000). These are
  * not exhaustive — they only catch the regressions that would actually

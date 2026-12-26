@@ -27,7 +27,7 @@ function metricValue(v: unknown): string {
 export function GET() {
   const body = `# Tachimao — Full Context
 
-> ${ORG.legalName}, trading as Tachimao, formerly SGC Tech AI. A ${ORG.licensingAuthority}-licensed
+> Tachimao. A ${ORG.licensingAuthority}-licensed
 > (trade license ${ORG.licenseNumber}) Odoo ERP and AI automation implementation
 > firm based in Dubai, United Arab Emirates. Practitioner-led by CPAs and CIAs.
 
@@ -37,7 +37,6 @@ Summary file: ${ORG.url}/llms.txt
 
 ## Company
 
-- Legal name: ${ORG.legalName}
 - Trading name: ${ORG.tradingName}
 - Trade license: ${ORG.licenseNumber}, issued by ${ORG.licensingAuthority} (issued ${ORG.licenseIssued}, expires ${ORG.licenseExpires})
 - Founded: ${ORG.foundingDate}
