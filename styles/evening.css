@@ -44,6 +44,6 @@
   .ev-reply { font-size: 16px; padding: 9px 15px; margin-top: -20px; }
 }
 /* Short phones: smaller text so that it clears the building. */
-@media (max-width: 1023px) and (max-height: 760px) { .ev h1, .ev h2 { font-size: 1.8rem; } .ev-scene > p { margin-top: 10px; font-size: 1rem; } .ev-hero .tm-actions { margin-top: 16px; gap: 8px; } .ev-hero .tm-btn { padding: 0 10px; font-size: 13.5px; } .ev-answer { margin-top: 14px; padding: 12px 18px; } .ev-scene > .ev-time { margin-bottom: 6px; } .ev-scene > .ev-hint { display: none !important; } }
+@media (max-width: 1023px) and (max-height: 760px) { .ev h1, .ev h2 { font-size: 1.8rem; } .ev-scene > p { margin-top: 10px; font-size: 1rem; } .ev-hero .tm-actions { margin-top: 16px; gap: 8px; } .ev-hero .tm-actions { align-self: stretch; flex-wrap: nowrap; } .ev-hero .tm-btn { flex: 1; padding: 0 4px; font-size: 13.5px; white-space: nowrap; } .ev-answer { margin-top: 14px; padding: 12px 18px; } .ev-scene > .ev-time { margin-bottom: 6px; } .ev-scene > .ev-hint { display: none !important; } }
 /* Tablets: the building is as wide as the screen, so keep it to the lower part. */
 @media (min-width: 640px) and (max-width: 1023px) and (prefers-reduced-motion: no-preference) and (scripting: enabled) { .ev-shot { --w: min(154vw, 100svh); } .ev-scene { bottom: 56svh; } }
