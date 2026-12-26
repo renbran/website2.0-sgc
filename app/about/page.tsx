@@ -3,7 +3,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
 import AboutHero from "@/components/about/AboutHero";
-import OriginStory from "@/components/about/OriginStory";
+import CompanyStory from "@/components/about/CompanyStory";
 import TransformationCompare from "@/components/about/TransformationCompare";
 import TransformationFramework from "@/components/about/TransformationFramework";
 import RoadmapTimeline from "@/components/about/RoadmapTimeline";
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
   },
   other: {
     datePublished: "2026-09-02",
-    dateModified: "2026-12-26",
+    dateModified: "2026-12-27",
   },
 };
 
@@ -68,7 +68,7 @@ export default function AboutPage() {
       />
       <main id="main" className="relative min-h-screen w-full bg-[var(--sgc-gradient-bg)]">
         <AboutHero />
-        <OriginStory />
+        <CompanyStory />
         <TransformationCompare />
         <TransformationFramework />
         <RoadmapTimeline />

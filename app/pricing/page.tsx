@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import CompanyStrip from "@/components/CompanyStrip";
 import SectionEyebrow from "@/components/ui/SectionEyebrow";
 import PricingPlans from "@/components/layer3/PricingPlans";
 import { JsonLd } from "@/components/JsonLd";
@@ -100,6 +101,7 @@ export default async function PricingPage() {
             migration above 1,000 records is quoted separately.
           </p>
         </div>
+        <CompanyStrip />
       </main>
       <Footer />
     </>

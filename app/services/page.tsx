@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import CompanyStrip from "@/components/CompanyStrip";
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
 import { JsonLd } from "@/components/JsonLd";
 import { collectionPageSchema, graph } from "@/lib/schema";
@@ -140,6 +141,7 @@ export default function ServicesIndexPage() {
             ))}
           </div>
         </div>
+        <CompanyStrip />
       </main>
       <Footer />
     </>

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import CompanyStrip from "@/components/CompanyStrip";
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
 import GoldDrawIn from "@/components/ui/GoldDrawIn";
 import CtaButton from "@/components/ui/CtaButton";
@@ -136,6 +137,7 @@ export default function CaseStudiesHubPage() {
             </Link>
           </div>
         </div>
+        <CompanyStrip />
       </main>
       <Footer />
     </>
