@@ -107,7 +107,10 @@ export default function Navbar() {
 
   useEffect(() => {
     const handleScroll = () => {
-      setIsScrolled(window.scrollY > 80);
+      // The homepage story is dark for its whole length, so the bar stays dark over it.
+      const story = document.querySelector(".ev-stage");
+      const pinned = story && getComputedStyle(story).position === "sticky";
+      setIsScrolled(pinned ? story.parentElement!.getBoundingClientRect().bottom < 90 : window.scrollY > 80);
     };
     handleScroll();
     window.addEventListener("scroll", handleScroll, { passive: true });
