@@ -119,6 +119,7 @@ export const CASE_STUDY_PAGES: CaseStudyPageData[] = [
       { label: "Odoo implementation in the UAE", href: "/services/odoo-implementation-uae" },
       { label: "Outsourced financial reporting", href: "/services/outsourced-financial-reporting" },
       { label: "The 65-person brokerage ROI case", href: "/case-studies/uae-brokerage-445-roi" },
+      { label: "Odoo for real estate brokerages", href: "/services/odoo-real-estate-brokerage-dubai" },
       { label: "All case studies", href: "/case-studies" },
     ],
     keywords: [
@@ -222,6 +223,7 @@ export const CASE_STUDY_PAGES: CaseStudyPageData[] = [
       { label: "Odoo implementation in the UAE", href: "/services/odoo-implementation-uae" },
       { label: "Pricing", href: "/pricing" },
       { label: "The 900-agent recovery case", href: "/case-studies/dubai-brokerage-72m-recovered" },
+      { label: "Odoo for real estate brokerages", href: "/services/odoo-real-estate-brokerage-dubai" },
       { label: "All case studies", href: "/case-studies" },
     ],
     keywords: [

@@ -45,7 +45,7 @@ const options: ContactOption[] = [
   {
     // 2026-09-29 — was "OPTION B · FROM AED 15,000". Aligned with
     // `canonical-facts.ts` PRICING.implementation (AED 14,000 foundation,
-    // min qualifying deal AED 24,000). The service page already says
+    // AED 24,000 customized). The service page already says
     // "from AED 14,000"; the contact section was inconsistent.
     eyebrow: "OPTION B · FROM AED 14,000",
     title: "Direct Implementation",

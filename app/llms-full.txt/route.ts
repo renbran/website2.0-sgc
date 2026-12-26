@@ -71,6 +71,14 @@ Summary file: ${ORG.url}/llms.txt
    Monthly management accounts, reconciliations, and audit-ready reporting for
    firms that need finance output without an in-house finance function.
 
+6. Odoo ERP for real estate brokerages — ${ORG.url}/services/odoo-real-estate-brokerage-dubai
+   Deals, invoicing, commissions and accounting in Odoo behind the CRM the
+   brokerage already uses.
+
+7. UAE e-invoicing readiness in Odoo — ${ORG.url}/services/uae-e-invoicing-odoo
+   Mandatory dates, current penalties, and preparing Odoo to work with an
+   Accredited Service Provider. Tachimao is not itself an accredited provider.
+
 ## Pricing
 
 - ${PRICING.implementation.label} (${PRICING.implementation.tagline}): ${PRICING.implementation.price}. ${PRICING.implementation.detail}

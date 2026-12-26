@@ -66,6 +66,17 @@ const nextConfig: NextConfig = {
     // to WebP automatically on browsers that don't support AVIF.
     formats: ["image/avif", "image/webp"],
   },
+  async redirects() {
+    // One address per page. sgctech.ai is left alone: Google consent verification uses it.
+    return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.tachimao.com" }],
+        destination: "https://tachimao.com/:path*",
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [
       {

@@ -82,7 +82,7 @@ export const HOURS_TEXT = `${
 
 // Freshness signal for AI caches on the .txt surfaces. Bump this single
 // constant whenever entity, pricing, or outcome facts in this file change.
-export const SITE_LAST_UPDATED = "2026-11-01";
+export const SITE_LAST_UPDATED = "2026-12-26";
 
 // Homepage FAQ — the single source for both the visible accordion and the
 // FAQPage JSON-LD (components/sections/FaqSection.tsx) and the expanded

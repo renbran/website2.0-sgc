@@ -20,6 +20,8 @@ test.describe("public routes", () => {
     "/case-studies/dubai-brokerage-72m-recovered",
     "/case-studies/uae-brokerage-445-roi",
     "/case-studies/construction-erp-vat-readiness",
+    "/services/uae-e-invoicing-odoo",
+    "/services/odoo-real-estate-brokerage-dubai",
   ]) {
     test(`${path} returns 200`, async ({ page }) => {
       const response = await page.goto(path);
