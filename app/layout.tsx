@@ -3,8 +3,6 @@ import Script from "next/script";
 import { Inter, Fraunces, JetBrains_Mono } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import LenisProvider from "@/components/LenisProvider";
-import LoadingScreen from "@/components/LoadingScreen";
-import TidalCursor from "@/components/ui/tidal-cursor";
 import ThemeProvider from "@/components/ThemeProvider";
 import { THEME_INIT_SCRIPT } from "@/lib/theme";
 import { JsonLd } from "@/components/JsonLd";
@@ -199,8 +197,6 @@ export default function RootLayout({
 
         <ThemeProvider>
           <LenisProvider>
-            <LoadingScreen />
-            <TidalCursor goldTone="champagne" />
             {children}
           </LenisProvider>
         </ThemeProvider>
