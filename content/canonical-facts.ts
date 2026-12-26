@@ -61,9 +61,10 @@ export const ORG = {
   // profile is live, then add the entry here AND keep `lib/schema.ts` sameAs filter
   // removed so it actually renders.
   sameAs: [
-    "https://linkedin.com/company/sgctechai",
-    "https://instagram.com/sgctech.ai",
-    "https://x.com/sgctech_ai",
+    "https://www.linkedin.com/company/tachimao",
+    "https://www.instagram.com/tachimao_ae",
+    "https://x.com/tachimao_ae",
+    "https://www.youtube.com/@tachimao_ae",
   ],
   serviceArea: [
     "United Arab Emirates", "Dubai", "Abu Dhabi", "Sharjah",
