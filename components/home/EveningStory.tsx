@@ -1,11 +1,12 @@
-import Image from "next/image";
 import EveningEffects from "./EveningEffects";
+import LitBuilding from "./LitBuilding";
+import Words from "./Words";
 
 // Ground floor first. `at` is where the bubble starts, as a share of the building's width.
 const REPLIES = [
   { who: "Sales", says: "About 2 million?", at: 0.34 },
   { who: "Operations", says: "Which project?", at: 0.08 },
-  { who: "Finance", says: "1.7. Still checking.", at: 0.46 },
+  { who: "Finance", says: "1.7. Still checking.", at: 0.42 },
   { who: "Compliance", says: "VAT is in another file.", at: 0.05 },
   { who: "People", says: "Commissions aren't done.", at: 0.33 },
   { who: "Reports", says: "Ready on Sunday.", at: 0.1 },
@@ -13,18 +14,15 @@ const REPLIES = [
 
 /**
  * The opening of the homepage: one evening, one question, six answers, then one.
- * Scrolling plays it; nothing needs a click. All text is in the page source, and
- * with reduced motion or no JavaScript the scenes simply follow each other.
+ * Scrolling moves between the scenes. All text is in the page source, and with
+ * reduced motion or no JavaScript the scenes simply follow each other.
  */
 export default function EveningStory() {
   return (
     <section className="ev over-dark" aria-label="One evening in your business">
       <div className="ev-stage">
         <div className="ev-shot" aria-hidden="true">
-          <Image src="/images/building/building.webp" alt="" fill preload sizes="(max-width: 1023px) 160vw, 100vw" />
-          <video src="/videos/home/building.mp4" muted loop playsInline preload="none" tabIndex={-1} />
-          <div className="ev-dark" />
-          <div className="ev-lift" />
+          <LitBuilding eager sizes="(max-width: 1023px) 160vw, 100vw" />
           {REPLIES.map((r, i) => (
             <div key={r.who} className="ev-floor" style={{ "--n": i } as React.CSSProperties}>
               <span className="ev-line" />
@@ -36,9 +34,11 @@ export default function EveningStory() {
         </div>
 
         <div className="ev-scene ev-hero">
-          <h1>Ask your business one question. Get one answer.</h1>
-          <p>We join your sales, finance, tax and staff records in one Odoo system, at a fixed price. For companies in the UAE.</p>
-          <div className="tm-actions">
+          <h1>
+            <Words lines={["Ask once.", "Know at once."]} />
+          </h1>
+          <p className="ev-in">Your sales, finance, tax and staff records, joined in one Odoo system. One fixed price, for companies in the UAE.</p>
+          <div className="tm-actions ev-in">
             <a className="tm-btn tm-btn-solid" href="/contact">
               Book a discovery call
             </a>
@@ -46,32 +46,51 @@ export default function EveningStory() {
               Check your business
             </a>
           </div>
-          <p className="ev-hint">Scroll to see an evening you may know</p>
+          <p className="ev-hint ev-in">Scroll. You may know this evening.</p>
         </div>
         <div className="ev-scene">
-          <p className="ev-time">Thursday, 7:40 pm</p>
-          <h2>You ask your team one simple question.</h2>
-          <p className="ev-ask">How much do clients owe us?</p>
+          <p className="ev-time ev-in">Thursday, 7:40 pm</p>
+          <h2>
+            <Words lines={["Dinner is ready.", "The numbers are not."]} />
+          </h2>
+          <p className="ev-chat ev-in">
+            <b>Home</b> Are you close?
+          </p>
+          <p className="ev-chat ev-you ev-in">
+            <b>You, to the team</b> How much do clients owe us?
+          </p>
         </div>
         <div className="ev-scene">
-          <p className="ev-time">Thursday, 9:15 pm</p>
-          <h2>Six floors. Six different answers.</h2>
-          <p>Everyone is working hard. They are working from separate files.</p>
+          <p className="ev-time ev-in">Thursday, 9:15 pm</p>
+          <h2>
+            <Words lines={["Everyone replies.", "No one agrees."]} />
+          </h2>
+          <p className="ev-in">Good people, working late, in files that never meet.</p>
         </div>
         <div className="ev-scene">
-          <h2>So we join every floor to one system.</h2>
-          <p>Each detail is typed once. Everyone sees the same record.</p>
+          <h2>
+            <Words lines={["Floor by floor, the lights come on.", "One by one, the guesswork's gone."]} />
+          </h2>
+          <p className="ev-in">Type it once. Every team sees it.</p>
         </div>
         <div className="ev-scene">
-          <p className="ev-time">Another Thursday, 7:40 pm</p>
-          <h2>Same question. One answer.</h2>
-          <div className="ev-answer">
+          <p className="ev-time ev-in">Another Thursday, 7:40 pm</p>
+          <h2>
+            <Words lines={["You ask. You know.", "You go home."]} />
+          </h2>
+          <div className="ev-answer ev-in">
             <p>Clients owe you</p>
-            <strong>AED 1,842,500</strong>
+            <strong>
+              AED <span className="ev-count">1,842,500</span>
+            </strong>
             <p>12 invoices, 4 of them late</p>
             <small>Example figures</small>
           </div>
+          <p className="ev-chat ev-you ev-in">
+            <b>You, to home</b> On my way.
+          </p>
         </div>
+        <span className="ev-bar" aria-hidden="true" />
       </div>
       <EveningEffects />
     </section>

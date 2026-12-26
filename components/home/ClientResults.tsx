@@ -47,7 +47,7 @@ export default function ClientResults() {
     <section className="tm-section tm-tint" aria-labelledby="results-heading" id="case-study">
       <div className="tm-wrap">
         <div className="tm-head">
-          <h2 id="results-heading">It has already worked for these three</h2>
+          <h2 id="results-heading">It worked for them. Here is the proof.</h2>
           <p>From signed case studies. We keep client names private and arrange reference calls under NDA. The pictures on this page are illustrations, not client offices.</p>
         </div>
         {RESULTS.map((r) => (
@@ -70,7 +70,7 @@ export default function ClientResults() {
                         <strong>{100 - b.left}% less</strong>
                       </p>
                       <div className="tm-bar">
-                        <span style={{ width: `${b.left}%` }} />
+                        <span style={{ transform: `scaleX(${b.left / 100})` }} />
                       </div>
                     </div>
                   ))}

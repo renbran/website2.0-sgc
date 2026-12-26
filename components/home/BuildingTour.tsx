@@ -130,7 +130,7 @@ export default function BuildingTour() {
       aria-label="Tour of a business, floor by floor"
     >
       <div className="tm-intro">
-        <h2>Which floor needs help first?</h2>
+        <h2>Which floor keeps you up at night?</h2>
         <p>Choose one. See what usually goes wrong there, and what we build to fix it.</p>
       </div>
 
@@ -147,7 +147,7 @@ export default function BuildingTour() {
 
       <div ref={stage} className="tm-stage" data-ready={size ? "" : undefined}>
         <div className="tm-shot tm-facade" data-show={!inside || undefined} style={facade ? css(facade) : undefined}>
-          <Image src="/images/building/building.webp" alt="A six-storey glass office building in Dubai at dusk, with a different department working on each floor" fill sizes="(max-width: 1023px) 200vw, 100vw" />
+          <Image src="/images/building/evening-lit.webp" alt="A six-storey glass office building in Dubai at dusk, with a different department working on each floor" fill sizes="(max-width: 1023px) 200vw, 100vw" />
         </div>
         {facade
           ? DEPARTMENTS.map((d, i) => (
