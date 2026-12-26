@@ -20,6 +20,7 @@ export const PRIMARY_NAV: NavEntry[] = [
     label: "Real Estate ERP",
     items: [
       { label: "Brokerage Ready ERP", href: "/pricing", description: "Hosted workspace, priced per company. Start with 14 days free." },
+      { label: "Odoo for Brokerages", href: "/services/odoo-real-estate-brokerage-dubai", description: "Deals, invoicing and commissions behind your CRM" },
       { label: "Full Implementation", href: "/services/odoo-implementation-uae", description: "Fixed-price Odoo build for your operation, with a staged go-live." },
       { label: "Platform", href: "/platform", description: "What the Layer 3 system includes" },
     ],

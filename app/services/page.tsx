@@ -46,11 +46,21 @@ export const metadata: Metadata = {
   },
   other: {
     datePublished: "2026-09-02",
-    dateModified: "2026-09-06",
+    dateModified: "2026-12-26",
   },
 };
 
 const SERVICES = [
+  {
+    slug: "odoo-real-estate-brokerage-dubai",
+    question: "What is the best ERP setup for a Dubai real estate brokerage?",
+    summary: "Keep your CRM and add Odoo for deals, invoicing and commissions. Two client results and published prices.",
+  },
+  {
+    slug: "uae-e-invoicing-odoo",
+    question: "How do you get Odoo ready for UAE e-invoicing?",
+    summary: "The 2027 dates, the current fines under Cabinet Decision 173 of 2026, and what Odoo does and does not do.",
+  },
   {
     slug: "odoo-implementation-uae",
     question: "How much does Odoo implementation cost in the UAE?",

@@ -87,7 +87,7 @@ export default function OdooRescuePage() {
                 minPrice: "14000",
                 currency: "AED",
                 description:
-                  "Implementation foundation tier (when going forward with a rebuild): from AED 14,000, min AED 24,000. R1 Audit itself is scoped separately — its fee is credited to Implementation if you proceed within 90 days.",
+                  "Implementation foundation tier (when going forward with a rebuild): AED 14,000 Foundation, or AED 24,000 with customization. R1 Audit itself is scoped separately — its fee is credited to Implementation if you proceed within 90 days.",
               },
             ],
           }),

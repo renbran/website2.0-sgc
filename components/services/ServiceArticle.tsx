@@ -31,6 +31,8 @@ export interface ServiceArticleProps {
   publishedDate: string;
   updatedDate: string;
   internalLinks: { label: string; href: string }[];
+  /** Primary sources, shown as visible outbound citations. */
+  sources?: { label: string; href: string }[];
 }
 
 function formatDate(iso: string) {
@@ -56,6 +58,7 @@ export default function ServiceArticle({
   publishedDate,
   updatedDate,
   internalLinks,
+  sources,
 }: ServiceArticleProps) {
   return (
     <main id="main" className="relative min-h-screen w-full bg-[var(--sgc-gradient-bg)] pt-28 pb-24 md:pt-36 md:pb-32">
@@ -189,6 +192,26 @@ export default function ServiceArticle({
             ))}
           </div>
         </section>
+
+        {sources && (
+          <section className="mt-12">
+            <h2
+              style={{ fontFamily: "var(--font-fraunces)" }}
+              className="text-[clamp(1.4rem,2.5vw,1.75rem)] font-bold text-[var(--sgc-text-primary)]"
+            >
+              Sources
+            </h2>
+            <ul className="mt-4 list-disc space-y-2 pl-5 text-[0.9rem] leading-[1.6] text-[var(--sgc-text-muted)]">
+              {sources.map((s) => (
+                <li key={s.href}>
+                  <a href={s.href} target="_blank" rel="noopener" className="text-[var(--accent)] hover:underline">
+                    {s.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
 
         {/* Internal links */}
         <nav aria-label="Related pages" className="mt-12 flex flex-wrap gap-x-6 gap-y-2 border-t border-[var(--border)] pt-6">

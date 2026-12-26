@@ -85,8 +85,8 @@ export default function PlatformPage() {
               <span className="font-semibold text-[var(--sgc-text-primary)]">
                 Tachimao
               </span>{" "}
-              is a UAE-based Odoo + AI implementation firm led by CPAs and
-              CIAs. This page describes{" "}
+              is a UAE-based Odoo + AI implementation firm led by
+              finance and systems practitioners. This page describes{" "}
               <a
                 href="https://app.tachimao.com"
                 className="text-[var(--sgc-cyan)] underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]"

@@ -91,10 +91,10 @@ export default function CorporateTaxCompliancePage() {
               },
               {
                 name: "Annual Maintenance Contract (AMC)",
-                minPrice: "4800",
+                minPrice: "2800",
                 currency: "AED",
                 description:
-                  "Annual Maintenance Contract: 20% of the Implementation price per year, billed annually — keeps the compliance layer current as FTA rules evolve. From AED 4,800/year, based on the AED 24,000 minimum qualifying Implementation deal — scales with actual Implementation price.",
+                  "Annual Maintenance Contract: 20% of the Implementation price per year, billed annually — keeps the compliance layer current as FTA rules evolve. From AED 2,800/year on the AED 14,000 Foundation tier, and AED 4,800/year on the AED 24,000 Customized tier.",
               },
             ],
           }),
@@ -148,6 +148,7 @@ export default function CorporateTaxCompliancePage() {
         publishedDate="2026-09-02"
         updatedDate="2026-09-02"
         internalLinks={[
+          { label: "UAE e-invoicing in Odoo", href: "/services/uae-e-invoicing-odoo" },
           { label: "How much Odoo implementation costs", href: "/services/odoo-implementation-uae" },
           { label: "What outsourced reporting costs", href: "/services/outsourced-financial-reporting" },
           { label: "Read our Privacy Policy (UAE PDPL)", href: "/privacy" },

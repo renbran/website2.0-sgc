@@ -28,14 +28,14 @@ export const metadata: Metadata = {
     "Odoo subscription AED 875",
     "Odoo pricing mid-market Dubai",
     "ERP implementation cost UAE",
-    "Odoo minimum qualifying deal AED 24000",
+    "Odoo implementation with customization AED 24000",
     "Odoo subscription pricing Dubai",
     "UAE mid-market ERP pricing",
   ],
   openGraph: {
     title: TITLE,
     description:
-      "Tachimao Odoo pricing for UAE mid-market: Implementation AED 14,000 foundation (min. AED 24,000), mandatory 20%/yr AMC, AED 875/month subscription. Prices exclude 5% UAE VAT.",
+      "Tachimao Odoo pricing for UAE mid-market: Implementation AED 14,000 Foundation or AED 24,000 with customization, mandatory 20%/yr AMC, AED 875/month subscription. Prices exclude 5% UAE VAT.",
     url: "https://tachimao.com/pricing",
     type: "website",
     images: ["/opengraph-image"],

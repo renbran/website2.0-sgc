@@ -15,7 +15,7 @@ const LAYERS = [
     note: "Foundation",
     optional: false,
     alwaysOn: false,
-    description: "Discovery, build, UAT, go-live, hypercare. Fixed price per scope; ~25-hour base build, plus module blocks. Minimum qualifying deal AED 24,000.",
+    description: "Discovery, build, UAT, go-live, hypercare. Fixed price per scope: AED 14,000 for a standard setup, AED 24,000 with customization.",
     includes: [
       "Discovery workshops · As-Is / To-Be mapping",
       "Odoo configuration + scoped module blocks",

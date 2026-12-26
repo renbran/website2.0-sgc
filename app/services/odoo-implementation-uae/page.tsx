@@ -8,7 +8,7 @@ import ServiceArticle from "@/components/services/ServiceArticle";
 
 const TITLE = "How Much Does Odoo Implementation Cost in the UAE?";
 const DESCRIPTION =
-  "Real, published pricing: Odoo implementation from AED 14,000 (min. AED 24,000), a mandatory 20%/year AMC, and an AED 875/month subscription tier.";
+  "Real, published pricing: Odoo implementation at AED 14,000, or AED 24,000 with customization, plus a 20%/year AMC. Hosted from AED 875/month.";
 
 export const metadata: Metadata = {
   title: "Odoo Implementation Cost UAE — Tachimao",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION, images: ["/opengraph-image"] },
   other: {
     datePublished: "2026-09-02",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-26",
   },
 };
 
@@ -91,14 +91,14 @@ export default function OdooImplementationCostPage() {
                 minPrice: "14000",
                 currency: "AED",
                 description:
-                  "Implementation foundation: from AED 14,000, plus module blocks scoped in Discovery. Minimum qualifying deal AED 24,000.",
+                  "Foundation tier: AED 14,000 for a standard setup without customization. Customized tier: AED 24,000, scoped in Discovery.",
               },
               {
                 name: "Annual Maintenance Contract (AMC)",
-                minPrice: "4800",
+                minPrice: "2800",
                 currency: "AED",
                 description:
-                  "Mandatory Annual Maintenance Contract: 20% of the Implementation price per year, billed annually. From AED 4,800/year, based on the AED 24,000 minimum qualifying Implementation deal — scales with actual Implementation price. Go-live does not proceed without an executed AMC.",
+                  "Mandatory Annual Maintenance Contract: 20% of the Implementation price per year, billed annually. From AED 2,800/year on the AED 14,000 Foundation tier, and AED 4,800/year on the AED 24,000 Customized tier. Go-live does not proceed without an executed AMC.",
               },
             ],
           }),
@@ -110,17 +110,17 @@ export default function OdooImplementationCostPage() {
             authorName: "Tachimao",
             authorHref: "/about",
             publishedDate: "2026-09-02",
-            updatedDate: "2026-09-02",
+            updatedDate: "2026-12-26",
           }),
         ])}
       />
       <ServiceArticle
         eyebrow="ODOO IMPLEMENTATION · PRICING"
         h1={TITLE}
-        answerBlock="Odoo implementation at Tachimao starts at AED 14,000 for the foundation build, with a minimum qualifying deal of AED 24,000 once module blocks are scoped in Discovery. Every implementation carries a mandatory Annual Maintenance Contract priced at 20% of the implementation price per year — fixed, published, no hidden fees."
+        answerBlock="Odoo implementation at Tachimao costs AED 14,000 for the Foundation tier, a standard setup without customization, or AED 24,000 for the Customized tier, scoped in Discovery. Every implementation carries a mandatory Annual Maintenance Contract priced at 20% of the implementation price per year — fixed, published, no hidden fees."
         shortAnswer={[
-          "Foundation build: AED 14,000, ~25-hour base scope, fixed price",
-          "Minimum qualifying deal: AED 24,000 once module blocks are scoped",
+          "Foundation tier: AED 14,000, standard setup, fixed price",
+          "Customized tier: AED 24,000, customization scoped in Discovery; larger tiers on request",
           "Mandatory AMC: 20% of the implementation price, billed annually",
         ]}
         sections={[
@@ -151,7 +151,8 @@ export default function OdooImplementationCostPage() {
         comparisonTable={{
           headers: ["Layer", "Price", "Billing"],
           rows: [
-            ["Implementation", "AED 14,000 from (min. AED 24,000)", "One-time, fixed"],
+            ["Implementation: Foundation", "AED 14,000", "One-time, fixed"],
+            ["Implementation: Customized", "AED 24,000", "One-time, fixed"],
             ["Annual Maintenance Contract (AMC)", "20% of Implementation price / year", "Annual, mandatory"],
             ["Subscription (Rent)", "AED 875/month minimum (5 users)", "Monthly / quarterly / half-yearly / annual, optional"],
           ],
@@ -161,11 +162,12 @@ export default function OdooImplementationCostPage() {
         authorHref="/about"
         authorCredentials="Practitioner-led · Dubai, UAE · DIEZ Licensed"
         publishedDate="2026-09-02"
-        updatedDate="2026-09-02"
+        updatedDate="2026-12-26"
         internalLinks={[
           { label: "How we fix a failed Odoo implementation", href: "/services/odoo-implementation-rescue" },
           { label: "Which finance tasks can AI automate", href: "/services/ai-automation-finance" },
-          { label: "Full pricing breakdown", href: "/#pricing" },
+          { label: "Odoo for real estate brokerages", href: "/services/odoo-real-estate-brokerage-dubai" },
+          { label: "Full pricing breakdown", href: "/pricing" },
           { label: "Book a Discovery diagnostic", href: "/diagnostic" },
         ]}
       />

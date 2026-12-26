@@ -12,15 +12,15 @@ import EngagementTiers from "@/components/about/EngagementTiers";
 import AboutCTA from "@/components/about/AboutCTA";
 
 export const metadata: Metadata = {
-  title: "About — Tachimao | CPA-Led Odoo & AI Team in Dubai",
+  title: "About — Tachimao | Finance-Led Odoo & AI Team in Dubai",
   description:
-    "Tachimao is a Dubai-based team of CPAs and CIAs delivering Odoo ERP, AI finance automation and CFO advisory for UAE mid-market companies.",
+    "Tachimao is a Dubai-based team of finance and systems practitioners delivering Odoo ERP, AI finance automation and CFO advisory for UAE mid-market companies.",
   alternates: { canonical: "/about" },
   robots: { index: true, follow: true },
   keywords: [
     "Tachimao team",
     "Odoo consultant Dubai",
-    "CPA CIA practitioners UAE",
+    "finance practitioners UAE",
     "UAE mid-market consultancy",
     "practitioner-led Odoo UAE",
     "Odoo implementation team Dubai",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "About Us — Tachimao",
     description:
-      "A Dubai-based team of CPAs and CIAs delivering Odoo ERP, AI automation and CFO advisory for UAE mid-market companies.",
+      "A Dubai-based team of finance and systems practitioners delivering Odoo ERP, AI automation and CFO advisory for UAE mid-market companies.",
     type: "website",
     locale: "en_AE",
     url: "https://tachimao.com/about",
@@ -44,20 +44,17 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "About Tachimao",
     description:
-      "Built by operators, not consultants. CPAs and CIAs who diagnose before they prescribe.",
+      "Built by operators, not consultants. Finance and systems practitioners who diagnose before they prescribe.",
     images: ["/opengraph-image"],
   },
   other: {
     datePublished: "2026-09-02",
-    dateModified: "2026-09-06",
+    dateModified: "2026-12-26",
   },
 };
 
-// LeadershipSection and the per-founder Person JSON-LD have been removed from
-// this route (founder direction 2026-09-02): the public site carries no founder
-// names. Site-wide Organization + WebSite JSON-LD is still emitted by the root
-// layout. LeadershipSection remains in the repo as dead code for potential
-// revival as anonymised team cards.
+// The public site is anonymous (founder direction 2026-09-02, confirmed
+// 2026-12-26): no names, no Person JSON-LD, no individual credentials.
 
 export default function AboutPage() {
   return (

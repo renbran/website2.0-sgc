@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://tachimao.com"),
   title: "Tachimao — Odoo & AI for UAE Mid-Market in Dubai",
   description:
-    "Practitioner-led Odoo ERP and AI implementation for UAE mid-market firms in Dubai. CPAs and CIAs, diagnosis-first, fixed price and timeline.",
+    "Practitioner-led Odoo ERP and AI implementation for UAE mid-market firms in Dubai. Finance-led, diagnosis-first, fixed price and timeline.",
   alternates: {
     canonical: "/",
   },
@@ -63,7 +63,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Tachimao — The Odoo Firm Your CFO Would Have Founded",
     description:
-      "Practitioner-led Odoo ERP and AI implementation. CPAs and CIAs who have sat in UAE finance chairs. Fixed price. Fixed timeline.",
+      "Practitioner-led Odoo ERP and AI implementation. Led by people who have sat in UAE finance chairs. Fixed price. Fixed timeline.",
     type: "website",
     locale: "en_AE",
     url: "https://tachimao.com",
@@ -175,7 +175,7 @@ export default function RootLayout({
               Practitioner-Led Odoo &amp; AI for UAE Mid-Market
             </p>
             <p style={{ fontSize: "1rem", lineHeight: 1.6, color: "var(--text-secondary)" }}>
-              CPAs and CIAs implementing Odoo ERP and AI for finance, ops, and
+              Finance and systems practitioners implementing Odoo ERP and AI for finance, ops, and
               compliance in Dubai-based mid-market firms. Fixed price. Fixed
               timeline. Email or WhatsApp us below.
             </p>

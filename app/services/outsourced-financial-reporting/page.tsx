@@ -25,7 +25,6 @@ export const metadata: Metadata = {
     "bookkeeping services Dubai",
     "UAE mid-market financial reporting",
     "outsourced accounting UAE",
-    "chartered accountant Dubai",
   ],
   openGraph: {
     title: TITLE,
@@ -56,7 +55,7 @@ const faqs = [
   },
   {
     q: "What's the real cost basis, then?",
-    a: "The Implementation foundation (from AED 14,000, minimum qualifying deal AED 24,000) plus the mandatory AMC (20% of that price, annually). Reporting scope is defined during Discovery as part of what gets built, not quoted as a separate line.",
+    a: "The Implementation foundation (AED 14,000, or AED 24,000 with customization) plus the mandatory AMC (20% of that price, annually). Reporting scope is defined during Discovery as part of what gets built, not quoted as a separate line.",
   },
   {
     q: "Do you offer a named senior consultant for ongoing reporting review?",
@@ -87,7 +86,7 @@ export default function OutsourcedFinancialReportingPage() {
                 minPrice: "14000",
                 currency: "AED",
                 description:
-                  "Built into the Implementation layer (from AED 14,000, min AED 24,000). No standalone reporting retainer — kept current under the mandatory AMC at 20% of Implementation per year.",
+                  "Built into the Implementation layer (AED 14,000, or AED 24,000 with customization). No standalone reporting retainer — kept current under the mandatory AMC at 20% of Implementation per year.",
               },
             ],
           }),
@@ -106,7 +105,7 @@ export default function OutsourcedFinancialReportingPage() {
       <ServiceArticle
         eyebrow="FINANCIAL REPORTING · DUBAI"
         h1={TITLE}
-        answerBlock="We don't sell outsourced financial reporting as a separate monthly retainer. Management reporting and dashboards are built during Implementation (from AED 14,000, minimum deal AED 24,000) and kept current under the mandatory AMC (20% of the implementation price, annually) — so the real cost is the same as any other Odoo build, not a bolt-on fee."
+        answerBlock="We don't sell outsourced financial reporting as a separate monthly retainer. Management reporting and dashboards are built during Implementation (AED 14,000, or AED 24,000 with customization) and kept current under the mandatory AMC (20% of the implementation price, annually) — so the real cost is the same as any other Odoo build, not a bolt-on fee."
         shortAnswer={[
           "No standalone reporting retainer — it's built into Implementation and kept current under the AMC",
           "Smaller teams: records and report generation included from AED 875/month under Subscription",

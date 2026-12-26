@@ -12,7 +12,7 @@ Website: https://tachimao.com
 
 Summary:
 Tachimao is a Dubai-based Odoo ERP and AI automation implementation firm
-for the UAE mid-market. Led by CPAs and CIAs, we diagnose operations before
+for the UAE mid-market. Led by finance and systems practitioners, we diagnose operations before
 prescribing solutions — fixed price, fixed timeline.
 
 Core services:
@@ -41,6 +41,7 @@ Hours: ${HOURS_TEXT}
 
 Key pages:
 /services | /services/odoo-implementation-uae | /services/odoo-implementation-rescue
+/services/odoo-real-estate-brokerage-dubai | /services/uae-e-invoicing-odoo
 /services/ai-automation-finance | /services/uae-corporate-tax-compliance
 /pricing | /diagnostic | /about | /platform | /contact
 
