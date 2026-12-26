@@ -54,7 +54,7 @@ export const ORG = {
     // Address given by founder 2026-12-26. No map pin yet; add latitude/longitude when provided.
   },
   hours: [
-    { days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], opens: "09:00", closes: "18:00" },
+    { days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], opens: "09:00", closes: "18:00" },
   ],
   // Verified social profiles at the time of Phase 7 readiness check (2026-09-02).
   // The Google Business Profile URL was deliberately excluded — populate when the
@@ -78,7 +78,7 @@ export const HOURS_TEXT = `${
   ORG.hours[0].days[0]
 }–${ORG.hours[0].days[ORG.hours[0].days.length - 1]} ${
   ORG.hours[0].opens
-}–${ORG.hours[0].closes} GST (UTC+4); Saturday–Sunday closed`;
+}–${ORG.hours[0].closes} GST (UTC+4); Sunday closed; WhatsApp messages accepted 24/7`;
 
 // Freshness signal for AI caches on the .txt surfaces. Bump this single
 // constant whenever entity, pricing, or outcome facts in this file change.
