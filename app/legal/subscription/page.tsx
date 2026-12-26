@@ -26,25 +26,25 @@ const DOCUMENTS = [
   {
     title: "Master Subscription Agreement",
     ref: "SGC-MSA-2026-02",
-    href: "/legal/SGC-MSA-2026-02-Rev3.pdf",
+    href: "/legal/SGC-MSA-2026-02-Rev4.pdf",
     summary: "The main terms: the service, fees and billing, payment and account states, term, notice and exit.",
   },
   {
     title: "Service Description and Rate Card",
     ref: "SGC-SD-2026-01",
-    href: "/legal/SGC-SD-2026-01.pdf",
+    href: "/legal/SGC-SD-2026-01-Rev2.pdf",
     summary: "What the service includes, fair use, account states, and the rate card: prices, billing cycles and rebates.",
   },
   {
     title: "Service Level Agreement",
     ref: "SGC-SLA-2026-02",
-    href: "/legal/SGC-SLA-2026-02.pdf",
+    href: "/legal/SGC-SLA-2026-02-Rev2.pdf",
     summary: "Availability, support hours and response times, and service credits.",
   },
   {
     title: "Data Processing Agreement",
     ref: "SGC-DPA-2026-01",
-    href: "/legal/SGC-DPA-2026-01-Rev2.pdf",
+    href: "/legal/SGC-DPA-2026-01-Rev3.pdf",
     summary: "How we process and protect the data you keep in your workspace.",
   },
 ];

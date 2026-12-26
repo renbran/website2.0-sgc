@@ -97,7 +97,7 @@ const USER_MESSAGES: Record<string, string> = {
   layer3_waitlist: "We have reached our current capacity. Leave your details and we will contact you.",
   layer3_sales_assisted: "Our founding places are full. Please contact us and we will set you up directly.",
   layer3_stripe_not_configured:
-    "Online card payments are unavailable right now. Please email info@sgctech.ai and we will set you up.",
+    "Online card payments are unavailable right now. Please email info@tachimao.com and we will set you up.",
   layer3_trial_not_found:
     "We could not find this trial signup. Please start again from the pricing page.",
   layer3_trial_already_active:
@@ -106,11 +106,11 @@ const USER_MESSAGES: Record<string, string> = {
   accounting_email_internal:
     "This email belongs to a Tachimao staff account. Please use your company email address.",
   accounting_email_exists:
-    "This email already has a Tachimao login or a paid order. Sign in at app.tachimao.com, or email info@sgctech.ai to add a workspace.",
-  accounting_price_missing: "Online signup is unavailable right now. Please email info@sgctech.ai and we will set you up.",
-  accounting_tax_missing: "Online signup is unavailable right now. Please email info@sgctech.ai and we will set you up.",
+    "This email already has a Tachimao login or a paid order. Sign in at app.tachimao.com, or email info@tachimao.com to add a workspace.",
+  accounting_price_missing: "Online signup is unavailable right now. Please email info@tachimao.com and we will set you up.",
+  accounting_tax_missing: "Online signup is unavailable right now. Please email info@tachimao.com and we will set you up.",
   layer3_stripe_error:
-    "We could not start your trial just now. Please try again, or email info@sgctech.ai.",
+    "We could not start your trial just now. Please try again, or email info@tachimao.com.",
 };
 
 function config() {

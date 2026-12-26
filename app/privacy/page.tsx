@@ -8,7 +8,7 @@ import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
 import { IDS } from "@/lib/schema";
 
 const DESCRIPTION =
-  "How Scholarix Global Consultants FZCO (Tachimao) collects, uses and protects personal data on tachimao.com under UAE PDPL.";
+  "How Tachimao collects, uses and protects personal data on tachimao.com under UAE PDPL.";
 
 export const metadata: Metadata = {
   title: "Privacy Policy — Tachimao",
@@ -40,7 +40,7 @@ const dataWeCollect = [
   {
     label: "Contact enquiries you send us",
     detail:
-      "When you email info@sgctech.ai (or use a CTA that opens your mail client), we receive your name, email address, organisation, and the contents of your message. We use these only to reply.",
+      "When you email info@tachimao.com (or use a CTA that opens your mail client), we receive your name, email address, organisation, and the contents of your message. We use these only to reply.",
   },
   {
     label: "Server logs",
@@ -110,7 +110,7 @@ export default function PrivacyPage() {
             <p className="mt-6 text-[0.98rem] leading-[1.75] text-text-secondary">
               This policy explains how{" "}
               <span className="font-semibold text-[var(--sgc-text-primary)]">
-                Scholarix Global Consultants FZCO (trading as Tachimao, formerly SGC Tech AI)
+                Scholarix Global Consultants FZCO (trading as Tachimao)
               </span>{" "}
               handles personal data collected through{" "}
               <Link
@@ -253,7 +253,7 @@ export default function PrivacyPage() {
           <PrivacySection
             number="06"
             title="Your rights under PDPL"
-            intro="You can exercise any of these at any time by emailing privacy@sgctech.ai."
+            intro="You can exercise any of these at any time by emailing privacy@tachimao.com."
           >
             <ul className="grid gap-3 sm:grid-cols-2">
               {yourRights.map((right) => (
@@ -400,10 +400,10 @@ export default function PrivacyPage() {
               . To request deletion of data already synced to app.tachimao.com,
               email{" "}
               <a
-                href="mailto:privacy@sgctech.ai"
+                href="mailto:privacy@tachimao.com"
                 className="text-[var(--sgc-cyan)] underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]"
               >
-                privacy@sgctech.ai
+                privacy@tachimao.com
               </a>
               .
             </p>
@@ -436,15 +436,15 @@ export default function PrivacyPage() {
               <span className="font-semibold text-[var(--sgc-text-primary)]">
                 Scholarix Global Consultants FZCO
               </span>
-              , Maseed Building Office No. 304, 119/12st, Al Rigga, Dubai (AE), United Arab Emirates.
+              , Office 504, Al Hathboor, Murraqabat Road, Dubai (AE), United Arab Emirates.
             </p>
             <p className="mt-3 text-[0.92rem] leading-[1.7] text-[var(--sgc-text-muted)]">
               Privacy enquiries:{" "}
               <a
-                href="mailto:privacy@sgctech.ai"
+                href="mailto:privacy@tachimao.com"
                 className="text-[var(--sgc-cyan)] underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]"
               >
-                privacy@sgctech.ai
+                privacy@tachimao.com
               </a>
             </p>
             <p className="mt-3 text-[0.92rem] leading-[1.7] text-[var(--sgc-text-muted)]">

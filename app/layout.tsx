@@ -95,7 +95,7 @@ export default function RootLayout({
       <head>
         {/* Site-wide entity graph — Organization (legal entity, DIEZ
             registered address, trade license) + LocalBusiness/ProfessionalService
-            (operating office, Al Rigga address, hours, parentOrganization →
+            (operating office, Murraqabat Road address, hours, parentOrganization →
             org) + WebSite. Stable @id values (lib/schema.ts) let per-page
             nodes (Service, BreadcrumbList, FAQPage) reference these via
             @id only. Two nodes exist because Google LocalBusiness requires
@@ -181,10 +181,10 @@ export default function RootLayout({
             </p>
             <p style={{ marginTop: "1.5rem" }}>
               <a
-                href="mailto:info@sgctech.ai"
+                href="mailto:info@tachimao.com"
                 style={{ color: "#8BAFE4", textDecoration: "underline" }}
               >
-                Email info@sgctech.ai
+                Email info@tachimao.com
               </a>
               {" · "}
               <a

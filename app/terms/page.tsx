@@ -82,7 +82,7 @@ export default function TermsPage() {
               </span>{" "}
               and any engagement you enter into with{" "}
               <span className="font-semibold text-[var(--sgc-text-primary)]">
-                Scholarix Global Consultants FZCO (trading as Tachimao, formerly SGC Tech AI)
+                Scholarix Global Consultants FZCO (trading as Tachimao)
               </span>
               . They sit alongside any Order Form or written agreement you sign
               with us.
@@ -124,7 +124,7 @@ export default function TermsPage() {
           <TermsSection number="04" title="Intellectual property">
             <p>
               All text, designs, code, and brand marks on tachimao.com belong to
-              Scholarix Global Consultants FZCO or our licensors. You may quote
+              Tachimao or our licensors. You may quote
               or link to our content for legitimate evaluation or press
               purposes; please attribute to Tachimao.
             </p>
@@ -162,10 +162,10 @@ export default function TermsPage() {
             <p>
               Questions about these terms:{" "}
               <a
-                href="mailto:legal@sgctech.ai"
+                href="mailto:legal@tachimao.com"
                 className="text-[var(--sgc-cyan)] underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]"
               >
-                legal@sgctech.ai
+                legal@tachimao.com
               </a>
             </p>
             <p className="mt-3">

@@ -37,7 +37,7 @@ const options: ContactOption[] = [
     body: "We audit your finance operations, compliance posture, and reporting — regardless of what systems you run. VAT, Corporate Tax, PDPL, goAML, RERA, financial visibility, and operational time-waste. Diagnosed by a finance-credentialed team. The audit fee is scoped to the engagement; 50% is credited to the Implementation foundation if you proceed within 90 days.",
     bestWhen: "'I want to know exactly what's broken before I buy anything.'",
     cta: "Book a Finance Operations Audit →",
-    href: "mailto:info@sgctech.ai?subject=Finance%20Operations%20Audit%20Request",
+    href: "mailto:info@tachimao.com?subject=Finance%20Operations%20Audit%20Request",
     whatsappHref: `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
       WHATSAPP_PRESET.audit,
     )}`,
@@ -52,7 +52,7 @@ const options: ContactOption[] = [
     body: "Start with a Discovery workshop next week. Order Form within 10 working days. Go-live within your tier's timeline. Go-live guarantee in writing.",
     bestWhen: "'We've decided. We need to move now.'",
     cta: "Start Discovery →",
-    href: "mailto:info@sgctech.ai?subject=Direct%20Implementation%20Request",
+    href: "mailto:info@tachimao.com?subject=Direct%20Implementation%20Request",
     whatsappHref: `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
       WHATSAPP_PRESET.implementation,
     )}`,
@@ -64,7 +64,7 @@ const options: ContactOption[] = [
     body: "Have specific questions, technical concerns, or stakeholders not in this room? Book a deep-dive directly with the founder.",
     bestWhen: "'I need to walk my CFO through this first.'",
     cta: "Book a Founder Call",
-    href: "mailto:info@sgctech.ai?subject=Founder%20Call%20Request",
+    href: "mailto:info@tachimao.com?subject=Founder%20Call%20Request",
     whatsappHref: `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
       WHATSAPP_PRESET.founder,
     )}`,

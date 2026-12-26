@@ -65,7 +65,7 @@ export async function POST(req: NextRequest) {
     if (result.currency !== "AED" || Math.abs(result.amount_total - expected) > 0.05) {
       console.error("[api/accounting/subscribe] price drift", result.sale_order_name, result.amount_total, expected);
       return NextResponse.json(
-        { ok: false, error: "Our prices are being updated. Please email info@sgctech.ai and we will set you up." },
+        { ok: false, error: "Our prices are being updated. Please email info@tachimao.com and we will set you up." },
         { status: 502 },
       );
     }
@@ -82,7 +82,7 @@ export async function POST(req: NextRequest) {
     }
     console.error("[api/accounting/subscribe]", (err as Error).message);
     return NextResponse.json(
-      { ok: false, error: "We could not create your order right now. Please try again, or email info@sgctech.ai." },
+      { ok: false, error: "We could not create your order right now. Please try again, or email info@tachimao.com." },
       { status: 502 },
     );
   }

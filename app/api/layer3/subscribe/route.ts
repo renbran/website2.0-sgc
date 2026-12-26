@@ -95,7 +95,7 @@ export async function POST(req: NextRequest) {
     }
     console.error("[api/layer3/subscribe]", (err as Error).message);
     return NextResponse.json(
-      { ok: false, error: "We could not create your order right now. Please try again, or email info@sgctech.ai." },
+      { ok: false, error: "We could not create your order right now. Please try again, or email info@tachimao.com." },
       { status: 502 },
     );
   }

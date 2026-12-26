@@ -23,7 +23,6 @@ export const metadata: Metadata = {
     "CPA CIA practitioners UAE",
     "UAE mid-market consultancy",
     "practitioner-led Odoo UAE",
-    "Scholarix Global Consultants FZCO",
     "Odoo implementation team Dubai",
     "AI finance automation UAE",
     "CFO advisory UAE",

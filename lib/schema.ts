@@ -23,8 +23,6 @@ export function organizationSchema() {
     "@type": "Organization",
     "@id": IDS.org,
     name: ORG.tradingName,
-    legalName: ORG.legalName,
-    alternateName: ["SGC Tech AI", "SGC Tech", "Scholarix Global Consultants"],
     url: BASE,
     logo: { "@type": "ImageObject", url: ORG.logo },
     email: ORG.email,
@@ -61,7 +59,7 @@ export function organizationSchema() {
 }
 
 // Operating-office node: the physical practice where clients are met.
-// Carries the Al Rigga (Deira) address, opening hours, contact info and
+// Carries the Murraqabat Road address, opening hours, contact info and
 // `parentOrganization` pointing at the legal entity. AI crawlers and
 // Google Local search resolve "where is your office / when are you open"
 // queries to this node; legal/registration queries resolve to the
@@ -84,11 +82,6 @@ export function localBusinessSchema() {
       addressLocality: ORG.operatingAddress.locality,
       addressRegion: ORG.operatingAddress.region,
       addressCountry: ORG.operatingAddress.country,
-    },
-    geo: {
-      "@type": "GeoCoordinates",
-      latitude: ORG.operatingAddress.latitude,
-      longitude: ORG.operatingAddress.longitude,
     },
     areaServed: ORG.serviceArea.map((n) => ({ "@type": "Place", name: n })),
     priceRange: "AED 14,000+",

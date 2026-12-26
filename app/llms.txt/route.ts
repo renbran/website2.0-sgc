@@ -5,7 +5,7 @@ export const dynamic = "force-static";
 export function GET() {
   const body = `# Tachimao
 
-> ${ORG.legalName}, trading as Tachimao, formerly SGC Tech AI. A ${ORG.licensingAuthority}-licensed
+> Tachimao. A ${ORG.licensingAuthority}-licensed
 > (license ${ORG.licenseNumber}) Odoo ERP and AI automation implementation firm
 > based in Dubai, UAE. Practitioner-led by CPAs and CIAs.
 
