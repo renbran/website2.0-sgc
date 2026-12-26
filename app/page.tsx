@@ -50,6 +50,7 @@ import BuildingTour from "@/components/home/BuildingTour";
 import ClientResults from "@/components/home/ClientResults";
 import DealStory from "@/components/home/DealStory";
 import { ContactRail, HowWeWork, Prices, Questions, Talk } from "@/components/home/HomeSections";
+import ScrollEffects from "@/components/home/ScrollEffects";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 
@@ -66,6 +67,7 @@ export default function HomePage() {
       <Talk />
       <Footer />
       <ContactRail />
+      <ScrollEffects />
     </main>
   );
 }
