@@ -1,8 +1,9 @@
-import Image from "next/image";
+import LitBuilding from "@/components/home/LitBuilding";
 import { ORG } from "@/content/canonical-facts";
 import { GOAL, PRINCIPLE, storyEvents, VISION } from "@/content/company-story";
 import StoryEffects from "./StoryEffects";
 import "@/styles/home.css";
+import "@/styles/evening.css";
 import "@/styles/story.css";
 
 const CHECKS = [
@@ -37,14 +38,14 @@ export default function CompanyStory() {
         <div className="tm-wrap">
           <div className="tm-head">
             <h2 id="timeline-heading">How we were built</h2>
-            <p>Each step added a floor. Scroll to see what happened, and why.</p>
+            <p>Each step lit another floor. Scroll to see what happened, and why.</p>
           </div>
           <div className="st-grid">
             <div className="st-side" aria-hidden="true">
               <div className="st-building">
-                <Image src="/images/building/building.webp" alt="" fill sizes="110vw" className="st-plan" />
-                <Image src="/images/building/building.webp" alt="" fill sizes="110vw" className="st-built" />
-                <span className="st-edge" />
+                <div>
+                  <LitBuilding sizes="75vw" />
+                </div>
               </div>
             </div>
             <ol className="st-events">
