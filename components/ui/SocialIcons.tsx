@@ -47,9 +47,9 @@ interface SocialLink {
 }
 
 const SOCIAL_LINKS: SocialLink[] = [
-  { kind: "linkedin",  href: "https://linkedin.com/company/sgctechai",        label: "LinkedIn",            handle: "Tachimao" },
-  { kind: "instagram", href: "https://instagram.com/sgctech.ai",            label: "Instagram",           handle: "Tachimao" },
-  { kind: "x",         href: "https://x.com/sgctech_ai",                    label: "X (Twitter)",         handle: "Tachimao" },
+  { kind: "linkedin",  href: "https://www.linkedin.com/company/tachimao",        label: "LinkedIn",            handle: "Tachimao" },
+  { kind: "instagram", href: "https://www.instagram.com/tachimao_ae",            label: "Instagram",           handle: "Tachimao" },
+  { kind: "x",         href: "https://x.com/tachimao_ae",                    label: "X (Twitter)",         handle: "Tachimao" },
   { kind: "whatsapp",  href: "https://wa.me/971521985231",                   label: "WhatsApp",            handle: "+971 52 198 5231" },
   { kind: "email",     href: "mailto:info@tachimao.com",                       label: "Email",               handle: "info@tachimao.com" },
 ];
