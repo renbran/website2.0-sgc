@@ -55,6 +55,7 @@
 /* Per-platform hover accent — falls through to gold for unknown brands. */
 .social-icon[data-brand="linkedin"]:hover  { color: #0A66C2; border-color: #0A66C2; background: rgba(10, 102, 194, 0.10); box-shadow: 0 8px 22px -8px rgba(10, 102, 194, 0.55), 0 0 0 1px #0A66C2 inset; }
 .social-icon[data-brand="instagram"]:hover { color: #E1306C; border-color: #E1306C; background: rgba(225, 48, 108, 0.10); box-shadow: 0 8px 22px -8px rgba(225, 48, 108, 0.55), 0 0 0 1px #E1306C inset; }
+.social-icon[data-brand="facebook"]:hover  { color: #1877F2; border-color: #1877F2; background: rgba(24, 119, 242, 0.10); box-shadow: 0 8px 22px -8px rgba(24, 119, 242, 0.55), 0 0 0 1px #1877F2 inset; }
 .social-icon[data-brand="x"]:hover        { color: #F5F5F5; border-color: #F5F5F5; background: rgba(245, 245, 245, 0.10); box-shadow: 0 8px 22px -8px rgba(245, 245, 245, 0.45), 0 0 0 1px #F5F5F5 inset; }
 .social-icon[data-brand="whatsapp"]:hover { color: #25D366; border-color: #25D366; background: rgba(37, 211, 102, 0.10); box-shadow: 0 8px 22px -8px rgba(37, 211, 102, 0.55), 0 0 0 1px #25D366 inset; }
 

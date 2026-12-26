@@ -65,6 +65,7 @@ export const ORG = {
     "https://www.instagram.com/tachimao_ae",
     "https://x.com/tachimao_ae",
     "https://www.youtube.com/@tachimao_ae",
+    "https://www.facebook.com/tachimao.ae",
   ],
   serviceArea: [
     "United Arab Emirates", "Dubai", "Abu Dhabi", "Sharjah",
