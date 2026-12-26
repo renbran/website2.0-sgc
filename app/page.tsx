@@ -42,13 +42,16 @@ export const metadata: Metadata = {
   },
 };
 
-// The homepage reads top to bottom as one story: a building with one floor per
-// department, one deal moving up through it, what changed for clients, how we work, prices, questions.
+// The homepage opens with a story that scrolling plays: one question, six answers, then
+// one. After it: how a deal moves through the system, client results, a floor-by-floor
+// tour of what we fix, how we work, prices and questions.
 // The previous 3D sections stay in components/ and are no longer loaded here.
 import "@/styles/home.css";
+import "@/styles/evening.css";
 import BuildingTour from "@/components/home/BuildingTour";
 import ClientResults from "@/components/home/ClientResults";
 import DealStory from "@/components/home/DealStory";
+import EveningStory from "@/components/home/EveningStory";
 import { ContactRail, HowWeWork, Prices, Questions, Talk } from "@/components/home/HomeSections";
 import ScrollEffects from "@/components/home/ScrollEffects";
 import Footer from "@/components/Footer";
@@ -58,9 +61,10 @@ export default function HomePage() {
   return (
     <main id="main" className="tm-home">
       <Navbar />
-      <BuildingTour />
+      <EveningStory />
       <DealStory />
       <ClientResults />
+      <BuildingTour />
       <HowWeWork />
       <Prices />
       <Questions />

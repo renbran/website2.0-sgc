@@ -100,8 +100,8 @@ export function Talk() {
     <section className="tm-section tm-tint" aria-labelledby="contact-heading" id="contact">
       <div className="tm-wrap tm-talk">
         <div>
-          <h2 id="contact-heading">Tell us which part is costing you time</h2>
-          <p>You will hear back within one business day. If we cannot help, we will say so.</p>
+          <h2 id="contact-heading">What would you ask your business tonight?</h2>
+          <p>Send us the question. We will tell you what stands between you and the answer, within one business day.</p>
           <div className="tm-actions">
             <a className="tm-btn tm-btn-solid" href="/contact">
               Book a discovery call

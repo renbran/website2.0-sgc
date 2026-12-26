@@ -1,7 +1,6 @@
 "use client";
 
 import { Check } from "lucide-react";
-import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import { DEPARTMENTS } from "@/content/business-map";
 
@@ -10,37 +9,37 @@ import { DEPARTMENTS } from "@/content/business-map";
 const STEPS = [
   {
     title: "A client enquires",
-    body: "The enquiry is saved once, with an agent and a next step. Nobody types the client's name again after this.",
+    body: "Saved once, with an agent and a next step.",
     part: "Client",
     rows: [["Client", "Example Trading LLC"], ["Agent", "Assigned"], ["Next step", "Viewing on Tuesday"]],
   },
   {
     title: "The deal is agreed",
-    body: "The property and the signed papers join the same record, so operations starts from what sales already knows.",
+    body: "The papers join the same record. Operations starts at once.",
     part: "Deal",
     rows: [["Property price", "AED 1,850,000"], ["Brokerage fee, 2%", "AED 37,000"], ["Documents", "Complete"]],
   },
   {
     title: "The invoice is sent and paid",
-    body: "Finance does not wait for an email. The invoice is created from the deal, and the payment is matched to it.",
+    body: "It is made from the deal. Nobody waits for an email.",
     part: "Invoice",
     rows: [["Fee", "AED 37,000"], ["VAT, 5%", "AED 1,850"], ["Received", "AED 38,850"]],
   },
   {
     title: "The tax is already recorded",
-    body: "The VAT comes from the same invoice, so nobody rebuilds the figure when the return is due.",
+    body: "Nobody rebuilds the VAT figure when the return is due.",
     part: "Tax",
     rows: [["VAT to declare", "AED 1,850"], ["Taken from", "This invoice"], ["Typed again", "Nothing"]],
   },
   {
     title: "The agent's commission is ready",
-    body: "Your own rules work out the share once the client has paid, and the agent can see how it was calculated.",
+    body: "Your own rules work it out, and the agent can see how.",
     part: "Commission",
     rows: [["Agent's share, 50%", "AED 18,500"], ["Company keeps", "AED 18,500"], ["Status", "Ready to pay"]],
   },
   {
     title: "You see the result",
-    body: "AI drafts a short summary for you to check. If you question a number, you can open the deal behind it.",
+    body: "AI drafts a summary. You check it, and open any number.",
     part: "Your summary",
     rows: [["Company keeps", "AED 18,500"], ["Still unpaid", "AED 0"], ["Summary", "Ready for your review"]],
   },
@@ -122,8 +121,8 @@ export default function DealStory() {
     <section className="tm-section tm-paper" aria-labelledby="story-heading" id="how-it-works">
       <div className="tm-wrap">
         <div className="tm-head">
-          <h2 id="story-heading">Follow one deal up the building</h2>
-          <p>Six floors, one record. This is what changes when your departments stop keeping separate files.</p>
+          <h2 id="story-heading">Type it once. It goes all the way up.</h2>
+          <p>Follow one deal through six departments.</p>
         </div>
         <div className="tm-story">
           <ol ref={list}>
@@ -133,7 +132,6 @@ export default function DealStory() {
                 <h3>{s.title}</h3>
                 <p>{s.body}</p>
                 <div className="tm-inline-part">
-                  <Image src={`/images/building/${DEPARTMENTS[i].id}.webp`} alt="" width={1344} height={756} sizes="100vw" />
                   <Rows rows={s.rows} />
                 </div>
               </li>

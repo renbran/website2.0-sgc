@@ -89,23 +89,6 @@ export default function BuildingTour() {
     return () => clearTimeout(t);
   }, []);
 
-  // The moving version of the same picture: large screens only, after the page has loaded.
-  const film = useRef<HTMLVideoElement>(null);
-  const outsideNow = view.dept === null;
-  useEffect(() => {
-    const el = film.current;
-    if (!el || !matchMedia("(min-width: 1024px) and (prefers-reduced-motion: no-preference)").matches) return;
-    if (!outsideNow) return el.pause();
-    const io = new IntersectionObserver(([e]) => (e.isIntersecting ? void el.play().catch(() => {}) : el.pause()));
-    const start = () => io.observe(el);
-    if (document.readyState === "complete") start();
-    else window.addEventListener("load", start, { once: true });
-    return () => {
-      io.disconnect();
-      window.removeEventListener("load", start);
-    };
-  }, [outsideNow]);
-
   const go = useCallback((dept: number | null, item: number | null) => {
     setRooms(true);
     setMoved(true);
@@ -147,19 +130,8 @@ export default function BuildingTour() {
       aria-label="Tour of a business, floor by floor"
     >
       <div className="tm-intro">
-        <h1>Every floor of your business, on one Odoo system</h1>
-        <p>
-          We set up Odoo, accounting and AI for companies in the UAE, at a fixed price. Choose a floor to see what
-          usually goes wrong there and what we build to fix it.
-        </p>
-        <div className="tm-actions">
-          <a className="tm-btn tm-btn-solid" href="/contact">
-            Book a discovery call
-          </a>
-          <a className="tm-btn tm-btn-line" href="/diagnostic">
-            Check your business
-          </a>
-        </div>
+        <h2>Which floor needs help first?</h2>
+        <p>Choose one. See what usually goes wrong there, and what we build to fix it.</p>
       </div>
 
       <div ref={tabs} className="tm-tabs" role="group" aria-label="Choose a floor">
@@ -175,8 +147,7 @@ export default function BuildingTour() {
 
       <div ref={stage} className="tm-stage" data-ready={size ? "" : undefined}>
         <div className="tm-shot tm-facade" data-show={!inside || undefined} style={facade ? css(facade) : undefined}>
-          <Image src="/images/building/building.webp" alt="A six-storey glass office building in Dubai at dusk, with a different department working on each floor" fill preload sizes="(max-width: 1023px) 200vw, 100vw" />
-          <video ref={film} src="/videos/home/building.mp4" muted loop playsInline preload="none" aria-hidden="true" tabIndex={-1} />
+          <Image src="/images/building/building.webp" alt="A six-storey glass office building in Dubai at dusk, with a different department working on each floor" fill sizes="(max-width: 1023px) 200vw, 100vw" />
         </div>
         {facade
           ? DEPARTMENTS.map((d, i) => (

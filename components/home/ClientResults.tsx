@@ -1,7 +1,4 @@
-"use client";
-
 import Image from "next/image";
-import { useState } from "react";
 import { CASE_STUDIES } from "@/content/canonical-facts";
 
 const by = (id: string) => CASE_STUDIES.find((c) => c.id === id)!;
@@ -10,7 +7,6 @@ const by = (id: string) => CASE_STUDIES.find((c) => c.id === id)!;
 // case-study percentages: −80% leaves 20.
 const RESULTS = [
   {
-    tab: "Large brokerage",
     who: by("dubai-brokerage-900").publicLabel,
     figure: "AED 72M",
     says: "in unpaid invoices recovered in 7 months",
@@ -23,7 +19,6 @@ const RESULTS = [
     href: "/case-studies/dubai-brokerage-72m-recovered",
   },
   {
-    tab: "65-person brokerage",
     who: by("uae-brokerage-65").publicLabel,
     figure: "2.2 months",
     says: "for the system to pay for itself",
@@ -37,7 +32,6 @@ const RESULTS = [
     href: "/case-studies/uae-brokerage-445-roi",
   },
   {
-    tab: "Construction contractor",
     who: by("construction-government").publicLabel,
     figure: "AED 10,000 to 12,000",
     says: "of VAT overpayment avoided on each repeat filing",
@@ -49,23 +43,15 @@ const RESULTS = [
 ] as const;
 
 export default function ClientResults() {
-  const [open, setOpen] = useState(0);
   return (
     <section className="tm-section tm-tint" aria-labelledby="results-heading" id="case-study">
       <div className="tm-wrap">
         <div className="tm-head">
-          <h2 id="results-heading">What changed for our clients</h2>
-          <p>Results from signed case studies. We keep client names private and arrange reference calls under NDA. The pictures on this page are illustrations, not client offices.</p>
+          <h2 id="results-heading">It has already worked for these three</h2>
+          <p>From signed case studies. We keep client names private and arrange reference calls under NDA. The pictures on this page are illustrations, not client offices.</p>
         </div>
-        <div className="tm-seg" role="group" aria-label="Choose a client">
-          {RESULTS.map((r, i) => (
-            <button key={r.tab} type="button" aria-pressed={i === open} onClick={() => setOpen(i)}>
-              {r.tab}
-            </button>
-          ))}
-        </div>
-        {RESULTS.map((r, i) => (
-          <article key={r.tab} className="tm-result" hidden={i !== open}>
+        {RESULTS.map((r) => (
+          <article key={r.href} className="tm-result">
             <div className="tm-result-img">
               <Image src={`/images/building/${r.art}.webp`} alt="" fill sizes="(max-width: 1023px) 180vw, 75vw" />
             </div>
