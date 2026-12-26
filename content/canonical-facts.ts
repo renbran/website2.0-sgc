@@ -114,9 +114,9 @@ export const FAQS = [
       "Because an unmaintained ERP decays into exactly the mess you came to us with. The Annual Maintenance Contract — billed annually at 20% of the Implementation price — funds platform maintenance, security patches, compliance updates to the configured UAE layer, and priority support after go-live. The go-live guarantee goes in writing because we stay accountable after launch.",
   },
   {
-    question: "How do we verify your credentials and case numbers?",
+    question: "How do we verify your case numbers?",
     answer:
-      "Ask. Engagement leads are chartered accountants in active standing; CPA and CIA credentials are individually verifiable with the issuing bodies on request. Case figures come from live client systems; we share the audit trail and arrange reference calls under NDA after Discovery.",
+      "Ask. Case figures come from live client systems; we share the audit trail and arrange reference calls under NDA after Discovery.",
   },
 ] as const;
 

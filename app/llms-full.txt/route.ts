@@ -29,7 +29,7 @@ export function GET() {
 
 > Tachimao. A ${ORG.licensingAuthority}-licensed
 > (trade license ${ORG.licenseNumber}) Odoo ERP and AI automation implementation
-> firm based in Dubai, United Arab Emirates. Practitioner-led by CPAs and CIAs.
+> firm based in Dubai, United Arab Emirates. Led by finance and systems practitioners.
 
 Last updated: ${SITE_LAST_UPDATED}
 Canonical domain: ${ORG.url}
@@ -47,7 +47,7 @@ Summary file: ${ORG.url}/llms.txt
 - Hours: ${HOURS_TEXT}
 - Service area: ${ORG.serviceArea.join(", ")}
 - Social profiles: ${ORG.sameAs.join(", ")}
-- Practitioner names are deliberately not published; engagements are led end-to-end by a chartered accountant.
+- Practitioner names are deliberately not published.
 
 ## Services
 
@@ -77,7 +77,9 @@ Summary file: ${ORG.url}/llms.txt
 
 7. UAE e-invoicing readiness in Odoo — ${ORG.url}/services/uae-e-invoicing-odoo
    Mandatory dates, current penalties, and preparing Odoo to work with an
-   Accredited Service Provider. Tachimao is not itself an accredited provider.
+   Accredited Service Provider. Tachimao is the system integrator: it
+   customizes and connects the Odoo e-invoicing module. It is not an
+   Accredited Service Provider.
 
 ## Pricing
 

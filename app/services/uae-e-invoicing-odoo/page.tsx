@@ -48,7 +48,7 @@ const faqs = [
   },
   {
     q: "Is Tachimao an Accredited Service Provider?",
-    a: "No. We prepare and configure the Odoo side and work with the provider you appoint. The Ministry publishes the list of accredited providers.",
+    a: "No. Tachimao is the system integrator. We customize the Odoo e-invoicing module and connect it to the Accredited Service Provider you appoint. The Ministry publishes the list of accredited providers.",
   },
 ];
 
@@ -112,6 +112,12 @@ export default function Page() {
             question: "What does Odoo do, and what does the provider do?",
             answer:
               "Odoo 19 generates the invoice in the UAE PINT AE format. Your Accredited Service Provider validates it, exchanges it with the buyer's provider over Peppol and reports it to the Federal Tax Authority. You need both.",
+          },
+          {
+            question: "What does Tachimao do?",
+            answer:
+              "We are the system integrator. We customize the Odoo e-invoicing module to your invoice types, tax codes and approval steps, connect it to the Accredited Service Provider you choose, and test the full route before you go live.",
+            detail: "We do not transmit invoices to the Federal Tax Authority ourselves. That is the provider's role, and you contract with the provider directly.",
           },
           {
             question: "What should be fixed in Odoo first?",

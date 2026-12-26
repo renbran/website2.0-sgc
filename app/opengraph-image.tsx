@@ -86,7 +86,7 @@ export default async function OpengraphImage() {
             marginTop: 32,
           }}
         >
-          CPAs &amp; CIAs · Diagnosis-First · Fixed Price
+          Finance-Led · Diagnosis-First · Fixed Price
         </div>
       </div>
     ),

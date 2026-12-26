@@ -25,7 +25,6 @@ export const metadata: Metadata = {
     "bookkeeping services Dubai",
     "UAE mid-market financial reporting",
     "outsourced accounting UAE",
-    "chartered accountant Dubai",
   ],
   openGraph: {
     title: TITLE,

@@ -6,7 +6,7 @@ import ProximityCtaButton from "@/components/ui/ProximityCtaButton";
 const letterBody = [
   "Most of the businesses we work with weren't failing. They were winning — just slower than they should have been.",
   "Commission cycles taking a week. A missed VAT deadline discovered too late. Finance closing on day eleven when it should close on day three. Good people spending Fridays on work that 2026 technology handles in minutes.",
-  "We built this firm because we spent years inside UAE finance teams — as CPAs, CIAs, and operators — and grew tired of watching these problems repeat themselves across every mid-market company in the region.",
+  "We built this firm because we spent years inside UAE finance teams — as finance managers and operators — and grew tired of watching these problems repeat themselves across every mid-market company in the region.",
   "We diagnose before we sell. The Finance Operations Audit is that diagnosis: your systems, your compliance posture, your operational drag — audited honestly, by a finance-credentialed team. If we can help, we'll show you exactly how. If we can't, we'll tell you that too.",
   "That's what we'd want from an advisor. It's what we offer.",
 ];
@@ -17,12 +17,12 @@ export default function SectionEight() {
   return (
     <section
       id="rescue-audit"
-      aria-label="A letter from the founders"
+      aria-label="A letter from the team"
       className="relative scroll-mt-20 bg-[var(--bg)] pb-10 md:pb-14"
     >
       <PremiumEditorialSection
         nested
-        heading="A letter from the founders."
+        heading="A letter from the team."
         subheading="Diagnose before we sell · Dubai 2026"
         imageSrc="/images/sections/human-team-collaboration.jpg"
         imageAlt="Team collaborating around a table in a modern office, representing hands-on finance partnership"

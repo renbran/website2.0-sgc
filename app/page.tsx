@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 const TITLE = "Tachimao — Odoo & AI Automation for UAE Businesses";
 const DESCRIPTION =
-  "Practitioner-led Odoo ERP and AI implementation for UAE mid-market firms. CPAs and CIAs, diagnosis-first, fixed price and timeline.";
+  "Practitioner-led Odoo ERP and AI implementation for UAE mid-market firms. Finance-led, diagnosis-first, fixed price and timeline.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   },
   other: {
     datePublished: "2026-09-02",
-    dateModified: "2026-09-06",
+    dateModified: "2026-12-26",
   },
 };
 

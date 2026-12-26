@@ -7,20 +7,18 @@ export function GET() {
 
 > Tachimao. A ${ORG.licensingAuthority}-licensed
 > (license ${ORG.licenseNumber}) Odoo ERP and AI automation implementation firm
-> based in Dubai, UAE. Practitioner-led by CPAs and CIAs.
+> based in Dubai, UAE. Led by finance and systems practitioners.
 
 ## What we do
 - Odoo ERP implementation and rescue of failed implementations
 - AI and document-processing automation for finance operations
 - Monthly financial reporting, management accounts, audit readiness
+- UAE e-invoicing integration: customizing and connecting the Odoo e-invoicing module (system integrator, not an Accredited Service Provider)
 - UAE compliance: Corporate Tax, VAT, ESR, goAML, PDPL
 
 ## Who we are
-A practitioner-led firm: chartered accountants and CIAs who have run UAE
-finance functions ourselves and now build Odoo ERP and AI automation for
-mid-market companies. We do not publish individual practitioner names —
-the only signal that matters is the engagement being led by a chartered
-accountant, end to end.
+A practitioner-led firm: people who have run UAE finance functions ourselves and now build Odoo ERP and AI automation for
+mid-market companies. We do not publish individual practitioner names.
 
 ## Commercial model
 Fixed price, fixed timeline. Diagnosis before prescription. Three layers:
