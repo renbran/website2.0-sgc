@@ -26,8 +26,8 @@ function target(view: View): { at: Pt; w: number; h: number } {
 function cameraFor(view: View, w: number, h: number): Camera {
   const t = target(view);
   const desktop = w >= 1024;
-  // On desktop the text column owns the left third, so the map is framed in the rest.
-  const left = desktop ? w * 0.36 : 0;
+  // On desktop the map is framed to the right of the text column (same sums as .tm-intro in home.css).
+  const left = desktop ? Math.max(72, (w - 1440) / 2 + 72) + Math.min(w * 0.33, 480) + 16 : 0;
   const top = desktop ? 150 : 24;
   const areaW = w - left - (desktop ? 40 : 0);
   const areaH = h - top - 24;
