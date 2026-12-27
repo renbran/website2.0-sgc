@@ -165,7 +165,7 @@ export default function PrivacyPage() {
                 >
                   <span
                     style={{ fontFamily: "var(--font-mono)" }}
-                    className="mt-0.5 inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-[rgba(104,150,220,0.3)] text-[0.78rem] font-bold text-[var(--accent)]"
+                    className="mt-0.5 inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-[var(--accent-strong)] text-[0.78rem] font-bold text-[var(--accent)]"
                   >
                     {String(i + 1).padStart(2, "0")}
                   </span>

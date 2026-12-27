@@ -20,7 +20,10 @@ export default function ThemeProvider({ children }: { children: ReactNode }) {
   const [theme, setTheme] = useState<Theme>("dark");
 
   useEffect(() => {
-    setTheme(getStoredTheme());
+    const stored = getStoredTheme();
+    setTheme(stored);
+    // React drops the attribute when it re-renders <html> after a hydration mismatch.
+    document.documentElement.setAttribute("data-theme", stored);
   }, []);
 
   const toggleTheme = useCallback(() => {

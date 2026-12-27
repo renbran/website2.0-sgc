@@ -146,7 +146,7 @@ export default function ContactPage() {
                         rel={ch.href.startsWith("http") ? "noreferrer noopener" : undefined}
                         className="group flex items-center gap-3 text-[var(--text-secondary)] transition duration-200 hover:text-[var(--accent)]"
                       >
-                        <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-[var(--border)] bg-[var(--surface-high)] text-[var(--accent)] transition duration-200 group-hover:border-[rgba(104,150,220,0.3)]">
+                        <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-[var(--border)] bg-[var(--surface-high)] text-[var(--accent)] transition duration-200 group-hover:border-[var(--accent-strong)]">
                           {ch.icon}
                         </span>
                         <span className="min-w-0">

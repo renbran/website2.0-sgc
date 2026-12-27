@@ -9,14 +9,14 @@ module.exports = {
     extend: {
       colors: {
         // ── Foundation (~80% of UI) ──
-        bg: '#071229',              // vault-ink — deep background
-        'vault-ink': '#071229',
-        surface: '#0C1B3A',         // graphite-navy — primary surface
-        'graphite-navy': '#0C1B3A',
-        'surface-high': '#15294F',  // slate-steel — elevated surface
-        'slate-steel': '#15294F',
-        border: '#2B3F63',          // bronze-hairline — borders & separators
-        'bronze-hairline': '#2B3F63',
+        bg: '#1953A0',              // vault-ink — deep background
+        'vault-ink': '#1953A0',
+        surface: '#123F80',         // graphite-navy — primary surface
+        'graphite-navy': '#123F80',
+        'surface-high': '#0F306A',  // slate-steel — elevated surface
+        'slate-steel': '#0F306A',
+        border: '#5C86C2',          // bronze-hairline — borders & separators
+        'bronze-hairline': '#5C86C2',
 
         // ── Gold system (~15% — prefer the gradient, flat refined-gold only for tiny marks) ──
         champagne: '#B5C4DA',       // active edges, key metrics, hover, hero reflections
@@ -27,8 +27,8 @@ module.exports = {
 
         // ── Text (never pure white) ──
         'text-primary': '#E8EDF4',  // warm ivory
-        'text-secondary': '#A7AAB0',// stone
-        'text-muted': '#7A7F88',    // muted slate — metadata
+        'text-secondary': 'var(--text-secondary)',// stone
+        'text-muted': 'var(--text-muted)',    // muted slate — metadata
 
         // ── Accents (strict, minimal usage) ──
         'accent-teal': '#3E96B3',   // MAX ONE per viewport: ROI / compliance / AI metric

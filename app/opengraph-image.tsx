@@ -24,7 +24,7 @@ export default async function OpengraphImage() {
           alignItems: "center",
           justifyContent: "center",
           background:
-            "linear-gradient(160deg, #081630 0%, #101720 60%, #081630 100%)",
+            "linear-gradient(160deg, #0F306A 0%, #101720 60%, #0F306A 100%)",
           padding: "80px",
         }}
       >
@@ -51,7 +51,7 @@ export default async function OpengraphImage() {
           style={{
             fontSize: 84,
             fontWeight: 700,
-            color: "#8BAFE4",
+            color: "#C9DBF7",
             textAlign: "center",
             lineHeight: 1.1,
           }}
@@ -74,7 +74,7 @@ export default async function OpengraphImage() {
           style={{
             width: 220,
             height: 2,
-            background: "#8BAFE4",
+            background: "#C9DBF7",
             marginTop: 48,
           }}
         />

@@ -42,7 +42,7 @@ export default function PackageFlipCard({ pkg }: { pkg: AccountingPackage }) {
       className={`${cta} ${
         pkg.featured
           ? "border border-transparent bg-gold-gradient text-[var(--bg)] hover:shadow-[0_0_22px_rgba(104,150,220,0.35)]"
-          : "border border-[rgba(104,150,220,0.5)] text-[var(--accent)] hover:bg-[rgba(104,150,220,0.06)]"
+          : "border border-[var(--accent-strong)] text-[var(--accent)] hover:bg-[var(--accent-faint)]"
       }`}
     >
       Get started
@@ -59,7 +59,7 @@ export default function PackageFlipCard({ pkg }: { pkg: AccountingPackage }) {
         <div
           inert={flipped}
           className={`${face} bg-[var(--surface)] ${
-            pkg.featured ? "border-[rgba(104,150,220,0.55)]" : "border-[var(--border)]"
+            pkg.featured ? "border-[var(--accent-strong)]" : "border-[var(--border)]"
           }`}
         >
           {pkg.featured && <SheenLayer />}
@@ -95,7 +95,7 @@ export default function PackageFlipCard({ pkg }: { pkg: AccountingPackage }) {
         <div
           inert={!flipped}
           onKeyDown={(e) => e.key === "Escape" && flip(false)}
-          className={`${face} border-[rgba(104,150,220,0.55)] bg-[var(--surface-high)] [transform:rotateY(180deg)]`}
+          className={`${face} border-[var(--accent-strong)] bg-[var(--surface-high)] [transform:rotateY(180deg)]`}
         >
           <div
             aria-hidden

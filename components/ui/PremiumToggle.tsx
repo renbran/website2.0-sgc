@@ -90,7 +90,7 @@ export default function PremiumToggle({
         width: config.width,
         height: config.height,
         borderColor: checked ? "rgba(104,150,220,0.4)" : "rgba(32,86,167,0.25)",
-        backgroundColor: checked ? "rgba(104,150,220,0.15)" : "rgba(14,18,27,0.6)",
+        backgroundColor: checked ? "rgba(104,150,220,0.15)" : "rgba(15,48,106,0.6)",
       }}
     >
       {/* Animated track background */}

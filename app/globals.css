@@ -92,6 +92,11 @@ body {
   color: var(--text-primary);
 }
 
+/* Pages start in the deep logo blue and open into the royal blue. */
+main {
+  background-image: linear-gradient(var(--bar), transparent 720px);
+}
+
 /* overflow-x: hidden lives on html ONLY. Setting it on both html and body
    forces overflow-y to compute as auto on both (CSS Overflow spec: a
    non-visible value on one axis forces the visible axis to auto), creating
@@ -137,8 +142,8 @@ body {
 /* ── Hero background — radial gold wash over vault-ink → graphite-navy ── */
 .hero-bg-gradient {
   background:
-    radial-gradient(circle at 50% 50%, rgba(104, 150, 220, 0.08) 0%, rgba(7, 18, 41, 0) 55%),
-    linear-gradient(180deg, #071229 0%, #0C1B3A 100%);
+    radial-gradient(circle at 50% 50%, rgba(104, 150, 220, 0.08) 0%, rgba(15, 48, 106, 0) 55%),
+    linear-gradient(180deg, #0F306A 0%, #1953A0 100%);
 }
 
 /* ── Connector dashed-line animation — used by ContactSection nextSteps ── */
@@ -233,15 +238,16 @@ body {
 /* Dark bands inside the light theme (home hero, price band, the navbar over the
    hero) put the dark role tokens back for everything inside them. */
 :root[data-theme="light"] .over-dark {
-  --bg: #071229;
-  --surface: #0C1B3A;
-  --surface-high: #15294F;
-  --border: #2B3F63;
-  --gold-gradient: linear-gradient(180deg, #E8EDF4, #B5C4DA);
-  --accent: #8BAFE4;
-  --text-primary: #E8EDF4;
-  --text-secondary: #C3CCDA;
-  --text-muted: #9AA6B8;
+  --bg: #1953A0;
+  --bar: #0F306A;
+  --surface: #123F80;
+  --surface-high: #0F306A;
+  --border: #5C86C2;
+  --gold-gradient: linear-gradient(180deg, #FFFFFF, #C9D3E0);
+  --accent: #C9DBF7;
+  --text-primary: #F4F7FB;
+  --text-secondary: #DCE4EF;
+  --text-muted: #CBD6E6;
   --sgc-text-primary: #E8EDF4;
   --sgc-text-muted: rgba(232, 237, 244, 0.72);
 }

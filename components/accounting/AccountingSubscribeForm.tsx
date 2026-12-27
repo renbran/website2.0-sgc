@@ -6,7 +6,7 @@ import GlassCard from "@/components/ui/GlassCard";
 import { ONBOARDING_FEE, PACKAGES, VAT_PERCENT, aed, packageByCode, type PackageCode } from "@/content/accounting-packages";
 
 const inputBase =
-  "w-full rounded-lg border border-[var(--border)] bg-[var(--surface-high)] px-4 py-3 text-[0.9rem] text-[var(--text-primary)] placeholder:text-[var(--text-muted)] transition duration-200 focus:outline-none focus:border-[rgba(104,150,220,0.5)] focus:ring-1 focus:ring-[rgba(104,150,220,0.25)]";
+  "w-full rounded-lg border border-[var(--border)] bg-[var(--surface-high)] px-4 py-3 text-[0.9rem] text-[var(--text-primary)] placeholder:text-[var(--text-muted)] transition duration-200 focus:outline-none focus:border-[var(--accent-strong)] focus:ring-1 focus:ring-[rgba(104,150,220,0.25)]";
 const labelBase = "mb-1.5 block text-[0.72rem] font-semibold uppercase tracking-[0.14em] text-[var(--text-muted)]";
 
 const EMIRATES: [string, string][] = [
@@ -105,7 +105,7 @@ export default function AccountingSubscribeForm({
         {error && (
           <p
             role="alert"
-            className="rounded-lg border border-[rgba(104,150,220,0.4)] bg-[rgba(104,150,220,0.08)] px-4 py-3 text-[0.85rem] text-[var(--accent-copper)]"
+            className="rounded-lg border border-[var(--accent-strong)] bg-[var(--accent-faint)] px-4 py-3 text-[0.85rem] text-[var(--accent-copper)]"
           >
             {error}
           </p>

@@ -82,7 +82,7 @@ function NavDropdown({ group, isActive }: { group: NavGroup; isActive: (href: st
               <a
                 href={item.href}
                 aria-current={isActive(item.href) ? "page" : undefined}
-                className="block rounded-lg px-4 py-3 transition-colors duration-200 hover:bg-[rgba(104,150,220,0.08)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]"
+                className="block rounded-lg px-4 py-3 transition-colors duration-200 hover:bg-[var(--accent-faint)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]"
               >
                 <span className="block text-[13px] font-bold text-[var(--text-primary)]">{item.label}</span>
                 {item.description && (
@@ -157,7 +157,7 @@ export default function Navbar() {
         aria-label="Primary"
         className={`fixed left-0 top-0 z-50 h-20 w-full px-6 md:px-10 transition-colors duration-300 ${
           isScrolled
-            ? "bg-[var(--bg)]"
+            ? "bg-[var(--bar)]"
             : pathname === "/" || pathname === "/about"
               ? "over-dark bg-transparent"
               : "bg-transparent"

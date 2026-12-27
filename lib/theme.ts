@@ -4,8 +4,11 @@ export const THEME_STORAGE_KEY = "sgc-theme";
 
 export function getStoredTheme(): Theme {
   if (typeof document === "undefined") return "dark";
-  const attr = document.documentElement.getAttribute("data-theme");
-  return attr === "light" ? "light" : "dark";
+  try {
+    return localStorage.getItem(THEME_STORAGE_KEY) === "dark" ? "dark" : "light";
+  } catch {
+    return "light";
+  }
 }
 
 export function applyTheme(theme: Theme): void {

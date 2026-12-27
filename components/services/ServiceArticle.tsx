@@ -277,7 +277,7 @@ export default function ServiceArticle({
                         {host === "odoo.com" ? (
                           <OdooLogo height={34} />
                         ) : (
-                          <span aria-hidden className="flex h-11 w-11 items-center justify-center rounded-full bg-[var(--accent)] text-[1.05rem] font-bold text-white">
+                          <span aria-hidden className="flex h-11 w-11 items-center justify-center rounded-full bg-[var(--accent)] text-[1.05rem] font-bold text-[var(--bg)]">
                             {host[0].toUpperCase()}
                           </span>
                         )}
