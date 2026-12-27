@@ -47,6 +47,11 @@ const SERVICES = [
     summary: "Keep your real estate CRM. Add Odoo for deals, invoices and commissions. Two client results, real prices.",
   },
   {
+    slug: "construction-erp-software-uae",
+    question: "What should construction ERP software do for a UAE contractor?",
+    summary: "One BOQ that controls the site store, the subcontractors, the client bill and the retention.",
+  },
+  {
     slug: "uae-e-invoicing-odoo",
     question: "How do you get Odoo ready for UAE e-invoicing?",
     summary: "The 2027 deadlines, the fines, and what Odoo e-invoicing can and cannot do for you.",
@@ -110,7 +115,7 @@ export default function ServicesIndexPage() {
             <span className="block">Straight answers. Fixed prices.</span>
           </h1>
           <p className="mt-4 max-w-2xl text-[1.05rem] leading-[1.7] text-[var(--sgc-text-muted)]">
-            Eight questions UAE companies ask us about Odoo, ERP software, tax and AI automation. Each one
+            Nine questions UAE companies ask us about Odoo, ERP software, tax and AI automation. Each one
             answered in full, with prices and real client figures.
           </p>
 

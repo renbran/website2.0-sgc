@@ -41,7 +41,7 @@ Hours: ${HOURS_TEXT}
 
 Key pages:
 /services | /services/odoo-implementation-uae | /services/odoo-implementation-rescue
-/services/independent-odoo-consultant-dubai
+/services/independent-odoo-consultant-dubai | /services/construction-erp-software-uae
 /services/odoo-real-estate-brokerage-dubai | /services/uae-e-invoicing-odoo
 /services/ai-automation-finance | /services/uae-corporate-tax-compliance
 /pricing | /diagnostic | /about | /platform | /contact

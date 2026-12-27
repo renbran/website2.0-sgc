@@ -146,13 +146,13 @@ export default function AiAutomationFinancePage() {
           },
         ]}
         comparisonTable={{
-          headers: ["Use case", "Risk tier", "Human verification", "Indicative cost"],
+          headers: ["Task", "Risk tier", "Human check", "Cost"],
           rows: [
-            ["FAQ chatbot", "Tier 1 — Low", "5% weekly sampling", "AED 0.07 / conversation"],
-            ["Document summarization", "Tier 2 — Medium", "100% before action", "AED 0.11 / A4 page"],
-            ["Invoice / PO / ID data extraction", "Tier 2 — Medium", "100% before action", "AED 0.05 / document"],
-            ["Low-risk decision (approval routing)", "Tier 2 — Medium", "100% before action", "AED 0.20 / decision"],
-            ["High-risk decision (credit, hiring)", "Tier 3 — High", "100% approval required", "AED 0.50 / decision"],
+            ["FAQ chatbot", "1, low", "5% a week", "AED 0.07 per chat"],
+            ["Document summary", "2, medium", "All, before action", "AED 0.11 per page"],
+            ["Invoice / PO / ID reading", "2, medium", "All, before action", "AED 0.05 each"],
+            ["Low-risk decision (approval routing)", "2, medium", "All, before action", "AED 0.20 each"],
+            ["High-risk decision (credit, hiring)", "3, high", "Approval every time", "AED 0.50 each"],
           ],
         }}
         faqs={faqs}
