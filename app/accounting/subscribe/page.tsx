@@ -25,7 +25,7 @@ export default async function AccountingSubscribePage({
       <Navbar />
       <main id="main" className="relative min-h-screen w-full bg-[var(--sgc-gradient-bg)] pt-28 pb-24 md:pt-36 md:pb-32">
         <div className="relative mx-auto max-w-3xl px-4 md:px-10">
-          <div className="text-center">
+          <div className="glass text-center">
             <SectionEyebrow label="ACCOUNTING" className="justify-center" />
             <h1 className="mt-4 font-fraunces text-4xl font-semibold leading-[1.05] text-[var(--text-primary)] md:text-5xl">
               Start your <span className="text-gold-gradient">accounting package</span>
@@ -35,7 +35,7 @@ export default async function AccountingSubscribePage({
               portal and document vault open as soon as the payment clears.
             </p>
           </div>
-          <div className="mt-12">
+          <div className="mt-6">
             <AccountingSubscribeForm initialPackage={pkg} initialCycle={cycle} />
           </div>
         </div>

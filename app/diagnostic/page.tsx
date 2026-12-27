@@ -74,7 +74,7 @@ export default function DiagnosticPage() {
 
         <div className="mx-auto max-w-5xl px-6 md:px-10">
           {/* Header */}
-          <div className="mx-auto max-w-3xl text-center">
+          <div className="glass mx-auto max-w-4xl text-center">
             <SectionEyebrow label="DIAGNOSTIC" />
             <h1 className="mt-4 font-fraunces text-4xl font-semibold leading-[1.05] text-[var(--text-primary)] md:text-6xl">
               Free business health check
@@ -90,7 +90,7 @@ export default function DiagnosticPage() {
           </div>
 
           {/* Wizard */}
-          <div className="mt-14">
+          <div className="glass mx-auto mt-6 max-w-4xl">
             <DiagnosticWizard />
           </div>
         </div>

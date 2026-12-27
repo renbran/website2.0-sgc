@@ -72,8 +72,8 @@ export default function PlatformPage() {
             { name: "Platform", path: "/platform" },
           ]}
         />
-        <div className="mx-auto max-w-3xl px-6 pt-28 pb-16 md:px-10 md:pt-32 md:pb-24">
-          <RevealOnScroll>
+        <div className="mx-auto max-w-4xl px-4 pt-28 pb-16 md:px-10 md:pt-32 md:pb-24">
+          <RevealOnScroll className="glass">
             <SectionEyebrow label="PLATFORM" />
             <h1
               style={{ fontFamily: "var(--font-fraunces)" }}
@@ -208,7 +208,7 @@ function PlatformSection({
 }) {
   return (
     <RevealOnScroll>
-      <section aria-labelledby={`platform-h-${number}`} className="mt-14">
+      <section aria-labelledby={`platform-h-${number}`} className="glass mt-6">
         <div className="flex items-baseline gap-4">
           <span
             style={{ fontFamily: "var(--font-mono)" }}

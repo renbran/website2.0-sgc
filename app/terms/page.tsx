@@ -60,8 +60,8 @@ export default function TermsPage() {
             { name: "Terms of Service", path: "/terms" },
           ]}
         />
-        <div className="mx-auto max-w-3xl px-6 pt-28 pb-16 md:px-10 md:pt-32 md:pb-24">
-          <RevealOnScroll>
+        <div className="mx-auto max-w-4xl px-4 pt-28 pb-16 md:px-10 md:pt-32 md:pb-24">
+          <RevealOnScroll className="glass">
             <SectionEyebrow label="LEGAL" />
             <h1
               style={{ fontFamily: "var(--font-fraunces)" }}
@@ -196,7 +196,7 @@ function TermsSection({
 }) {
   return (
     <RevealOnScroll>
-      <section aria-labelledby={`terms-h-${number}`} className="mt-14">
+      <section aria-labelledby={`terms-h-${number}`} className="glass mt-6">
         <div className="flex items-baseline gap-4">
           <span
             style={{ fontFamily: "var(--font-mono)" }}

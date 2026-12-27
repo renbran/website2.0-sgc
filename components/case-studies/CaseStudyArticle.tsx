@@ -50,7 +50,8 @@ export default function CaseStudyArticle({
   return (
     <main id="main" className="relative min-h-screen w-full bg-[var(--sgc-gradient-bg)] pt-28 pb-24 md:pt-36 md:pb-32">
       <GoldDrawIn />
-      <article className="mx-auto max-w-3xl px-6 md:px-10">
+      <article className="mx-auto max-w-4xl px-4 md:px-10">
+        <div className="glass">
         <p
           style={{ fontFamily: "var(--font-mono)" }}
           className="text-[0.72rem] font-semibold uppercase tracking-[0.22em] text-[var(--accent-copper)]"
@@ -97,10 +98,12 @@ export default function CaseStudyArticle({
           <span>· Updated {formatDate(updatedDate)}</span>
         </div>
 
+        </div>
+
         {/* Sub-question sections */}
-        <div className="mt-12 space-y-10">
+        <div className="mt-6 space-y-6">
           {sections.map((s) => (
-            <section key={s.question}>
+            <section key={s.question} className="glass">
               <h2
                 style={{ fontFamily: "var(--font-fraunces)" }}
                 className="text-[clamp(1.4rem,2.5vw,1.75rem)] font-bold text-[var(--sgc-text-primary)]"
@@ -118,7 +121,7 @@ export default function CaseStudyArticle({
         </div>
 
         {/* Results table */}
-        <div className="mt-12 overflow-x-auto rounded-2xl border border-[var(--border)] bg-[var(--surface)]">
+        <div className="mt-6 overflow-x-auto rounded-2xl border border-[var(--border)] bg-[var(--surface)]">
           <table className="w-full min-w-[480px] border-collapse text-left">
             <caption className="sr-only">Results at a glance</caption>
             <thead>
@@ -149,7 +152,7 @@ export default function CaseStudyArticle({
         </div>
 
         {/* Client quote */}
-        <blockquote className="mt-12 rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-6 md:p-8">
+        <blockquote className="mt-6 rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-6 md:p-8">
           <p
             style={{ fontFamily: "var(--font-fraunces)" }}
             className="text-[1.1rem] font-medium leading-[1.6] text-[var(--sgc-text-primary)]"
@@ -162,7 +165,7 @@ export default function CaseStudyArticle({
         </blockquote>
 
         {/* FAQ */}
-        <section className="mt-12">
+        <section className="glass mt-6">
           <h2
             style={{ fontFamily: "var(--font-fraunces)" }}
             className="text-[clamp(1.4rem,2.5vw,1.75rem)] font-bold text-[var(--sgc-text-primary)]"
@@ -190,7 +193,8 @@ export default function CaseStudyArticle({
         </section>
 
         {/* Internal links */}
-        <nav aria-label="Related pages" className="mt-12 flex flex-wrap gap-x-6 gap-y-2 border-t border-[var(--border)] pt-6">
+        <div className="glass mt-6">
+        <nav aria-label="Related pages" className="flex flex-wrap gap-x-6 gap-y-2">
           {internalLinks.map((link) => (
             <a
               key={link.href}
@@ -202,8 +206,9 @@ export default function CaseStudyArticle({
           ))}
         </nav>
 
-        <div className="mt-10">
+        <div className="mt-6">
           <CtaButton href="/contact">Book a Discovery Call →</CtaButton>
+        </div>
         </div>
       </article>
     </main>

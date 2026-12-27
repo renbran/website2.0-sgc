@@ -42,7 +42,7 @@ export default function AccountingPage() {
       <Navbar />
       <main id="main" className="relative min-h-screen w-full bg-[var(--sgc-gradient-bg)] pt-28 pb-24 md:pt-36 md:pb-32">
         <div className="relative mx-auto max-w-7xl px-4 md:px-10">
-          <RevealOnScroll focusPull className="mx-auto max-w-3xl text-center">
+          <RevealOnScroll focusPull className="glass mx-auto max-w-3xl text-center">
             <SectionEyebrow label="ACCOUNTING PACKAGES" className="justify-center" />
             <h1 className="mt-4 font-fraunces text-4xl font-semibold leading-[1.05] text-[var(--text-primary)] md:text-5xl">
               Accounting services in the UAE. <span className="text-gold-gradient block pb-1.5">Books closed. Deadlines met.</span>
@@ -57,7 +57,7 @@ export default function AccountingPage() {
             </p>
           </RevealOnScroll>
 
-          <p className="mt-12 text-center text-[0.8rem] uppercase tracking-[0.14em] text-[var(--text-muted)]">
+          <p className="glass glass-note mt-8 text-center text-[0.8rem] uppercase tracking-[0.14em] text-[var(--text-muted)]">
             Turn any card over to see everything it includes
           </p>
           <div className="mt-6 flex flex-wrap justify-center gap-5">
@@ -72,14 +72,14 @@ export default function AccountingPage() {
             ))}
           </div>
 
-          <p className="mt-6 text-center text-[0.82rem] leading-relaxed text-[var(--text-muted)]">
+          <p className="glass glass-note mt-6 text-center text-[0.82rem] leading-relaxed text-[var(--text-muted)]">
             One-time onboarding and system setup: {aed(ONBOARDING_FEE)}. Extra users: USD 7 per user per month. Annual
             prepayment: 12 for 11. All prices exclude 5% VAT. No free trial — your client portal opens as soon as your
             first payment clears.
           </p>
 
           <RevealOnScroll>
-            <section aria-labelledby="compare" className="mt-20">
+            <section aria-labelledby="compare" className="glass mt-12">
               <h2 id="compare" className="text-center font-fraunces text-3xl font-semibold text-[var(--text-primary)]">
                 Compare packages
               </h2>
@@ -118,7 +118,7 @@ export default function AccountingPage() {
           </RevealOnScroll>
 
           <RevealOnScroll>
-            <section aria-labelledby="faq" className="mx-auto mt-20 max-w-3xl">
+            <section aria-labelledby="faq" className="glass mx-auto mt-12 max-w-4xl">
               <h2 id="faq" className="text-center font-fraunces text-3xl font-semibold text-[var(--text-primary)]">
                 Questions
               </h2>

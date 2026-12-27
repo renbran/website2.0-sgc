@@ -106,6 +106,7 @@ export default function ServicesIndexPage() {
       <main id="main" className="relative min-h-screen w-full bg-[var(--sgc-gradient-bg)] pt-28 pb-24 md:pt-36 md:pb-32">
         <GoldDrawIn />
         <div className="mx-auto max-w-4xl px-6 md:px-10">
+          <div className="glass">
           <SectionEyebrow label="SERVICES" />
           <h1
             style={{ fontFamily: "var(--font-fraunces)" }}
@@ -119,7 +120,9 @@ export default function ServicesIndexPage() {
             answered in full, with prices and real client figures.
           </p>
 
-          <div className="mt-12 grid gap-4 sm:grid-cols-2">
+          </div>
+
+          <div className="mt-6 grid gap-4 sm:grid-cols-2">
             {SERVICES.map((s) => (
               <LivingCard key={s.slug}>
                 <a

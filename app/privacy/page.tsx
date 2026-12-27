@@ -92,8 +92,8 @@ export default function PrivacyPage() {
             { name: "Privacy Policy", path: "/privacy" },
           ]}
         />
-        <div className="mx-auto max-w-3xl px-6 pt-28 pb-16 md:px-10 md:pt-32 md:pb-24">
-          <RevealOnScroll>
+        <div className="mx-auto max-w-4xl px-4 pt-28 pb-16 md:px-10 md:pt-32 md:pb-24">
+          <RevealOnScroll className="glass">
             <SectionEyebrow label="LEGAL" />
             <h1
               style={{ fontFamily: "var(--font-fraunces)" }}
@@ -477,7 +477,7 @@ function PrivacySection({
 }) {
   return (
     <RevealOnScroll>
-      <section aria-labelledby={`privacy-h-${number}`} className="mt-14">
+      <section aria-labelledby={`privacy-h-${number}`} className="glass mt-6">
         <div className="flex items-baseline gap-4">
           <span
             style={{ fontFamily: "var(--font-mono)" }}

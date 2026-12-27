@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowRight, ChevronDown, LogIn, Menu, X } from "lucide-react";
+import { ArrowRight, ChevronDown, LogIn, Mail, Menu, X } from "lucide-react";
 import AnimatedIcon from "@/components/ui/AnimatedIcon";
 import { useReducedMotion } from "@/hooks/useReducedMotion";
 import Image from "next/image";
@@ -183,14 +183,16 @@ export default function Navbar() {
 
           {/* Desktop menu — hidden below xl, where the full row no longer fits on one line */}
           <ul className="hidden items-center gap-1 xl:flex">
-            {/* The logo is the home link here; the phone menu still lists Home. */}
-            {MENU.filter((entry) => isNavGroup(entry) || entry.href !== "/").map((entry) =>
+            {MENU.map((entry) =>
               isNavGroup(entry) ? (
                 <NavDropdown key={entry.label} group={entry} isActive={isActive} />
               ) : (
                 <li key={entry.href}>
-                  <a href={entry.href} aria-current={isActive(entry.href) ? "page" : undefined} className={TOP_LINK}>
-                    {entry.label}
+                  <a href={entry.href} aria-current={isActive(entry.href) ? "page" : undefined} className={TOP_LINK}
+                    {...(entry.href === "/contact" ? { "aria-label": entry.label, title: entry.label } : {})}
+                  >
+                    {/* An icon here keeps the row on one line; the phone menu spells it out. */}
+                    {entry.href === "/contact" ? <Mail size={18} aria-hidden /> : entry.label}
                   </a>
                 </li>
               ),
