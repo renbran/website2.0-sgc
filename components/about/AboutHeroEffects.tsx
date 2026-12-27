@@ -3,6 +3,8 @@
 import { useEffect } from "react";
 import { loadGsap } from "@/lib/lenis";
 
+const HIDDEN = { autoAlpha: 0, scale: 0.6, y: 12 };
+const SHOWN = { autoAlpha: 1, scale: 1, y: 0, duration: 0.5, ease: "back.out(1.7)" };
 const ZOOM = 1.18; // How much the lens enlarges the room.
 
 /** Scrolling chooses the scene, the scene plays at its own pace. Only transforms and opacity move. */
@@ -30,7 +32,19 @@ export default function AboutHeroEffects() {
         const setLens = [gsap.quickSetter(lens, "x", "px"), gsap.quickSetter(lens, "y", "px")];
         const setRoom = [gsap.quickSetter(lens.children[0], "x", "px"), gsap.quickSetter(lens.children[0], "y", "px")];
         gsap.set(lens.children[0], { scale: ZOOM, transformOrigin: "0 0" });
+        // On the first screen, whoever the light finds answers our question.
+        let heard = -1;
+        const hear = (n: number) => {
+          if (n === heard) return;
+          if (heard >= 0) gsap.to([finds[heard].children[2], finds[heard].children[3]], { ...HIDDEN, duration: 0.2, overwrite: true });
+          if (n >= 0) {
+            gsap.fromTo(finds[n].children[2], HIDDEN, { ...SHOWN, overwrite: true });
+            gsap.fromTo(finds[n].children[3], HIDDEN, { ...SHOWN, delay: 0.75, overwrite: true });
+          }
+          heard = n;
+        };
         const draw = () => {
+          hear(now ? -1 : spots.findIndex((s) => Math.abs(s.x - at.x) < 0.075 && Math.abs(s.y - at.y) < 0.2));
           setLens[0](at.x * w - r);
           setLens[1](at.y * h - r);
           setRoom[0](r - at.x * w * ZOOM);
@@ -47,7 +61,6 @@ export default function AboutHeroEffects() {
           draw();
           pan(at.x, 0);
         };
-        measure();
         window.addEventListener("resize", measure);
 
         let walk: gsap.core.Timeline | undefined;
@@ -58,7 +71,7 @@ export default function AboutHeroEffects() {
         const roam = () => {
           walk?.kill();
           walk = gsap.timeline({ repeat: -1 });
-          for (const i of [0, 1, 2, 1]) visit(walk, i, 2.4, "+=0.9");
+          for (const i of [0, 1, 2, 1]) visit(walk, i, 1.9, "+=2.6");
         };
 
         const play = (i: number) => {
@@ -73,33 +86,33 @@ export default function AboutHeroEffects() {
 
           const before = finds.map((f) => f.children[0]);
           const after = finds.map((f) => f.children[1]);
-          const hidden = { autoAlpha: 0, scale: 0.6, y: 12 };
-          const shown = { autoAlpha: 1, scale: 1, y: 0, duration: 0.5, ease: "back.out(1.7)" };
           walk?.kill();
           gsap.to(".ah-night", { opacity: i === 2 ? 0 : 1, duration: 1.3, ease: "power2.inOut", overwrite: true });
           gsap.to(lens, { autoAlpha: i === 2 ? 0 : 1, scale: i === 2 ? 1.5 : 1, duration: 0.7, ease: "power2.inOut", overwrite: "auto" });
-          gsap.to(after, { ...hidden, duration: 0.2, overwrite: true });
+          gsap.to(after, { ...HIDDEN, duration: 0.2, overwrite: true });
           if (i === 0) {
-            gsap.to(before, { ...hidden, duration: 0.2, overwrite: true });
+            gsap.to(before, { ...HIDDEN, duration: 0.2, overwrite: true });
             roam();
           } else if (i === 1) {
-            gsap.set(before, { ...hidden, overwrite: true });
+            gsap.set(before, { ...HIDDEN, overwrite: true });
             walk = gsap.timeline({ delay: 0.3 });
             spots.forEach((_, n) => {
               // On a phone the room slides, so a note left behind would be cut by the edge.
-              if (n && w > window.innerWidth * 1.3) walk!.to(before[n - 1], { ...hidden, duration: 0.2 });
+              if (n && w > window.innerWidth * 1.3) walk!.to(before[n - 1], { ...HIDDEN, duration: 0.2 });
               visit(walk!, n, 1);
-              walk!.to(before[n], shown, "-=0.15");
+              walk!.to(before[n], SHOWN, "-=0.15");
             });
           } else {
-            gsap.to(before, { ...hidden, duration: 0.25, stagger: 0.16, delay: 0.5, overwrite: true });
-            gsap.to(w > window.innerWidth * 1.3 ? after.slice(1) : after, { ...shown, stagger: 0.16, delay: 0.75, overwrite: true });
+            gsap.to(before, { ...HIDDEN, duration: 0.25, stagger: 0.16, delay: 0.5, overwrite: true });
+            gsap.to(w > window.innerWidth * 1.3 ? after.slice(1) : after, { ...SHOWN, stagger: 0.16, delay: 0.75, overwrite: true });
             pan(0.76, 1.2);
           }
           now = i;
+          draw();
         };
 
         gsap.set(finds.flatMap((f) => [...f.children]), { autoAlpha: 0 });
+        measure();
         roam();
 
         const follow = (e: PointerEvent) => {

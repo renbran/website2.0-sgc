@@ -1,6 +1,7 @@
 import LitBuilding from "@/components/home/LitBuilding";
 import { ORG } from "@/content/canonical-facts";
 import { GOAL, PRINCIPLE, storyEvents, VISION } from "@/content/company-story";
+import type { ReactNode } from "react";
 import StoryEffects from "./StoryEffects";
 import "@/styles/home.css";
 import "@/styles/evening.css";
@@ -15,8 +16,11 @@ const CHECKS = [
   { q: "Who looks after the system later?", a: "We do. Yearly care covers maintenance, security updates, UAE rule changes and priority support.", href: "/services/odoo-implementation-uae", link: "What yearly care covers" },
 ];
 
-/** Goal and vision, the timeline, then the checks people make before they call. */
-export default function CompanyStory() {
+// Each word is its own element so that the sentence can light up as it is read.
+const Lit = ({ text }: { text: string }) => text.split(" ").map((w, i) => <span key={i}>{w} </span>);
+
+/** Goal and vision, then `between`, the timeline, and the checks people make before they call. */
+export default function CompanyStory({ between }: { between?: ReactNode }) {
   const events = storyEvents();
   return (
     <div className="tm-home">
@@ -24,15 +28,21 @@ export default function CompanyStory() {
         <div className="tm-wrap st-goal">
           <div>
             <h2 id="goal-heading">Our goal</h2>
-            <p>{GOAL}</p>
+            <p className="st-lit">
+              <Lit text={GOAL} />
+            </p>
           </div>
           <div>
             <h2>Our vision</h2>
-            <p>{VISION}</p>
+            <p className="st-lit">
+              <Lit text={VISION} />
+            </p>
           </div>
           <p className="st-principle">{PRINCIPLE}</p>
         </div>
       </section>
+
+      {between}
 
       <section className="tm-section st-story over-dark" aria-labelledby="timeline-heading" id="our-story">
         <div className="tm-wrap">

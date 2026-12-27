@@ -18,8 +18,9 @@
 .lb-base { position: absolute; inset: 0; width: 100%; height: 100%; }
 .lb-floor { position: absolute; overflow: hidden; will-change: opacity; }
 .lb-floor img { position: absolute; max-width: none; height: auto; aspect-ratio: 16 / 9; }
-.lb-car { position: absolute; left: 47.9%; width: 3.35%; top: 87.2%; height: 8.6%; border-radius: 2px; background: linear-gradient(#fff, #DDE8EE 14%, #9FB3BC 55%, #D6E0E2 92%, #fff); will-change: transform; }
-.lb-car::after { content: ""; position: absolute; inset: -60% -130%; background: radial-gradient(closest-side, rgba(150, 215, 255, .5), transparent); }
+/* A picture, not gradients: drawing those for the first time froze the page for 0.3 s. */
+.lb-car { position: absolute; left: 47.9%; width: 3.35%; top: 87.2%; height: 8.6%; will-change: transform; }
+.lb-car::after { content: ""; position: absolute; inset: -60% -130%; background: url(/images/building/lift-light.webp) 0 0 / 100% 100%; }
 .ev-scene > .ev-hint { display: none; }
 .ev-answer { width: 100%; margin-top: 24px; padding: 20px 24px; border-radius: 16px; background: #E8EDF4; color: #0C1B3A; max-width: 24rem; box-shadow: 0 24px 60px rgba(3, 9, 24, .5); transform-origin: 0 50%; }
 .ev-answer strong { display: block; margin: 2px 0 4px; font-family: var(--font-fraunces), serif; font-weight: 420; font-size: clamp(2.1rem, 3.6vw, 3.2rem); line-height: 1.1; letter-spacing: -.02em; color: #1D4C96; }

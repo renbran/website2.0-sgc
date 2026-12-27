@@ -2,6 +2,7 @@
 .st-goal { display: grid; gap: 40px; }
 .st-goal h2 { font-size: 1.125rem !important; font-family: var(--font-inter), sans-serif !important; font-weight: 600 !important; letter-spacing: 0 !important; color: var(--accent); }
 .st-goal div p { margin-top: 12px; font-family: var(--font-fraunces), serif; font-size: clamp(1.6rem, 2.7vw, 2.4rem); line-height: 1.25; letter-spacing: -.015em; }
+.st-lit span { will-change: opacity; }
 .st-principle { font-size: 1.125rem; color: var(--text-secondary); max-width: 44rem; }
 
 .st-story { overflow: clip; background: linear-gradient(#132743, #1C314E 60%, #14171F); color: var(--text-primary); }

@@ -6,12 +6,12 @@ import "@/styles/home.css";
 import "@/styles/evening.css";
 import "@/styles/about-hero.css";
 
-// What we find in the room, and what it becomes. As shares of the photo: where the
+// What we ask, what we hear, what we find, and what it becomes. As shares of the photo: where the
 // lens looks (x, y) and how high the note sits, clear of the faces.
 const FINDS = [
-  { before: "Typed again. And again.", after: "Typed once.", x: 0.44, y: 0.55, note: 0.46 },
-  { before: "Whose list is right?", after: "One list. Everyone's.", x: 0.715, y: 0.58, note: 0.43 },
-  { before: "These are last month's.", after: "These are today's.", x: 0.875, y: 0.45, note: 0.32 },
+  { ask: "How often do you type this?", reply: "Every single time.", before: "Typed again. And again.", after: "Typed once.", x: 0.44, y: 0.55, note: 0.46 },
+  { ask: "Which list do you use?", reply: "Depends who you ask.", before: "Whose list is right?", after: "One list. Everyone's.", x: 0.715, y: 0.58, note: 0.43 },
+  { ask: "Are these today's numbers?", reply: "Last month's, sorry.", before: "These are last month's.", after: "These are today's.", x: 0.875, y: 0.45, note: 0.32 },
 ];
 
 const Room = ({ priority = false }: { priority?: boolean }) => (
@@ -40,6 +40,8 @@ export default function AboutHero() {
               <span className="ah-after">
                 <Check size={16} /> {f.after}
               </span>
+              <span className="ah-ask">{f.ask}</span>
+              <span className="ah-reply">{f.reply}</span>
             </div>
           ))}
         </div>
@@ -58,6 +60,7 @@ export default function AboutHero() {
               Talk to us
             </a>
           </div>
+          <p className="ah-hint ah-in">Move the light around the room.</p>
         </div>
         <div className="ah-scene">
           <h2>
