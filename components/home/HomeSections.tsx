@@ -95,13 +95,16 @@ export function Questions() {
   );
 }
 
-export function Talk() {
+export function Talk({
+  title = "What would you ask tonight?",
+  body = "Send us the question. We will tell you what stands between you and the answer, within one business day.",
+}) {
   return (
     <section className="tm-section tm-tint" aria-labelledby="contact-heading" id="contact">
       <div className="tm-wrap tm-talk">
         <div>
-          <h2 id="contact-heading">What would you ask tonight?</h2>
-          <p>Send us the question. We will tell you what stands between you and the answer, within one business day.</p>
+          <h2 id="contact-heading">{title}</h2>
+          <p>{body}</p>
           <div className="tm-actions">
             <a className="tm-btn tm-btn-solid" href="/contact">
               Book a discovery call

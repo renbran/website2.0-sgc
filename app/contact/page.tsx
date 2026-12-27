@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import CompanyStrip from "@/components/CompanyStrip";
 import ContactForm from "@/components/contact/ContactForm";
 import SectionEyebrow from "@/components/ui/SectionEyebrow";
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
@@ -206,6 +207,7 @@ export default function ContactPage() {
             </div>
           </div>
         </div>
+        <CompanyStrip />
       </main>
       <Footer />
     </>

@@ -3,13 +3,11 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
 import AboutHero from "@/components/about/AboutHero";
-import OriginStory from "@/components/about/OriginStory";
-import TransformationCompare from "@/components/about/TransformationCompare";
-import TransformationFramework from "@/components/about/TransformationFramework";
-import RoadmapTimeline from "@/components/about/RoadmapTimeline";
-import IndustriesGrid from "@/components/about/IndustriesGrid";
-import EngagementTiers from "@/components/about/EngagementTiers";
-import AboutCTA from "@/components/about/AboutCTA";
+import CompanyStory from "@/components/about/CompanyStory";
+import FirstDays from "@/components/about/FirstDays";
+import WhatWeDo from "@/components/about/WhatWeDo";
+import { Talk } from "@/components/home/HomeSections";
+import "@/styles/about.css";
 
 export const metadata: Metadata = {
   title: "About — Tachimao | Finance-Led Odoo & AI Team in Dubai",
@@ -49,7 +47,7 @@ export const metadata: Metadata = {
   },
   other: {
     datePublished: "2026-09-02",
-    dateModified: "2026-12-26",
+    dateModified: "2026-12-27",
   },
 };
 
@@ -68,13 +66,11 @@ export default function AboutPage() {
       />
       <main id="main" className="relative min-h-screen w-full bg-[var(--sgc-gradient-bg)]">
         <AboutHero />
-        <OriginStory />
-        <TransformationCompare />
-        <TransformationFramework />
-        <RoadmapTimeline />
-        <IndustriesGrid />
-        <EngagementTiers />
-        <AboutCTA />
+        <WhatWeDo />
+        <CompanyStory between={<FirstDays />} />
+        <div className="tm-home">
+          <Talk title="Tell us where it hurts." body="One message is enough. We will tell you what we would look at first, within one business day." />
+        </div>
       </main>
       <Footer />
     </>

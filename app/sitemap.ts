@@ -11,7 +11,7 @@ const UPDATED: Record<string, string> = {
   "/case-studies/dubai-brokerage-72m-recovered": "2026-12-26",
   "/case-studies/uae-brokerage-445-roi": "2026-12-26",
   "/case-studies/construction-erp-vat-readiness": "2026-12-26",
-  "/about": "2026-12-26",
+  "/about": "2026-12-27",
   "/contact": "2026-12-26",
   "/diagnostic": "2026-12-26",
   "/services": "2026-12-26",
