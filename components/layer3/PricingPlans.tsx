@@ -32,8 +32,8 @@ export default function PricingPlans({ pricing }: { pricing: Pricing }) {
                 onClick={() => setCycleKey(c.cycle)}
                 className={`rounded-xl border p-4 text-left transition duration-200 ${
                   selected
-                    ? "border-[rgba(104,150,220,0.6)] bg-[rgba(104,150,220,0.08)]"
-                    : "border-[var(--border)] bg-[var(--surface-high)] hover:border-[rgba(104,150,220,0.3)]"
+                    ? "border-[var(--accent-strong)] bg-[var(--accent-faint)]"
+                    : "border-[var(--border)] bg-[var(--surface-high)] hover:border-[var(--accent-strong)]"
                 }`}
               >
                 <span className="block text-[0.8rem] font-semibold text-[var(--text-primary)]">
@@ -107,7 +107,7 @@ export default function PricingPlans({ pricing }: { pricing: Pricing }) {
             </Link>
             <Link
               href={`/subscribe?cycle=${cycle.cycle}&users=${users}&trial=0`}
-              className="mt-3 inline-flex w-full items-center justify-center rounded-full border border-[rgba(104,150,220,0.5)] px-6 py-3 text-[0.85rem] font-semibold text-[var(--accent)] transition duration-300 hover:bg-[rgba(104,150,220,0.06)]"
+              className="mt-3 inline-flex w-full items-center justify-center rounded-full border border-[var(--accent-strong)] px-6 py-3 text-[0.85rem] font-semibold text-[var(--accent)] transition duration-300 hover:bg-[var(--accent-faint)]"
             >
               Skip the trial — Order Form with {money(charge + tax, pricing.currency)} due today
             </Link>
@@ -115,7 +115,7 @@ export default function PricingPlans({ pricing }: { pricing: Pricing }) {
         ) : (
           <Link
             href="/contact"
-            className="inline-flex w-full items-center justify-center rounded-full border border-[rgba(104,150,220,0.5)] px-6 py-3.5 text-[0.9rem] font-bold text-[var(--accent)]"
+            className="inline-flex w-full items-center justify-center rounded-full border border-[var(--accent-strong)] px-6 py-3.5 text-[0.9rem] font-bold text-[var(--accent)]"
           >
             Talk to us to get started
           </Link>

@@ -59,7 +59,7 @@ export default function GlassCard({
       <Wrap
         className={`relative h-full overflow-hidden rounded-2xl border backdrop-blur-md transition-shadow duration-300 ${
           featured
-            ? "border-[rgba(234,238,244,0.18)] bg-[rgba(21,41,79,0.7)] shadow-[0_0_30px_rgba(104,150,220,0.18)] hover:shadow-[0_8px_36px_rgba(104,150,220,0.28)]"
+            ? "border-[rgba(234,238,244,0.18)] bg-[rgba(15,48,106,0.6)] shadow-[0_0_30px_rgba(104,150,220,0.18)] hover:shadow-[0_8px_36px_rgba(104,150,220,0.28)]"
             : "border-[var(--border)] bg-[var(--surface)]"
         } ${contentClassName ?? ""}`}
       >

@@ -76,7 +76,7 @@ export default function AudioToggle() {
       onClick={() => void onToggle()}
       aria-label={isPlaying ? "Pause ambient soundtrack" : "Play ambient soundtrack"}
       aria-pressed={isPlaying}
-      className={`flex h-10 w-10 items-center justify-center rounded-full border border-[rgba(104,150,220,0.3)] bg-[rgba(7,18,41,0.45)] text-[var(--sgc-cyan)] transition duration-300 ease-out hover:scale-105 hover:border-[var(--sgc-cyan)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--sgc-cyan)] ${
+      className={`flex h-10 w-10 items-center justify-center rounded-full border border-[var(--accent-strong)] bg-[rgba(15,48,106,0.45)] text-[var(--sgc-cyan)] transition duration-300 ease-out hover:scale-105 hover:border-[var(--sgc-cyan)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--sgc-cyan)] ${
         isPlaying && !shouldReduceMotion ? "sgc-audio-pulse" : ""
       }`}
     >

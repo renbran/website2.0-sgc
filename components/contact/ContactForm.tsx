@@ -127,7 +127,7 @@ export default function ContactForm() {
   if (submitted) {
     return (
       <GlassCard className="h-full" contentClassName="flex flex-col items-center justify-center p-10 text-center min-h-[28rem]">
-        <div className="flex h-16 w-16 items-center justify-center rounded-full border border-[rgba(104,150,220,0.3)] bg-[rgba(104,150,220,0.08)]">
+        <div className="flex h-16 w-16 items-center justify-center rounded-full border border-[var(--accent-strong)] bg-[var(--accent-faint)]">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="h-8 w-8 text-[var(--accent)]">
             <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
           </svg>
@@ -154,7 +154,7 @@ export default function ContactForm() {
   }
 
   const inputBase =
-    "w-full rounded-lg border border-[var(--border)] bg-[var(--surface-high)] px-4 py-3 text-[0.9rem] text-[var(--text-primary)] placeholder:text-[var(--text-muted)] transition duration-200 focus:outline-none focus:border-[rgba(104,150,220,0.5)] focus:ring-1 focus:ring-[rgba(104,150,220,0.25)]";
+    "w-full rounded-lg border border-[var(--border)] bg-[var(--surface-high)] px-4 py-3 text-[0.9rem] text-[var(--text-primary)] placeholder:text-[var(--text-muted)] transition duration-200 focus:outline-none focus:border-[var(--accent-strong)] focus:ring-1 focus:ring-[rgba(104,150,220,0.25)]";
   const labelBase =
     "mb-1.5 block text-[0.72rem] font-semibold uppercase tracking-[0.14em] text-[var(--text-muted)]";
 
@@ -176,7 +176,7 @@ export default function ContactForm() {
         {errorMsg && (
           <p
             role="alert"
-            className="rounded-lg border border-[rgba(104,150,220,0.4)] bg-[rgba(104,150,220,0.08)] px-4 py-3 text-[0.85rem] text-[var(--accent-copper)]"
+            className="rounded-lg border border-[var(--accent-strong)] bg-[var(--accent-faint)] px-4 py-3 text-[0.85rem] text-[var(--accent-copper)]"
           >
             {errorMsg}
           </p>

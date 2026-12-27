@@ -33,7 +33,7 @@ export const viewport = {
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover" as const,
-  themeColor: "#071229",
+  themeColor: "#0F306A",
 };
 
 export const metadata: Metadata = {
@@ -162,7 +162,7 @@ export default function RootLayout({
                 fontFamily: "var(--font-mono, 'JetBrains Mono', monospace)",
                 fontSize: "0.7rem",
                 letterSpacing: "0.32em",
-                color: "#8BAFE4",
+                color: "#C9DBF7",
                 textTransform: "uppercase",
                 marginBottom: "0.75rem",
               }}
@@ -180,14 +180,14 @@ export default function RootLayout({
             <p style={{ marginTop: "1.5rem" }}>
               <a
                 href="mailto:info@tachimao.com"
-                style={{ color: "#8BAFE4", textDecoration: "underline" }}
+                style={{ color: "#C9DBF7", textDecoration: "underline" }}
               >
                 Email info@tachimao.com
               </a>
               {" · "}
               <a
                 href="https://wa.me/971521985231"
-                style={{ color: "#8BAFE4", textDecoration: "underline" }}
+                style={{ color: "#C9DBF7", textDecoration: "underline" }}
               >
                 WhatsApp +971 52 198 5231
               </a>

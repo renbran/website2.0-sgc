@@ -14,7 +14,7 @@ const FOOTER_NAV = [
 
 export default function Footer() {
   return (
-    <footer className="border-t border-[var(--border)] bg-[var(--bg)]">
+    <footer className="border-t border-[var(--border)] bg-[var(--bar)]">
       {/* 4-column trust grid */}
       <div className="mx-auto max-w-7xl px-6 py-16 md:px-10 lg:px-16">
         <div className="grid gap-10 grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
