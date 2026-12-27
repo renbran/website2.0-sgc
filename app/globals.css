@@ -107,6 +107,7 @@ body {
   pointer-events: none;
   opacity: 0.16;
   background: #0F306A;
+  transition: opacity 0.6s ease-out;
   mask-image: linear-gradient(90deg, #000, rgba(0, 0, 0, 0.45) 35% 65%, #000);
 }
 .page-watermark img {
@@ -122,6 +123,9 @@ body {
 /* On phones the text runs edge to edge, so the picture stays soft all the way across. */
 @media (max-width: 767px) {
   .page-watermark { mask-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)); }
+}
+.page-watermark:not([data-loaded]) {
+  opacity: 0 !important;
 }
 /* The page colour moves from main to html, underneath the picture. */
 html:has(.page-watermark) {

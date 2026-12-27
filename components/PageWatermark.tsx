@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { usePathname } from "next/navigation";
+import { useState } from "react";
 
 // A faint picture behind the plainer pages, matched to the topic. The homepage and
 // /about carry their own full-screen artwork, so they are deliberately not listed.
@@ -31,12 +32,14 @@ const PICTURES: [path: string, picture: string][] = [
 
 export default function PageWatermark() {
   const pathname = usePathname() ?? "";
+  // Shown only once loaded, so the navy tint never appears without its picture.
+  const [loaded, setLoaded] = useState("");
   const picture = PICTURES.find(([path]) => pathname === path || pathname.startsWith(path + "/"))?.[1];
   if (!picture) return null;
   const ext = picture.startsWith("sections/") ? "jpg" : "webp";
   return (
-    <div aria-hidden className="page-watermark">
-      <Image src={`/images/${picture}.${ext}`} alt="" fill sizes="100vw" fetchPriority="low" />
+    <div aria-hidden className="page-watermark" data-loaded={loaded === picture || undefined}>
+      <Image key={picture} src={`/images/${picture}.${ext}`} alt="" fill sizes="100vw" fetchPriority="low" onLoad={() => setLoaded(picture)} />
     </div>
   );
 }
