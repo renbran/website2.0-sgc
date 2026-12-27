@@ -142,7 +142,7 @@ export default function AccountingPage() {
             </Link>
             <Link
               href="/contact"
-              className={`${cta} border border-[var(--accent-strong)] text-[var(--accent)] hover:bg-[var(--accent-faint)]`}
+              className={`${cta} border border-[var(--accent-strong)] bg-[var(--surface)] text-[var(--accent)] hover:border-[var(--accent)]`}
             >
               Book a 15-minute call
             </Link>

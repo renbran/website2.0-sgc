@@ -146,7 +146,7 @@ body {
 html:has(.page-watermark) main {
   --surface: rgba(15, 48, 106, 0.72);
 }
-html:has(.page-watermark) .st-strip {
+html:has(.page-watermark) :is(.st-strip, nav[aria-label="Primary"]) {
   background: rgba(15, 48, 106, 0.6);
   backdrop-filter: blur(12px);
 }
@@ -157,7 +157,7 @@ html:has(.page-watermark) .st-strip {
 :root[data-theme="light"]:has(.page-watermark) main {
   --surface: rgba(255, 255, 255, 0.82);
 }
-:root[data-theme="light"]:has(.page-watermark) .st-strip {
+:root[data-theme="light"]:has(.page-watermark) :is(.st-strip, nav[aria-label="Primary"]) {
   background: rgba(255, 255, 255, 0.7);
 }
 .page-watermark:not([data-shown]) {
