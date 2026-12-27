@@ -147,6 +147,7 @@ export default function OdooRescuePage() {
         publishedDate="2026-09-02"
         updatedDate="2026-09-02"
         internalLinks={[
+          { label: "Odoo partner or independent consultant", href: "/services/independent-odoo-consultant-dubai" },
           { label: "How much Odoo implementation costs", href: "/services/odoo-implementation-uae" },
           { label: "Which finance tasks AI can automate", href: "/services/ai-automation-finance" },
           { label: "Book a Finance Operations Audit", href: "/diagnostic" },

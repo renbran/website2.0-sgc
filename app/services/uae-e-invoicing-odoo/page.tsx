@@ -114,6 +114,17 @@ export default function Page() {
               "Odoo 19 generates the invoice in the UAE PINT AE format. Your Accredited Service Provider validates it, exchanges it with the buyer's provider over Peppol and reports it to the Federal Tax Authority. You need both.",
           },
           {
+            question: "Which providers can Odoo connect to?",
+            answer:
+              "Odoo 19 has a ready connection to ClearTax. Other providers can be connected with custom work. So check the connection before you sign with a provider, not after.",
+            detail: "Ask the provider three things: do you connect to my Odoo version, what does each invoice cost, and who fixes a rejected invoice?",
+          },
+          {
+            question: "Do I need an e-invoicing consultant for Odoo?",
+            answer:
+              "Not always. If your invoices are simple and your provider already connects to Odoo, your own team may manage. Get help if you have custom invoices, several companies, many credit notes, or tax codes nobody has checked.",
+          },
+          {
             question: "What does Tachimao do?",
             answer:
               "We are the system integrator. We customize the Odoo e-invoicing module to your invoice types, tax codes and approval steps, connect it to the Accredited Service Provider you choose, and test the full route before you go live.",
@@ -150,6 +161,7 @@ export default function Page() {
         ]}
         internalLinks={[
           { label: "UAE Corporate Tax in Odoo", href: "/services/uae-corporate-tax-compliance" },
+          { label: "Odoo partner or independent consultant", href: "/services/independent-odoo-consultant-dubai" },
           { label: "What an Odoo implementation costs", href: "/services/odoo-implementation-uae" },
           { label: "Fixing a failed Odoo setup", href: "/services/odoo-implementation-rescue" },
         ]}

@@ -209,6 +209,7 @@ export default function OdooImplementationCostPage() {
         updatedDate="2026-12-27"
         internalLinks={[
           { label: "How we fix a failed Odoo implementation", href: "/services/odoo-implementation-rescue" },
+          { label: "Odoo partner or independent consultant", href: "/services/independent-odoo-consultant-dubai" },
           { label: "UAE e-invoicing in Odoo", href: "/services/uae-e-invoicing-odoo" },
           { label: "Odoo for real estate brokerages", href: "/services/odoo-real-estate-brokerage-dubai" },
           { label: "Full pricing breakdown", href: "/pricing" },

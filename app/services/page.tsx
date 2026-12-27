@@ -57,6 +57,11 @@ const SERVICES = [
     summary: "From AED 14,000 for a standard Odoo setup, with 20% yearly care, or hosted from AED 875 a month.",
   },
   {
+    slug: "independent-odoo-consultant-dubai",
+    question: "Odoo partner or independent Odoo consultant?",
+    summary: "Fixed price or a pack of hours. What each one means for your cost, licences and support.",
+  },
+  {
     slug: "odoo-implementation-rescue",
     question: "How do you fix a failed Odoo implementation?",
     summary: "Odoo support for broken or half-finished projects. Six steps, from stopping the damage to handing it back.",
@@ -105,7 +110,7 @@ export default function ServicesIndexPage() {
             <span className="block">Straight answers. Fixed prices.</span>
           </h1>
           <p className="mt-4 max-w-2xl text-[1.05rem] leading-[1.7] text-[var(--sgc-text-muted)]">
-            Seven questions UAE companies ask us about Odoo, ERP software, tax and AI automation. Each one
+            Eight questions UAE companies ask us about Odoo, ERP software, tax and AI automation. Each one
             answered in full, with prices and real client figures.
           </p>
 
