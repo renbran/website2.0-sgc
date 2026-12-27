@@ -77,7 +77,7 @@ function OdooLogo({ height }: { height: number }) {
 
 function DataTable({ table }: { table: ComparisonTable }) {
   return (
-    <div className="overflow-x-auto rounded-2xl border border-[var(--border)] bg-[var(--surface)]">
+    <div tabIndex={0} role="region" aria-label={`Table: ${table.headers.join(", ")}`} className="overflow-x-auto rounded-2xl border border-[var(--border)] bg-[var(--surface)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]">
       <table className="w-full border-collapse text-left">
         <thead>
           <tr className="border-b border-[var(--border)]">

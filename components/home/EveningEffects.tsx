@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
+import { isMotionPaused, MOTION_EVENT } from "@/components/ui/PauseMotion";
 import { loadGsap } from "@/lib/lenis";
 
 const OWED = 1842500;
@@ -45,7 +46,7 @@ export default function EveningEffects() {
           gsap.fromTo(scene.querySelectorAll(".ev-in"), { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: 0.7, ease: "power3.out", stagger: 0.2, delay: 0.5, overwrite: true });
 
           if (i) idle.pause();
-          else idle.restart(true);
+          else if (!isMotionPaused()) idle.restart(true);
           if (i === 1) {
             // The lights go out from the top, with a small flicker.
             gsap.to([...floors].reverse(), { opacity: 0, duration: 0.3, ease: "steps(3)", stagger: 0.13, delay: 0.3, overwrite: true });
@@ -75,9 +76,14 @@ export default function EveningEffects() {
             if (i !== now) play(i);
           },
         });
-        ScrollTrigger.create({ trigger: ".ev", start: "top bottom", end: "bottom top", onToggle: (st) => void (st.isActive && !now ? idle.play() : idle.pause()) });
+        ScrollTrigger.create({ trigger: ".ev", start: "top bottom", end: "bottom top", onToggle: (st) => void (st.isActive && !now && !isMotionPaused() ? idle.play() : idle.pause()) });
+        const sync = () => void (now || isMotionPaused() ? idle.pause() : idle.play());
+        window.addEventListener(MOTION_EVENT, sync);
         gsap.fromTo(".ev-bar", { scaleX: 0 }, { scaleX: 1, ease: "none", scrollTrigger: { trigger: ".ev", start: "top top", end: "bottom bottom", scrub: true } });
-        return () => void (count && (count.textContent = OWED.toLocaleString("en-US")));
+        return () => {
+          window.removeEventListener(MOTION_EVENT, sync);
+          if (count) count.textContent = OWED.toLocaleString("en-US");
+        };
       });
     });
     return () => {

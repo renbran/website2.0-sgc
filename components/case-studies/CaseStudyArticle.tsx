@@ -121,7 +121,7 @@ export default function CaseStudyArticle({
         </div>
 
         {/* Results table */}
-        <div className="mt-6 overflow-x-auto rounded-2xl border border-[var(--border)] bg-[var(--surface)]">
+        <div tabIndex={0} role="region" aria-label="Results table" className="mt-6 overflow-x-auto rounded-2xl border border-[var(--border)] bg-[var(--surface)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]">
           <table className="w-full min-w-[480px] border-collapse text-left">
             <caption className="sr-only">Results at a glance</caption>
             <thead>

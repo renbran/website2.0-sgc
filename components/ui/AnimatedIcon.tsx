@@ -16,8 +16,7 @@ type Props = {
 };
 
 /**
- * Wraps any Lucide (or other stroke-based SVG) icon and applies an
- * infinite draw-on / draw-off animation via animejs.
+ * Wraps any Lucide (or other stroke-based SVG) icon and draws it once.
  *
  * Colors are inherited from the child icon's own classes — this wrapper
  * only provides the animation container and does NOT add any color.

@@ -1,5 +1,6 @@
 "use client";
 
+import { isMotionPaused, MOTION_EVENT } from "@/components/ui/PauseMotion";
 import { useEffect } from "react";
 import { loadGsap } from "@/lib/lenis";
 
@@ -70,6 +71,7 @@ export default function AboutHeroEffects() {
         // Until the visitor takes the lens, it walks around the room by itself.
         const roam = () => {
           walk?.kill();
+          if (isMotionPaused()) return;
           walk = gsap.timeline({ repeat: -1 });
           for (const i of [0, 1, 2, 1]) visit(walk, i, 1.9, "+=2.6");
         };
@@ -125,6 +127,7 @@ export default function AboutHeroEffects() {
         const leave = () => void (now || roam());
         stage.addEventListener("pointermove", follow);
         stage.addEventListener("pointerleave", leave);
+        window.addEventListener(MOTION_EVENT, leave);
 
         ScrollTrigger.create({
           trigger: ".ah",
@@ -142,6 +145,7 @@ export default function AboutHeroEffects() {
           window.removeEventListener("resize", measure);
           stage.removeEventListener("pointermove", follow);
           stage.removeEventListener("pointerleave", leave);
+          window.removeEventListener(MOTION_EVENT, leave);
         };
       });
     });

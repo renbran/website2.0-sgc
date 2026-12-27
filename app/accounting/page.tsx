@@ -83,7 +83,7 @@ export default function AccountingPage() {
               <h2 id="compare" className="text-center font-fraunces text-3xl font-semibold text-[var(--text-primary)]">
                 Compare packages
               </h2>
-              <div className="mt-8 overflow-x-auto rounded-2xl border border-[var(--border)] bg-[var(--surface)]">
+              <div tabIndex={0} role="region" aria-label="Package comparison table" className="mt-8 overflow-x-auto rounded-2xl border border-[var(--border)] bg-[var(--surface)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]">
                 <table className="w-full min-w-[720px] text-left text-[0.85rem]">
                   <thead>
                     <tr className="border-b border-[var(--border)] text-[var(--text-primary)]">

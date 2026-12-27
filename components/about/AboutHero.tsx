@@ -1,6 +1,7 @@
 import { Check } from "lucide-react";
 import Image from "next/image";
 import Words from "@/components/home/Words";
+import PauseMotion from "@/components/ui/PauseMotion";
 import AboutHeroEffects from "./AboutHeroEffects";
 import "@/styles/home.css";
 import "@/styles/evening.css";
@@ -74,6 +75,7 @@ export default function AboutHero() {
           </h2>
           <p className="ah-in">One Odoo system, shaped around how your people really work. Then yearly care, so it stays right.</p>
         </div>
+        <PauseMotion />
       </div>
       <AboutHeroEffects />
     </section>

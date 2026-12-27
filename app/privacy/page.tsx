@@ -3,6 +3,7 @@ import Link from "next/link";
 import RevealOnScroll from "@/components/ui/RevealOnScroll";
 import SectionEyebrow from "@/components/ui/SectionEyebrow";
 import GoldDrawIn from "@/components/ui/GoldDrawIn";
+import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
 import { IDS } from "@/lib/schema";
@@ -81,6 +82,7 @@ const structuredData = {
 export default function PrivacyPage() {
   return (
     <>
+      <Navbar />
       <main id="main" className="relative min-h-screen w-full bg-[var(--sgc-gradient-bg)]">
         <script
           type="application/ld+json"

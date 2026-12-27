@@ -147,7 +147,7 @@ html:has(.page-watermark) main {
   --surface: rgba(15, 48, 106, 0.72);
 }
 html:has(.page-watermark) :is(.st-strip, nav[aria-label="Primary"]) {
-  background: rgba(15, 48, 106, 0.6);
+  background: rgba(15, 48, 106, 0.75);
   backdrop-filter: blur(12px);
 }
 :root[data-theme="light"] .glass {
@@ -189,6 +189,16 @@ main {
    symptom. */
 html {
   overflow-x: hidden;
+  /* Keyboard focus never lands underneath the fixed menu bar. */
+  scroll-padding-top: 6rem;
+}
+
+/* Long words wrap instead of pushing narrow or widely spaced pages sideways. */
+main {
+  overflow-wrap: anywhere;
+}
+main table {
+  overflow-wrap: normal;
 }
 
 * {
@@ -336,3 +346,23 @@ body {
 
 /* Headings break into lines of similar length, so no single word is left alone. */
 h1, h2 { text-wrap: balance; }
+
+/* Pause button on the two heroes that move by themselves (components/ui/PauseMotion.tsx). */
+.pause-motion {
+  position: absolute;
+  left: 20px;
+  bottom: 20px;
+  z-index: 5;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 50%;
+  background: rgba(15, 48, 106, 0.8);
+  color: #fff;
+  cursor: pointer;
+}
+@media (prefers-reduced-motion: reduce) {
+  .pause-motion { display: none; }
+}
