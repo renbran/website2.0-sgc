@@ -78,14 +78,14 @@ function OdooLogo({ height }: { height: number }) {
 function DataTable({ table }: { table: ComparisonTable }) {
   return (
     <div className="overflow-x-auto rounded-2xl border border-[var(--border)] bg-[var(--surface)]">
-      <table className="w-full min-w-[480px] border-collapse text-left">
+      <table className="w-full border-collapse text-left">
         <thead>
           <tr className="border-b border-[var(--border)]">
             {table.headers.map((h) => (
               <th
                 key={h}
                 style={{ fontFamily: "var(--font-inter)" }}
-                className="px-5 py-4 text-[0.8rem] font-semibold uppercase tracking-[0.14em] text-[var(--text-secondary)]"
+                className="px-2.5 py-3 align-top text-[0.7rem] font-semibold uppercase tracking-[0.06em] sm:px-5 sm:py-4 sm:text-[0.8rem] sm:tracking-[0.14em] text-[var(--text-secondary)]"
               >
                 {h}
               </th>
@@ -98,7 +98,7 @@ function DataTable({ table }: { table: ComparisonTable }) {
               {row.map((cell, j) => (
                 <td
                   key={j}
-                  className={`px-5 py-4 text-[0.9rem] ${j === 0 ? "text-[var(--sgc-text-primary)]" : "text-[var(--sgc-text-muted)]"}`}
+                  className={`px-2.5 py-3 align-top text-[0.85rem] sm:px-5 sm:py-4 sm:text-[0.9rem] ${j === 0 ? "text-[var(--sgc-text-primary)]" : "text-[var(--sgc-text-muted)]"}`}
                 >
                   {cell}
                 </td>

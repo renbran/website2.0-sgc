@@ -142,6 +142,7 @@ export default function Page() {
           { label: "Odoo Community Association", href: "https://odoo-community.org" },
         ]}
         internalLinks={[
+          { label: "Construction ERP software for UAE contractors", href: "/services/construction-erp-software-uae" },
           { label: "What Odoo costs in the UAE", href: "/services/odoo-implementation-uae" },
           { label: "Fixing a failed Odoo setup", href: "/services/odoo-implementation-rescue" },
           { label: "Real client results", href: "/case-studies" },

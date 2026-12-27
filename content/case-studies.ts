@@ -249,7 +249,7 @@ export const CASE_STUDY_PAGES: CaseStudyPageData[] = [
   {
     slug: "construction-erp-vat-readiness",
     eyebrow: "CASE STUDY · CONSTRUCTION · GOVERNMENT CONTRACTOR · UAE",
-    title: "Construction ERP Software UAE: Case Study | Tachimao",
+    title: "UAE Contractor VAT Case Study: ERP | Tachimao",
     description:
       "A UAE contractor swapped Zoho and spreadsheets for construction ERP software, and ended a VAT filing mistake worth AED 10,000 to 12,000.",
     h1: "How does a UAE contractor fix VAT errors with construction ERP software?",
@@ -316,6 +316,7 @@ export const CASE_STUDY_PAGES: CaseStudyPageData[] = [
       },
     ],
     internalLinks: [
+      { label: "Construction ERP software for UAE contractors", href: "/services/construction-erp-software-uae" },
       { label: "UAE Corporate Tax compliance in Odoo", href: "/services/uae-corporate-tax-compliance" },
       { label: "Odoo implementation rescue", href: "/services/odoo-implementation-rescue" },
       { label: "The 445% ROI brokerage case", href: "/case-studies/uae-brokerage-445-roi" },
