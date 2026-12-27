@@ -1,109 +1,78 @@
-"use client";
+import { Check } from "lucide-react";
+import Image from "next/image";
+import Words from "@/components/home/Words";
+import AboutHeroEffects from "./AboutHeroEffects";
+import "@/styles/home.css";
+import "@/styles/evening.css";
+import "@/styles/about-hero.css";
 
-import { useEffect, useRef } from "react";
-import { useReducedMotion } from "@/hooks/useReducedMotion";
-import { loadGsap } from "@/lib/lenis";
-import SectionEyebrow from "@/components/ui/SectionEyebrow";
+// What we find in the room, and what it becomes. As shares of the photo: where the
+// lens looks (x, y) and how high the note sits, clear of the faces.
+const FINDS = [
+  { before: "Typed again. And again.", after: "Typed once.", x: 0.44, y: 0.55, note: 0.46 },
+  { before: "Whose list is right?", after: "One list. Everyone's.", x: 0.715, y: 0.58, note: 0.43 },
+  { before: "These are last month's.", after: "These are today's.", x: 0.875, y: 0.45, note: 0.32 },
+];
 
-const LICENSE_LINE =
-  "Tachimao · License 45160 · DIEZ · Dubai Silicon Oasis";
+const Room = ({ priority = false }: { priority?: boolean }) => (
+  <Image src="/images/building/finance.webp" alt="" width={2688} height={1512} sizes="(max-width: 1023px) 160vw, 90vw" priority={priority} />
+);
 
+/**
+ * One office at night, in three scenes: we look, we find, we build. A lens shows the
+ * room under the visitor's pointer until the lights come on. Without JavaScript, or
+ * with reduced motion, the room is lit and the three scenes simply follow each other.
+ */
 export default function AboutHero() {
-  const rootRef = useRef<HTMLElement>(null);
-  const orbRef = useRef<HTMLDivElement>(null);
-  const reduced = useReducedMotion();
-
-  useEffect(() => {
-    if (reduced || !rootRef.current) return;
-    let cancelled = false;
-    let ctx: { revert: () => void } | undefined;
-
-    // GSAP + ScrollTrigger load on demand — see lib/lenis.ts.
-    void (async () => {
-      const { gsap } = await loadGsap();
-      if (cancelled || !rootRef.current) return;
-      ctx = gsap.context(() => {
-        // Depth-parallax orb: 3D perspective tilt scrubbed to scroll, the
-        // first "3D scroll trigger" beat the page establishes.
-        gsap.to(orbRef.current, {
-          rotateX: 18,
-          rotateY: -14,
-          z: 80,
-          yPercent: 22,
-          ease: "none",
-          scrollTrigger: {
-            trigger: rootRef.current,
-            start: "top top",
-            end: "bottom top",
-            scrub: true,
-          },
-        });
-      }, rootRef);
-    })();
-
-    return () => {
-      cancelled = true;
-      ctx?.revert();
-    };
-  }, [reduced]);
-
   return (
-    <section
-      ref={rootRef}
-      className="relative overflow-hidden bg-[var(--bg)] pt-32 pb-24 md:pt-44 md:pb-32"
-      style={{ perspective: "1200px" }}
-    >
-      <div
-        ref={orbRef}
-        aria-hidden
-        className="pointer-events-none absolute right-[-10%] top-[10%] h-[420px] w-[420px] rounded-full md:h-[560px] md:w-[560px]"
-        style={{
-          background:
-            "radial-gradient(circle at 40% 35%, var(--accent-soft-2) 0%, transparent 68%)",
-          transformStyle: "preserve-3d",
-        }}
-      />
-
-      <div className="relative mx-auto max-w-5xl px-6 text-center md:px-10">
-        {/* Entrance animations were `motion.*` props; now one CSS keyframe with
-            per-element delays, so the library stays out of the bundle. */}
-        <style>{`
-          @keyframes sgc-about-in {
-            from { opacity: 0; transform: translateY(20px); }
-            to   { opacity: 1; transform: none; }
-          }
-          .sgc-about-in { animation: sgc-about-in 0.75s cubic-bezier(0.22, 1, 0.36, 1) both; }
-          @media (prefers-reduced-motion: reduce) { .sgc-about-in { animation: none; } }
-        `}</style>
-
-        <div className={reduced ? "" : "sgc-about-in"}>
-          <SectionEyebrow label="ABOUT TACHIMAO" className="justify-center" />
+    <section className="tm-home ah over-dark" aria-label="How we work">
+      <div className="ah-stage">
+        <div className="ah-shot" aria-hidden="true">
+          <Room priority />
+          <div className="ah-night" />
+          <div className="ah-shade" />
+          <div className="ah-lens">
+            <Room />
+          </div>
+          {FINDS.map((f) => (
+            <div key={f.before} className="ah-find" data-x={f.x} data-y={f.y} style={{ left: `${f.x * 100}%`, top: `${f.note * 100}%` }}>
+              <span className="ah-before">{f.before}</span>
+              <span className="ah-after">
+                <Check size={16} /> {f.after}
+              </span>
+            </div>
+          ))}
         </div>
 
-        <h1
-          style={{ fontFamily: "var(--font-fraunces)", animationDelay: "0.1s" }}
-          className={`text-[clamp(2.25rem,6vw,4.5rem)] font-bold leading-[1.05] text-[var(--text-primary)] ${reduced ? "" : "sgc-about-in"}`}
-        >
-          Built by Operators.
-          <br />
-          <span className="text-gold-gradient">Not Consultants.</span>
-        </h1>
-
-        <p
-          style={{ animationDelay: "0.22s" }}
-          className={`mx-auto mt-6 max-w-2xl text-[clamp(1rem,1.6vw,1.25rem)] leading-[1.65] text-[var(--text-secondary)] ${reduced ? "" : "sgc-about-in"}`}
-        >
-          We are the <span className="text-[var(--accent)]">Operational Physician</span> of
-          the UAE Mid-Market — we diagnose the condition before we sell the cure.
-        </p>
-
-        <p
-          style={{ fontFamily: "var(--font-mono)", animationDelay: "0.4s" }}
-          className={`mt-8 text-[0.72rem] tracking-[0.14em] text-[var(--text-muted)] ${reduced ? "" : "sgc-about-in"}`}
-        >
-          {LICENSE_LINE}
-        </p>
+        <div className="ah-scene">
+          <p className="ah-name ah-in">Tachimao, Dubai</p>
+          <h1>
+            <Words lines={["We look. We learn.", "Then it's our turn."]} />
+          </h1>
+          <p className="ah-in">We are finance and systems people. We sit with your team first, and find where the time and money go. Only then do we suggest a system.</p>
+          <div className="tm-actions ah-in">
+            <a className="tm-btn tm-btn-solid" href="#our-story">
+              See how we were built
+            </a>
+            <a className="tm-btn tm-btn-line" href="/contact">
+              Talk to us
+            </a>
+          </div>
+        </div>
+        <div className="ah-scene">
+          <h2>
+            <Words lines={["We ask. We listen.", "We find what's missing."]} />
+          </h2>
+          <p className="ah-in">The number typed again. The list nobody trusts. The report that comes too late. Your team knows where it hurts, so we start with them.</p>
+        </div>
+        <div className="ah-scene">
+          <h2>
+            <Words lines={["We build what fits.", "And we stay with it."]} />
+          </h2>
+          <p className="ah-in">One system, shaped around how your people really work. Then yearly care, so it stays right.</p>
+        </div>
       </div>
+      <AboutHeroEffects />
     </section>
   );
 }

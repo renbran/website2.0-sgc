@@ -106,11 +106,11 @@ export default function Navbar() {
   const reduced = useReducedMotion();
 
   useEffect(() => {
-    // The homepage story is dark for its whole length, so the bar stays dark over it.
+    // The opening stories on / and /about are dark, so the bar stays dark over them.
     // Measured once per page and on resize, never while scrolling.
     let darkUntil = 80;
     const measure = () => {
-      const stage = document.querySelector(".ev-stage");
+      const stage = document.querySelector(".ev-stage, .ah-stage");
       const story = stage && getComputedStyle(stage).position === "sticky" ? stage.parentElement : null;
       darkUntil = story ? story.offsetTop + story.offsetHeight - 90 : 80;
     };
@@ -158,7 +158,7 @@ export default function Navbar() {
         className={`fixed left-0 top-0 z-50 h-20 w-full px-6 md:px-10 transition-colors duration-300 ${
           isScrolled
             ? "bg-[var(--bg)]"
-            : pathname === "/"
+            : pathname === "/" || pathname === "/about"
               ? "over-dark bg-transparent"
               : "bg-transparent"
         }`}
@@ -176,7 +176,7 @@ export default function Navbar() {
               height={205}
               priority
               sizes="(max-width: 640px) 132px, (max-width: 1024px) 165px, 207px"
-              data-over-dark={pathname === "/" && !isScrolled ? "" : undefined}
+              data-over-dark={(pathname === "/" || pathname === "/about") && !isScrolled ? "" : undefined}
               className="brand-logo h-9 w-auto object-contain drop-shadow-[0_0_12px_rgba(104,150,220,0.35)] transition duration-300 group-hover:drop-shadow-[0_0_18px_rgba(104,150,220,0.55)] sm:h-11 lg:h-14"
             />
           </Link>
