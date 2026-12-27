@@ -8,10 +8,10 @@ import ServiceArticle from "@/components/services/ServiceArticle";
 
 const TITLE = "How Do You Fix a Failed Odoo Implementation?";
 const DESCRIPTION =
-  "A 6-stage recovery methodology — Stabilize, Audit, Recovery Plan, Rescue/Rebuild, Validate, Handover — for broken or abandoned Odoo deployments.";
+  "Odoo not working, half finished or abandoned? Odoo support in Dubai that stops the damage, checks the system and brings it back in six clear steps.";
 
 export const metadata: Metadata = {
-  title: "Odoo Implementation Rescue Dubai — Tachimao",
+  title: "Odoo Support Dubai: Fix a Failed Project | Tachimao",
   description: DESCRIPTION,
   alternates: { canonical: "/services/odoo-implementation-rescue" },
   robots: { index: true, follow: true },
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION, images: ["/opengraph-image"] },
   other: {
     datePublished: "2026-09-02",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-27",
   },
 };
 

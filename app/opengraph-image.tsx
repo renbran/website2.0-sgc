@@ -3,7 +3,7 @@ import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 
 export const alt =
-  "Tachimao — Practitioner-Led Odoo & AI for UAE Mid-Market";
+  "Tachimao: Odoo ERP and AI automation in Dubai, UAE";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -45,7 +45,7 @@ export default async function OpengraphImage() {
             marginBottom: 32,
           }}
         >
-          Operator-Led · UAE Mid-Market
+          Dubai · United Arab Emirates
         </div>
         <div
           style={{
@@ -68,7 +68,7 @@ export default async function OpengraphImage() {
             lineHeight: 1.4,
           }}
         >
-          Practitioner-Led Odoo &amp; AI Implementation
+          {"Odoo ERP & AI Automation in Dubai"}
         </div>
         <div
           style={{
@@ -86,7 +86,7 @@ export default async function OpengraphImage() {
             marginTop: 32,
           }}
         >
-          Finance-Led · Diagnosis-First · Fixed Price
+          Ask once. Know at once.
         </div>
       </div>
     ),

@@ -131,7 +131,7 @@ export default function BuildingTour() {
     >
       <div className="tm-intro">
         <h2>Which floor keeps you up at night?</h2>
-        <p>Choose one. See what usually goes wrong there, and what we build to fix it.</p>
+        <p>Choose one. See what usually goes wrong there, and how the right ERP software fixes it.</p>
       </div>
 
       <div ref={tabs} className="tm-tabs" role="group" aria-label="Choose a floor">

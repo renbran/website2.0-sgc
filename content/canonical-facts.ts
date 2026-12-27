@@ -84,12 +84,27 @@ export const HOURS_TEXT = `${
 
 // Freshness signal for AI caches on the .txt surfaces. Bump this single
 // constant whenever entity, pricing, or outcome facts in this file change.
-export const SITE_LAST_UPDATED = "2026-12-26";
+export const SITE_LAST_UPDATED = "2026-12-27";
 
 // Homepage FAQ — the single source for both the visible accordion and the
 // FAQPage JSON-LD (components/sections/FaqSection.tsx) and the expanded
 // machine-readable file (/llms-full.txt). Edit here once; every surface follows.
 export const FAQS = [
+  {
+    question: "How much does Odoo ERP cost in the UAE?",
+    answer:
+      "With Tachimao, a standard Odoo implementation starts at AED 14,000, or AED 24,000 with customization. Yearly care is 20% of that price. A hosted Odoo system starts at AED 875 a month with five users included. Prices do not include 5% VAT.",
+  },
+  {
+    question: "What is the best ERP software for a real estate company in Dubai?",
+    answer:
+      "For most Dubai brokerages, it is the CRM their agents already use, with Odoo behind it for deals, invoices, commissions and accounting. One client with about 900 agents works this way, and recovered AED 72 million in unpaid invoices in seven months.",
+  },
+  {
+    question: "Is Odoo ready for UAE e-invoicing?",
+    answer:
+      "Odoo can create the invoice in the UAE format, called PINT AE. An Accredited Service Provider then exchanges it and reports it to the Federal Tax Authority. We customise the Odoo e-invoicing module and connect it to the provider you choose. The start date is 1 January 2027 for companies with revenue of AED 50 million or more, and 1 July 2027 for the rest.",
+  },
   {
     question: "We already run Odoo and it isn't working. Can you fix an existing installation?",
     answer:

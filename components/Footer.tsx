@@ -35,7 +35,7 @@ export default function Footer() {
               />
             </Link>
             <p className="mt-4 text-[0.82rem] leading-[1.7] text-[var(--sgc-text-muted)]">
-              Practitioner-led finance, compliance &amp; systems implementation.
+              Odoo ERP, accounting services &amp; AI automation.
               Dubai, UAE.
             </p>
           </div>

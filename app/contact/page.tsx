@@ -8,10 +8,10 @@ import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
 import { ORG } from "@/content/canonical-facts";
 
 const DESCRIPTION =
-  "Get in touch with Tachimao. Book a Finance Operations Audit, start Direct Implementation, or schedule a Founder Call. Dubai, UAE.";
+  "Call, WhatsApp, email or visit our Dubai office. Tell our Odoo ERP consultants what slows you down, and get a straight answer in one business day.";
 
 export const metadata: Metadata = {
-  title: "Contact Tachimao — Audit, Implementation or Founder Call",
+  title: "Talk to Odoo ERP Consultants in Dubai | Tachimao",
   description: DESCRIPTION,
   alternates: { canonical: "/contact" },
   robots: { index: true, follow: true },
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     "CFO advisory contact Dubai",
   ],
   openGraph: {
-    title: "Contact — Tachimao",
+    title: "Talk to Odoo ERP Consultants in Dubai | Tachimao",
     description: DESCRIPTION,
     url: "https://tachimao.com/contact",
     type: "website",
@@ -36,13 +36,13 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Contact — Tachimao",
+    title: "Talk to Odoo ERP Consultants in Dubai | Tachimao",
     description: DESCRIPTION,
     images: ["/opengraph-image"],
   },
   other: {
     datePublished: "2026-09-02",
-    dateModified: "2026-09-06",
+    dateModified: "2026-12-27",
   },
 };
 
@@ -113,13 +113,13 @@ export default function ContactPage() {
           <div className="mx-auto max-w-3xl text-center">
             <SectionEyebrow label="CONTACT" />
             <h1 className="mt-4 font-fraunces text-4xl font-semibold leading-[1.05] text-[var(--text-primary)] md:text-5xl lg:text-6xl">
-              Let&apos;s talk about your{" "}
-              <span className="text-gold-gradient">finance operations</span>
+              Talk to an Odoo consultant in Dubai.{" "}
+              <span className="text-gold-gradient block pb-1.5">Get a straight answer.</span>
             </h1>
             <p className="mt-4 max-w-2xl mx-auto text-[15px] leading-relaxed text-[var(--text-secondary)] md:text-[16px]">
-              No forms to fill for the sake of it. Tell us what&apos;s broken — or
-              what you&apos;re trying to build — and we&apos;ll tell you honestly
-              how we can help.
+              Tell us what is broken, or what you want to build. We will say honestly
+              whether Odoo, accounting support or AI automation can help, and what it
+              would cost.
             </p>
           </div>
 

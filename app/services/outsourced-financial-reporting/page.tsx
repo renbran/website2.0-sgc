@@ -8,10 +8,10 @@ import ServiceArticle from "@/components/services/ServiceArticle";
 
 const TITLE = "What Does Outsourced Financial Reporting Cost in Dubai?";
 const DESCRIPTION =
-  "We don't sell financial reporting as a separate retainer — it's built into Implementation and AMC. Cost basis verified against a signed client result.";
+  "What outsourced financial reporting costs in Dubai, and why we charge no separate monthly fee. Your reports are built into your Odoo system.";
 
 export const metadata: Metadata = {
-  title: "Outsourced Financial Reporting Dubai — Tachimao",
+  title: "Outsourced Financial Reporting Dubai: Cost | Tachimao",
   description: DESCRIPTION,
   alternates: { canonical: "/services/outsourced-financial-reporting" },
   robots: { index: true, follow: true },
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION, images: ["/opengraph-image"] },
   other: {
     datePublished: "2026-09-02",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-27",
   },
 };
 

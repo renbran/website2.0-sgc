@@ -15,7 +15,7 @@ export const isNavGroup = (entry: NavEntry): entry is NavGroup => "items" in ent
 // and the accounting packages. Subscribe offers the signup for each.
 export const PRIMARY_NAV: NavEntry[] = [
   { label: "Home", href: "/" },
-  { label: "About", href: "/about", description: "Practitioner-led, finance-credentialed team" },
+  { label: "About", href: "/about", description: "Odoo ERP consultants in Dubai" },
   {
     label: "Real Estate ERP",
     items: [

@@ -7,10 +7,10 @@ import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
 import { IDS } from "@/lib/schema";
 
 const DESCRIPTION =
-  "Score your operations in 8 minutes. 12 questions across Finance, Sales, Operations, and People. Get a personalised report with prioritised next moves.";
+  "Is your business ready for an ERP system? Answer 12 questions on finance, sales, operations and people. Get your free report in 8 minutes.";
 
 export const metadata: Metadata = {
-  title: "Free Operational Diagnostic UAE — Tachimao",
+  title: "Free Business Health Check UAE: 8 Minutes | Tachimao",
   description: DESCRIPTION,
   alternates: { canonical: "/diagnostic" },
   robots: { index: true, follow: true },
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     "Odoo suitability score UAE",
   ],
   openGraph: {
-    title: "Operational Health Diagnostic — Tachimao",
+    title: "Free Business Health Check UAE | Tachimao",
     description: DESCRIPTION,
     url: "https://tachimao.com/diagnostic",
     type: "website",
@@ -35,13 +35,13 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Operational Health Diagnostic — Tachimao",
+    title: "Free Business Health Check UAE | Tachimao",
     description: DESCRIPTION,
     images: ["/opengraph-image"],
   },
   other: {
     datePublished: "2026-09-02",
-    dateModified: "2026-09-06",
+    dateModified: "2026-12-27",
   },
 };
 
@@ -77,14 +77,15 @@ export default function DiagnosticPage() {
           <div className="mx-auto max-w-3xl text-center">
             <SectionEyebrow label="DIAGNOSTIC" />
             <h1 className="mt-4 font-fraunces text-4xl font-semibold leading-[1.05] text-[var(--text-primary)] md:text-6xl">
-              Operational Health Diagnostic
+              Free business health check
             </h1>
             <p className="mt-4 font-fraunces text-xl font-medium text-[var(--accent)] md:text-2xl">
-              Score your operations in 8 minutes.
+              12 questions. 8 minutes. One clear picture.
             </p>
             <p className="mt-3 text-[15px] leading-relaxed text-[var(--text-secondary)] md:text-[16px]">
-              12 questions across Finance, Sales, Operations, and People. Answer
-              honestly — your personalised report generates on submit.
+              See how finance, sales, operations and people score today, and whether your
+              UAE business is ready for ERP software. Answer honestly. Your own report
+              appears when you finish.
             </p>
           </div>
 

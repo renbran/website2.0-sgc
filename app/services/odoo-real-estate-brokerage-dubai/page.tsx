@@ -7,13 +7,13 @@ import { serviceSchema, faqSchema, articleSchema, graph } from "@/lib/schema";
 import ServiceArticle from "@/components/services/ServiceArticle";
 
 const SLUG = "odoo-real-estate-brokerage-dubai";
-const H1 = "What Is the Best ERP Setup for a Dubai Real Estate Brokerage?";
+const H1 = "What Is the Best Real Estate ERP Software in Dubai?";
 const DESCRIPTION =
-  "How Dubai brokerages run deals, commissions and invoicing in Odoo while keeping their CRM. Two client results, published prices and what to check first.";
-const DATE = "2026-12-26";
+  "Real estate ERP software for Dubai brokerages. Keep your CRM and run deals, invoices and commissions in Odoo. Two client results and real prices.";
+const DATE = "2026-12-27";
 
 export const metadata: Metadata = {
-  title: "Odoo ERP for Real Estate Brokerages Dubai — Tachimao",
+  title: "Real Estate ERP Software Dubai: Odoo | Tachimao",
   description: DESCRIPTION,
   alternates: { canonical: `/services/${SLUG}` },
   robots: { index: true, follow: true },

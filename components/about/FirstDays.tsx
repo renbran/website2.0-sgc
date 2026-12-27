@@ -15,7 +15,7 @@ export default function FirstDays() {
       <div className="fd-stage">
         <div className="fd-top">
           <h2 id="days-heading">Your first 90 days with us</h2>
-          <p>A typical plan. Yours is agreed in writing before work starts.</p>
+          <p>A typical Odoo implementation. Yours is agreed in writing before work starts.</p>
         </div>
         {DAYS.map((d) => (
           <div key={d.day} className="fd-scene">

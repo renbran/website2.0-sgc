@@ -11,10 +11,10 @@ import { getPricing, type Pricing } from "@/lib/layer3";
 
 export const revalidate = 300;
 
-const TITLE = "Odoo & AI Pricing UAE — Tachimao";
+const TITLE = "Odoo Pricing UAE: Real Estate ERP Software | Tachimao";
 
 const DESCRIPTION =
-  "The Tachimao real estate operating system, hosted and maintained for you. Priced per company with five users included; prices exclude 5% VAT.";
+  "Real estate ERP software for UAE brokerages, hosted and cared for by us. One price per company with five users included. Prices exclude 5% VAT.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -76,11 +76,12 @@ export default async function PricingPage() {
           <div className="text-center">
             <SectionEyebrow label="PRICING" />
             <h1 className="mt-4 font-fraunces text-4xl font-semibold leading-[1.05] text-[var(--text-primary)] md:text-5xl">
-              Your brokerage, <span className="text-gold-gradient">run properly</span>
+              Real estate ERP software. <span className="text-gold-gradient block pb-1.5">One price. No surprise.</span>
             </h1>
             <p className="mx-auto mt-4 max-w-2xl text-[15px] leading-relaxed text-[var(--text-secondary)] md:text-[16px]">
-              One workspace for your company at its own address, set up the moment you pay, hosted and maintained
-              by us. You are billed in advance for the cycle you choose.
+              Run your UAE brokerage on one Odoo system: deals, invoices, commissions and accounts. It is set up the
+              moment you pay, at its own web address, and we host it and look after it. You pay in advance for the
+              cycle you choose.
             </p>
           </div>
           <div className="mt-12">

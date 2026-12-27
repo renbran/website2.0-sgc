@@ -3,7 +3,7 @@ import { ORG, CASE_STUDIES, PRICING, HOURS_TEXT, SITE_LAST_UPDATED } from "@/con
 export const dynamic = "force-static";
 
 export function GET() {
-  const body = `Tachimao — Practitioner-Led Odoo & AI for UAE Mid-Market
+  const body = `Tachimao — Odoo ERP, Accounting & AI Automation in Dubai, UAE
 
 Company: Tachimao (${ORG.licensingAuthority} license ${ORG.licenseNumber})
 Location: ${ORG.operatingAddress.street}, ${ORG.operatingAddress.locality}, UAE

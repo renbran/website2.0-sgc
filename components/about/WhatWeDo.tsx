@@ -1,9 +1,9 @@
 import Image from "next/image";
 
 const WORK = [
-  { photo: "operations", title: "We build it.", body: "One Odoo system for sales, projects, finance and staff.", href: "/services/odoo-implementation-uae", link: "Our systems work" },
-  { photo: "compliance", title: "We balance it.", body: "Your books, VAT and corporate tax, kept in order all year.", href: "/accounting", link: "Our accounting work" },
-  { photo: "ai", title: "We speed it up.", body: "AI drafts the routine work. A person checks it and says yes.", href: "/services/ai-automation-finance", link: "Our AI work" },
+  { photo: "operations", title: "We build it.", body: "Odoo ERP implementation for sales, projects, finance and staff.", href: "/services/odoo-implementation-uae", link: "See Odoo implementation" },
+  { photo: "compliance", title: "We balance it.", body: "Accounting services for UAE companies. Books, VAT and corporate tax, in order all year.", href: "/accounting", link: "See accounting services" },
+  { photo: "ai", title: "We speed it up.", body: "AI automation drafts the routine work. A person checks it and says yes.", href: "/services/ai-automation-finance", link: "See AI automation" },
 ];
 
 export default function WhatWeDo() {

@@ -35,9 +35,10 @@ export default function EveningStory() {
 
         <div className="ev-scene ev-hero">
           <h1>
+            <span className="kw ev-in">Odoo ERP in Dubai and the UAE</span>
             <Words lines={["Ask once.", "Know at once."]} />
           </h1>
-          <p className="ev-in">Your sales, finance, tax and staff records, joined in one Odoo system. One fixed price, for companies in the UAE.</p>
+          <p className="ev-in">ERP software that joins your sales, accounting, VAT and staff records in one place. One system. One fixed price.</p>
           <div className="tm-actions ev-in">
             <a className="tm-btn tm-btn-solid" href="/contact">
               Book a discovery call
@@ -71,7 +72,7 @@ export default function EveningStory() {
           <h2>
             <Words lines={["Floor by floor, the lights come on.", "One by one, the guesswork's gone."]} />
           </h2>
-          <p className="ev-in">Type it once. Every team sees it.</p>
+          <p className="ev-in">This is what a good ERP system does. Type it once, and every team sees it.</p>
         </div>
         <div className="ev-scene">
           <p className="ev-time ev-in">Another Thursday, 7:40 pm</p>

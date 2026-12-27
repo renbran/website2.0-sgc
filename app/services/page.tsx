@@ -10,27 +10,16 @@ import SectionEyebrow from "@/components/ui/SectionEyebrow";
 import LivingCard from "@/components/ui/LivingCard";
 
 const DESCRIPTION =
-  "Odoo implementation and rescue, AI automation for finance, UAE Corporate Tax configuration, and financial reporting — fixed prices, published, no hidden fees.";
+  "Odoo implementation and support, real estate ERP, UAE e-invoicing, Corporate Tax and AI automation in Dubai. Straight answers, published prices.";
 
 export const metadata: Metadata = {
-  title: "Services — Odoo, AI Finance, UAE Tax & Outsourced Reporting",
+  title: "Odoo ERP & AI Automation Services in the UAE | Tachimao",
   description: DESCRIPTION,
   alternates: { canonical: "/services" },
   robots: { index: true, follow: true },
-  keywords: [
-    "Tachimao services",
-    "Odoo services UAE",
-    "AI finance services Dubai",
-    "UAE corporate tax compliance service",
-    "Odoo rescue Dubai",
-    "outsourced financial reporting UAE",
-    "Odoo implementation UAE",
-    "UAE mid-market ERP services",
-    "Odoo consultant services Dubai",
-    "finance operations audit UAE",
-  ],
+  keywords: ["Odoo services UAE", "Odoo ERP implementation Dubai", "Odoo support Dubai", "AI automation services Dubai", "real estate ERP software Dubai", "Odoo e-invoicing UAE", "corporate tax UAE Odoo"],
   openGraph: {
-    title: "Services — Tachimao",
+    title: "Odoo ERP & AI Automation Services in the UAE | Tachimao",
     description: DESCRIPTION,
     url: "https://tachimao.com/services",
     type: "website",
@@ -41,51 +30,51 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Services — Tachimao",
+    title: "Odoo ERP & AI Automation Services in the UAE | Tachimao",
     description: DESCRIPTION,
     images: ["/opengraph-image"],
   },
   other: {
     datePublished: "2026-09-02",
-    dateModified: "2026-12-26",
+    dateModified: "2026-12-27",
   },
 };
 
 const SERVICES = [
   {
     slug: "odoo-real-estate-brokerage-dubai",
-    question: "What is the best ERP setup for a Dubai real estate brokerage?",
-    summary: "Keep your CRM and add Odoo for deals, invoicing and commissions. Two client results and published prices.",
+    question: "What is the best real estate ERP software in Dubai?",
+    summary: "Keep your real estate CRM. Add Odoo for deals, invoices and commissions. Two client results, real prices.",
   },
   {
     slug: "uae-e-invoicing-odoo",
     question: "How do you get Odoo ready for UAE e-invoicing?",
-    summary: "The 2027 dates, the current fines under Cabinet Decision 173 of 2026, and what Odoo does and does not do.",
+    summary: "The 2027 deadlines, the fines, and what Odoo e-invoicing can and cannot do for you.",
   },
   {
     slug: "odoo-implementation-uae",
     question: "How much does Odoo implementation cost in the UAE?",
-    summary: "Fixed pricing: AED 14,000 foundation, mandatory 20%/year AMC, and an AED 875/month subscription tier.",
+    summary: "From AED 14,000 for a standard Odoo setup, with 20% yearly care, or hosted from AED 875 a month.",
   },
   {
     slug: "odoo-implementation-rescue",
     question: "How do you fix a failed Odoo implementation?",
-    summary: "A 6-stage recovery methodology: Stabilize, Audit, Recovery Plan, Rescue/Rebuild, Validate, Handover.",
+    summary: "Odoo support for broken or half-finished projects. Six steps, from stopping the damage to handing it back.",
   },
   {
     slug: "ai-automation-finance",
-    question: "Which finance tasks can AI automate in 2026?",
-    summary: "Invoice extraction, document summarization, and decision routing — each with a defined human-review tier.",
+    question: "Which accounting and finance tasks can AI automate?",
+    summary: "AI reads invoices, sums up documents and sends approvals to the right desk. A person checks the work.",
   },
   {
     slug: "uae-corporate-tax-compliance",
     question: "How do you configure UAE Corporate Tax in Odoo?",
-    summary: "0% to AED 375,000, 9% above it, Small Business Relief, and QFZP income segregation — built in, not bolted on.",
+    summary: "0% up to AED 375,000 and 9% above it. How rates, Small Business Relief and free zone income are set up in Odoo.",
   },
   {
     slug: "outsourced-financial-reporting",
     question: "What does outsourced financial reporting cost in Dubai?",
-    summary: "No standalone retainer — reporting is built into Implementation and kept current under the AMC.",
+    summary: "No separate monthly fee. Your reports are built into the Odoo setup and kept current every year.",
   },
 ];
 
@@ -112,11 +101,12 @@ export default function ServicesIndexPage() {
             style={{ fontFamily: "var(--font-fraunces)" }}
             className="mt-3 text-[clamp(2rem,4.5vw,3.5rem)] font-bold leading-[1.1] text-[var(--sgc-text-primary)]"
           >
-            Answers, not brochures.
+            Odoo ERP services in the UAE.{" "}
+            <span className="block">Straight answers. Fixed prices.</span>
           </h1>
           <p className="mt-4 max-w-2xl text-[1.05rem] leading-[1.7] text-[var(--sgc-text-muted)]">
-            The questions we actually get asked in Discovery, answered in full — with published prices
-            and figures sourced from real client engagements.
+            Seven questions UAE companies ask us about Odoo, ERP software, tax and AI automation. Each one
+            answered in full, with prices and real client figures.
           </p>
 
           <div className="mt-12 grid gap-4 sm:grid-cols-2">

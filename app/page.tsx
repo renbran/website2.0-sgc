@@ -1,28 +1,15 @@
 import type { Metadata } from "next";
 
-const TITLE = "Tachimao — Odoo & AI Automation for UAE Businesses";
+const TITLE = "Odoo ERP in Dubai, UAE | ERP Software & AI | Tachimao";
 const DESCRIPTION =
-  "Practitioner-led Odoo ERP and AI implementation for UAE mid-market firms. Finance-led, diagnosis-first, fixed price and timeline.";
+  "Odoo ERP for UAE companies: accounting, VAT, e-invoicing, CRM, HR and AI in one system. Fixed price from AED 14,000. Ask once. Know at once.";
 
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   alternates: { canonical: "/" },
   robots: { index: true, follow: true },
-  keywords: [
-    "Odoo implementation UAE",
-    "Odoo ERP Dubai",
-    "AI finance automation UAE",
-    "Odoo rescue Dubai",
-    "UAE corporate tax compliance",
-    "outsourced financial reporting Dubai",
-    "ERP implementation mid-market UAE",
-    "Odoo consultant Dubai",
-    "UAE mid-market ERP",
-    "practitioner-led Odoo UAE",
-    "CFO advisory UAE",
-    "free operational diagnostic UAE",
-  ],
+  keywords: ["Odoo ERP Dubai", "Odoo UAE", "ERP software UAE", "ERP system UAE", "Odoo implementation Dubai", "Odoo consultants in Dubai", "real estate ERP software Dubai", "accounting software UAE", "Odoo e-invoicing UAE", "AI automation Dubai"],
   openGraph: {
     title: TITLE,
     description: DESCRIPTION,
