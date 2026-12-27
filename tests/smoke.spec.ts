@@ -21,6 +21,7 @@ test.describe("public routes", () => {
     "/case-studies/uae-brokerage-445-roi",
     "/case-studies/construction-erp-vat-readiness",
     "/services/uae-e-invoicing-odoo",
+    "/services/independent-odoo-consultant-dubai",
     "/services/odoo-real-estate-brokerage-dubai",
   ]) {
     test(`${path} returns 200`, async ({ page }) => {

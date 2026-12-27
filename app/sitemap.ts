@@ -4,7 +4,7 @@ import type { MetadataRoute } from "next";
 // entry for a route when its content materially changes; untouched routes keep
 // their true date instead of claiming every deploy changed them.
 const UPDATED: Record<string, string> = {
-  "/": "2026-12-26",
+  "/": "2026-12-27",
   "/pricing": "2026-12-26",
   "/accounting": "2026-12-26",
   "/case-studies": "2026-12-26",
@@ -14,10 +14,11 @@ const UPDATED: Record<string, string> = {
   "/about": "2026-12-27",
   "/contact": "2026-12-26",
   "/diagnostic": "2026-12-26",
-  "/services": "2026-12-26",
-  "/services/odoo-implementation-uae": "2026-12-26",
-  "/services/odoo-real-estate-brokerage-dubai": "2026-12-26",
-  "/services/uae-e-invoicing-odoo": "2026-12-26",
+  "/services": "2026-12-27",
+  "/services/odoo-implementation-uae": "2026-12-27",
+  "/services/odoo-real-estate-brokerage-dubai": "2026-12-27",
+  "/services/uae-e-invoicing-odoo": "2026-12-27",
+  "/services/independent-odoo-consultant-dubai": "2026-12-27",
   "/services/odoo-implementation-rescue": "2026-12-26",
   "/services/ai-automation-finance": "2026-12-26",
   "/services/uae-corporate-tax-compliance": "2026-12-26",
@@ -52,6 +53,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     entry("/services/odoo-implementation-uae", 0.9, "monthly"),
     entry("/services/odoo-real-estate-brokerage-dubai", 0.9, "monthly"),
     entry("/services/uae-e-invoicing-odoo", 0.9, "monthly"),
+    entry("/services/independent-odoo-consultant-dubai", 0.9, "monthly"),
     entry("/services/odoo-implementation-rescue", 0.8, "monthly"),
     entry("/services/ai-automation-finance", 0.8, "monthly"),
     entry("/services/uae-corporate-tax-compliance", 0.8, "monthly"),

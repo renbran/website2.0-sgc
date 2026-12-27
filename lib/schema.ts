@@ -232,6 +232,7 @@ export function articleSchema(s: {
   headline: string;
   summary: string;
   slug: string;
+  image?: string;
   authorName: string;
   authorHref: string;
   publishedDate: string;
@@ -249,7 +250,7 @@ export function articleSchema(s: {
     headline: s.headline,
     description: s.summary,
     url: `${BASE}/services/${s.slug}`,
-    image: `${BASE}/opengraph-image`,
+    image: `${BASE}${s.image ?? "/opengraph-image"}`,
     author: {
       "@type": "Organization",
       name: s.authorName,

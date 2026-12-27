@@ -104,6 +104,7 @@ export default function AiAutomationFinancePage() {
             headline: TITLE,
             summary: DESCRIPTION,
             slug: "ai-automation-finance",
+            image: "/images/services/receipt-photo.webp",
             authorName: "Tachimao",
             authorHref: "/about",
             publishedDate: "2026-09-02",
@@ -114,6 +115,7 @@ export default function AiAutomationFinancePage() {
       <ServiceArticle
         eyebrow="AI AUTOMATION · FINANCE OPERATIONS"
         h1={TITLE}
+        photo={{ name: "receipt-photo", alt: "A woman in an abaya takes a phone photo of a paper receipt at her desk" }}
         answerBlock="The finance tasks worth automating in 2026 are the repetitive, well-defined ones: invoice and purchase-order data extraction, contract and report summarization, low-risk approval routing, and forecasting. Each is assigned a risk tier that determines how much human review it gets before anything happens — from periodic sampling up to mandatory 100% approval."
         shortAnswer={[
           "Data extraction (invoices, POs, IDs): AED 0.05/document, 100% human review before action",
@@ -128,6 +130,7 @@ export default function AiAutomationFinancePage() {
           },
           {
             question: "What can actually run with light human oversight?",
+            photo: { name: "home-on-time", alt: "A tidy desk and empty chair in the evening, with the Dubai skyline outside" },
             answer:
               "Semantic search over your own documents (periodic sampling), an internal FAQ chatbot (5% weekly sampling), and code-generation assistance for your dev team (code review as the check) — all Tier 1.",
           },

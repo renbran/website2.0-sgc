@@ -1,11 +1,20 @@
+import Image from "next/image";
 import GoldDrawIn from "@/components/ui/GoldDrawIn";
 import CtaButton from "@/components/ui/CtaButton";
+import RevealOnScroll from "@/components/ui/RevealOnScroll";
+
+/** Files live in public/images/services, 16:9. */
+export interface ServicePhoto {
+  name: string;
+  alt: string;
+}
 
 export interface ServiceSection {
   question: string;
   answer: string;
   detail?: string;
   table?: ComparisonTable;
+  photo?: ServicePhoto;
 }
 
 export interface ServiceFaq {
@@ -22,6 +31,7 @@ export interface ServiceArticleProps {
   eyebrow: string;
   h1: string;
   answerBlock: string;
+  photo: ServicePhoto;
   shortAnswer: string[];
   sections: ServiceSection[];
   comparisonTable?: ComparisonTable;
@@ -43,6 +53,26 @@ function formatDate(iso: string) {
     day: "numeric",
     timeZone: "UTC",
   });
+}
+
+function Photo({ photo, eager = false }: { photo: ServicePhoto; eager?: boolean }) {
+  return (
+    <Image
+      src={`/images/services/${photo.name}.webp`}
+      alt={photo.alt}
+      width={1600}
+      height={900}
+      loading={eager ? "eager" : "lazy"}
+      sizes="(max-width: 767px) 100vw, 720px"
+      className="aspect-video w-full rounded-2xl object-cover"
+    />
+  );
+}
+
+/** Official Odoo logo, unaltered. Never use the "Odoo Partner" badges: partners only. */
+function OdooLogo({ height }: { height: number }) {
+  // eslint-disable-next-line @next/next/no-img-element
+  return <img src="/images/odoo-logo.svg" alt="Odoo" height={height} width={Math.round((height * 919) / 495)} loading="lazy" className="shrink-0" />;
 }
 
 function DataTable({ table }: { table: ComparisonTable }) {
@@ -85,6 +115,7 @@ export default function ServiceArticle({
   eyebrow,
   h1,
   answerBlock,
+  photo,
   shortAnswer,
   sections,
   comparisonTable,
@@ -121,6 +152,10 @@ export default function ServiceArticle({
           {answerBlock}
         </p>
 
+        <div className="mt-8">
+          <Photo photo={photo} eager />
+        </div>
+
         {/* Short-answer summary box */}
         <div className="mt-6 rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-6">
           <p
@@ -148,6 +183,13 @@ export default function ServiceArticle({
           <span>· Updated {formatDate(updatedDate)}</span>
         </div>
 
+        <div className="mt-6 flex items-center gap-4 border-y border-[var(--border)] py-3">
+          <OdooLogo height={56} />
+          <p className="text-[0.82rem] leading-[1.5] text-[var(--sgc-text-muted)]">
+            The software we work with. Odoo is a trademark of Odoo S.A. Tachimao is independent and not an official Odoo partner.
+          </p>
+        </div>
+
         {/* Sub-question sections */}
         <div className="mt-12 space-y-10">
           {sections.map((s) => (
@@ -163,6 +205,11 @@ export default function ServiceArticle({
               </p>
               {s.detail && (
                 <p className="mt-3 text-[0.95rem] leading-[1.75] text-[var(--sgc-text-muted)]">{s.detail}</p>
+              )}
+              {s.photo && (
+                <RevealOnScroll className="mt-6">
+                  <Photo photo={s.photo} />
+                </RevealOnScroll>
               )}
               {s.table && (
                 <div className="mt-5">
@@ -215,14 +262,34 @@ export default function ServiceArticle({
             >
               Sources
             </h2>
-            <ul className="mt-4 list-disc space-y-2 pl-5 text-[0.9rem] leading-[1.6] text-[var(--sgc-text-muted)]">
-              {sources.map((s) => (
-                <li key={s.href}>
-                  <a href={s.href} target="_blank" rel="noopener" className="text-[var(--accent)] hover:underline">
-                    {s.label}
-                  </a>
-                </li>
-              ))}
+            <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+              {sources.map((s) => {
+                const host = new URL(s.href).hostname.replace(/^www\./, "");
+                return (
+                  <li key={s.href}>
+                    <a
+                      href={s.href}
+                      target="_blank"
+                      rel="noopener"
+                      className="flex h-full items-center gap-4 rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-4 transition-colors hover:border-[var(--accent-strong)]"
+                    >
+                      <span className="flex w-16 shrink-0 items-center justify-center">
+                        {host === "odoo.com" ? (
+                          <OdooLogo height={34} />
+                        ) : (
+                          <span aria-hidden className="flex h-11 w-11 items-center justify-center rounded-full bg-[var(--accent)] text-[1.05rem] font-bold text-white">
+                            {host[0].toUpperCase()}
+                          </span>
+                        )}
+                      </span>
+                      <span className="min-w-0">
+                        <span className="block text-[0.9rem] font-semibold leading-[1.45] text-[var(--sgc-text-primary)]">{s.label}</span>
+                        <span className="mt-1 block text-[0.78rem] text-[var(--sgc-text-muted)]">{host}</span>
+                      </span>
+                    </a>
+                  </li>
+                );
+              })}
             </ul>
           </section>
         )}

@@ -53,6 +53,7 @@ ${ORG.serviceArea.join(", ")}
 - Odoo implementation cost: ${ORG.url}/services/odoo-implementation-uae
 - Odoo for real estate brokerages: ${ORG.url}/services/odoo-real-estate-brokerage-dubai
 - UAE e-invoicing in Odoo (dates, current fines): ${ORG.url}/services/uae-e-invoicing-odoo
+- Odoo partner or independent consultant (fixed price vs hour packs): ${ORG.url}/services/independent-odoo-consultant-dubai
 - Odoo implementation rescue: ${ORG.url}/services/odoo-implementation-rescue
 - AI automation for finance: ${ORG.url}/services/ai-automation-finance
 - UAE Corporate Tax in Odoo: ${ORG.url}/services/uae-corporate-tax-compliance

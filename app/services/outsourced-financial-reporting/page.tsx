@@ -95,6 +95,7 @@ export default function OutsourcedFinancialReportingPage() {
             headline: TITLE,
             summary: DESCRIPTION,
             slug: "outsourced-financial-reporting",
+            image: "/images/services/reading-the-report.webp",
             authorName: "Tachimao",
             authorHref: "/about",
             publishedDate: "2026-09-02",
@@ -105,6 +106,7 @@ export default function OutsourcedFinancialReportingPage() {
       <ServiceArticle
         eyebrow="FINANCIAL REPORTING · DUBAI"
         h1={TITLE}
+        photo={{ name: "reading-the-report", alt: "A business owner reads a short printed report by the window with a coffee" }}
         answerBlock="We don't sell outsourced financial reporting as a separate monthly retainer. Management reporting and dashboards are built during Implementation (AED 14,000, or AED 24,000 with customization) and kept current under the mandatory AMC (20% of the implementation price, annually) — so the real cost is the same as any other Odoo build, not a bolt-on fee."
         shortAnswer={[
           "No standalone reporting retainer — it's built into Implementation and kept current under the AMC",
@@ -119,6 +121,7 @@ export default function OutsourcedFinancialReportingPage() {
           },
           {
             question: "What does a real deployment's reporting scope look like?",
+            photo: { name: "numbers-table", alt: "Two colleagues review figures at a table beside a wall chart" },
             answer:
               "The signed brokerage engagement included management and financial reporting dashboards alongside finance, invoicing, brokerage lifecycle, and HR — connected into a single digital record per deal, not a separate reporting workstream.",
             detail:

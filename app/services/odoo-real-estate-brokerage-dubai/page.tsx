@@ -67,6 +67,7 @@ export default function Page() {
             headline: H1,
             summary: DESCRIPTION,
             slug: SLUG,
+            image: "/images/services/handing-over-keys.webp",
             authorName: "Tachimao",
             authorHref: "/about",
             publishedDate: DATE,
@@ -77,6 +78,7 @@ export default function Page() {
       <ServiceArticle
         h1={H1}
         eyebrow="REAL ESTATE BROKERAGE · DUBAI"
+        photo={{ name: "handing-over-keys", alt: "A real estate agent hands apartment keys to a smiling couple in Dubai Marina" }}
         answerBlock="For most Dubai brokerages, the setup that works is to keep the CRM agents already use and add Odoo behind it for deals, invoicing, commissions and accounting. The gain comes from linking each deal to its invoice, payment and commission, because that is where money and time are lost."
         shortAnswer={[
           "A ~900-agent Dubai brokerage recovered AED 72M in uncollected invoices over seven months",
@@ -104,12 +106,25 @@ export default function Page() {
             detail: "Its 11-person back office was spending about 248 hours a week on repetitive administration before the project.",
           },
           {
+            question: "Does Odoo handle Ejari and RERA work?",
+            answer:
+              "Partly. Odoo can be set up to store Ejari numbers, contracts, permits and expiry dates, and to remind your team. The registration itself still happens on the official Dubai systems.",
+            detail:
+              "Ask any provider to show you the exact screen before you sign. If someone promises automatic filing, ask for proof from a live client.",
+          },
+          {
+            question: "Should I choose Odoo or property management software?",
+            photo: { name: "marina-towers", alt: "Dubai Marina apartment towers at blue hour" },
+            answer:
+              "Choose by where you lose money. If it is rent, units and maintenance, property software may fit better out of the box. If it is deals, invoices, commissions and accounts, Odoo fits better, because all four sit in one system.",
+          },
+          {
             question: "When is Odoo the wrong choice?",
             answer:
               "If you have a handful of agents and few deals a month, a CRM plus basic accounting is cheaper and enough. Odoo starts to pay off when commission splits, collections and reporting take up real staff time.",
           },
           {
-            question: "What should you ask any Odoo partner before signing?",
+            question: "What should you ask any Odoo company before signing?",
             answer:
               "Ask for a brokerage reference you can call, a fixed price in writing, who owns the code and data, how your commission rules will be tested, and what support costs after go-live.",
           },
@@ -127,6 +142,7 @@ export default function Page() {
           { label: "The AED 72M recovery case study", href: "/case-studies/dubai-brokerage-72m-recovered" },
           { label: "The 445% ROI case study", href: "/case-studies/uae-brokerage-445-roi" },
           { label: "Full pricing", href: "/pricing" },
+          { label: "Odoo partner or independent consultant", href: "/services/independent-odoo-consultant-dubai" },
           { label: "UAE e-invoicing in Odoo", href: "/services/uae-e-invoicing-odoo" },
         ]}
         faqs={faqs}
