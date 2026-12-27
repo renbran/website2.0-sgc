@@ -96,6 +96,7 @@ export default function OdooRescuePage() {
             headline: TITLE,
             summary: DESCRIPTION,
             slug: "odoo-implementation-rescue",
+            image: "/images/services/solving-together.webp",
             authorName: "Tachimao",
             authorHref: "/about",
             publishedDate: "2026-09-02",
@@ -106,6 +107,7 @@ export default function OdooRescuePage() {
       <ServiceArticle
         eyebrow="ODOO RESCUE · RECOVERY METHODOLOGY"
         h1={TITLE}
+        photo={{ name: "solving-together", alt: "Three colleagues work through a problem with notes on a glass wall" }}
         answerBlock="We fix a failed Odoo implementation through a six-stage recovery methodology: Stabilize the active damage, Audit the actual state of the system, decide a Recovery Plan (rescue, rebuild, or replace), execute it, Validate against your original requirements, and Handover to standard support — each stage producing a written deliverable before the next begins."
         shortAnswer={[
           "R0-R1: stop active damage, then run an independent audit — before any fix is proposed",
@@ -130,6 +132,7 @@ export default function OdooRescuePage() {
           },
           {
             question: "What happens in R3 through R5?",
+            photo: { name: "last-puzzle-piece", alt: "Hands place the last piece into a blue puzzle" },
             answer:
               "R3 executes the recovery plan — fixing critical issues, rebuilding broken modules, or replacing what can't be salvaged. R4 validates the recovered system against your original requirements with comprehensive testing. R5 hands the system over to the standard support model.",
           },

@@ -67,6 +67,7 @@ export default function Page() {
             headline: H1,
             summary: DESCRIPTION,
             slug: SLUG,
+            image: "/images/services/handing-over-keys.webp",
             authorName: "Tachimao",
             authorHref: "/about",
             publishedDate: DATE,
@@ -77,6 +78,7 @@ export default function Page() {
       <ServiceArticle
         h1={H1}
         eyebrow="REAL ESTATE BROKERAGE · DUBAI"
+        photo={{ name: "handing-over-keys", alt: "A real estate agent hands apartment keys to a smiling couple in Dubai Marina" }}
         answerBlock="For most Dubai brokerages, the setup that works is to keep the CRM agents already use and add Odoo behind it for deals, invoicing, commissions and accounting. The gain comes from linking each deal to its invoice, payment and commission, because that is where money and time are lost."
         shortAnswer={[
           "A ~900-agent Dubai brokerage recovered AED 72M in uncollected invoices over seven months",
@@ -112,6 +114,7 @@ export default function Page() {
           },
           {
             question: "Should I choose Odoo or property management software?",
+            photo: { name: "marina-towers", alt: "Dubai Marina apartment towers at blue hour" },
             answer:
               "Choose by where you lose money. If it is rent, units and maintenance, property software may fit better out of the box. If it is deals, invoices, commissions and accounts, Odoo fits better, because all four sit in one system.",
           },

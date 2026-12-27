@@ -71,6 +71,7 @@ export default function Page() {
             headline: H1,
             summary: DESCRIPTION,
             slug: SLUG,
+            image: "/images/services/honest-talk.webp",
             authorName: "Tachimao",
             authorHref: "/about",
             publishedDate: DATE,
@@ -81,6 +82,7 @@ export default function Page() {
       <ServiceArticle
         h1={H1}
         eyebrow="INDEPENDENT ODOO SPECIALISTS · DUBAI"
+        photo={{ name: "honest-talk", alt: "A business owner and a consultant talk at a table with the Dubai skyline behind them" }}
         answerBlock="Choose an independent Odoo consultant if you want a fixed price, open-source software and no pressure to buy licences. Choose an official Odoo partner if you want Odoo Enterprise sold and backed through Odoo's own programme. Either way, check one thing first: are you buying a finished result, or a number of hours?"
         shortAnswer={[
           "Tachimao is independent: fixed price from AED 14,000, agreed in writing",
@@ -104,6 +106,7 @@ export default function Page() {
           },
           {
             question: "Why can an independent team be more flexible?",
+            photo: { name: "open-source-table", alt: "A group of developers work together on laptops around a wooden table" },
             answer:
               "We have no licence target. Odoo sets its partner levels partly by new Enterprise users each year: 10 for Ready, 75 for Silver and 300 for Gold. We can suggest Community, Enterprise or neither, based on what you need.",
             detail:

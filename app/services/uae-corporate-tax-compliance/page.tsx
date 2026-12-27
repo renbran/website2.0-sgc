@@ -103,6 +103,7 @@ export default function CorporateTaxCompliancePage() {
             headline: TITLE,
             summary: DESCRIPTION,
             slug: "uae-corporate-tax-compliance",
+            image: "/images/services/tax-advisor-shop.webp",
             authorName: "Tachimao",
             authorHref: "/about",
             publishedDate: "2026-09-02",
@@ -113,6 +114,7 @@ export default function CorporateTaxCompliancePage() {
       <ServiceArticle
         eyebrow="COMPLIANCE · UAE CORPORATE TAX"
         h1={TITLE}
+        photo={{ name: "tax-advisor-shop", alt: "A tax advisor and a shop owner go through a folder in her home furnishings shop" }}
         answerBlock="UAE Corporate Tax runs at 0% on taxable income up to AED 375,000 and 9% above it, administered by the Federal Tax Authority. We configure Odoo's chart of accounts, tax rules, and fiscal positions to reflect your actual position — including Small Business Relief eligibility and Qualifying Free Zone Person income segregation — so your books match what you'll actually file, not a generic default."
         shortAnswer={[
           "0% up to AED 375,000 taxable income, 9% above it (non-QFZP)",
@@ -127,6 +129,7 @@ export default function CorporateTaxCompliancePage() {
           },
           {
             question: "Why does QFZP status need chart-of-accounts-level segregation?",
+            photo: { name: "separate-binders", alt: "A hand pulls one binder from a neat shelf of blue and grey binders" },
             answer:
               "Because the de-minimis limit — non-qualifying revenue capped at the lower of AED 5,000,000 or 5% of total revenue — has to be monitored continuously, not discovered at year-end. If it's not built into how transactions are coded from day one, you're reconstructing the split retroactively under time pressure.",
           },

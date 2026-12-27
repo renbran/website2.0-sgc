@@ -71,6 +71,7 @@ export default function Page() {
             headline: H1,
             summary: DESCRIPTION,
             slug: SLUG,
+            image: "/images/services/last-paper-invoices.webp",
             authorName: "Tachimao",
             authorHref: "/about",
             publishedDate: DATE,
@@ -81,6 +82,7 @@ export default function Page() {
       <ServiceArticle
         h1={H1}
         eyebrow="UAE E-INVOICING · ODOO"
+        photo={{ name: "last-paper-invoices", alt: "An accountant lifts the last paper invoices from a tray while a colleague works on a laptop" }}
         answerBlock="Getting Odoo ready for UAE e-invoicing takes three things: appoint an Accredited Service Provider, configure Odoo to produce invoices in the PINT AE format, and clean the customer and tax data those invoices carry. Businesses with revenue of AED 50 million or more must be live by 1 January 2027; smaller businesses by 1 July 2027."
         shortAnswer={[
           "Revenue of AED 50M or more: provider appointed by 30 October 2026, live by 1 January 2027",
@@ -132,6 +134,7 @@ export default function Page() {
           },
           {
             question: "What should be fixed in Odoo first?",
+            photo: { name: "paper-or-laptop", alt: "A tall stack of paper invoices beside a laptop" },
             answer:
               "Start with data. Check that every business customer has a correct tax registration number and address, that each tax code maps to the right VAT treatment, and that credit notes always reference the original invoice. Then connect the provider and test before going live.",
             detail:

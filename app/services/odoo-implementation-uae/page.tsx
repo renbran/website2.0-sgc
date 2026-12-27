@@ -111,6 +111,7 @@ export default function OdooImplementationCostPage() {
             headline: TITLE,
             summary: DESCRIPTION,
             slug: "odoo-implementation-uae",
+            image: "/images/services/comparing-quotes.webp",
             authorName: "Tachimao",
             authorHref: "/about",
             publishedDate: "2026-09-02",
@@ -121,6 +122,7 @@ export default function OdooImplementationCostPage() {
       <ServiceArticle
         eyebrow="ODOO IMPLEMENTATION · PRICING"
         h1={TITLE}
+        photo={{ name: "comparing-quotes", alt: "A finance manager and an Emirati colleague compare two printed quotes in a Dubai office" }}
         answerBlock="Odoo implementation in the UAE costs AED 14,000 with Tachimao for a standard setup, or AED 24,000 with customization. Yearly care adds 20%. Across the UAE, published guides put small projects between AED 4,000 and AED 60,000, and large ones above AED 150,000. Licences, hosting and VAT are usually separate."
         shortAnswer={[
           "Standard setup: AED 14,000, fixed price",
@@ -147,6 +149,7 @@ export default function OdooImplementationCostPage() {
           },
           {
             question: "What will I pay in the first year?",
+            photo: { name: "first-year-budget", alt: "A calculator, coins, a pen and an open notebook on a desk" },
             answer:
               "Add the setup and the first year of care. Setup prices leave out licences and hosting. The subscription is hosted and includes five users. All prices are before 5% VAT.",
             table: {
