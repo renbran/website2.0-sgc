@@ -35,7 +35,7 @@ export function initLenis(): Lenis | null {
   if (typeof window === "undefined") return null;
   if (lenis) return lenis;
 
-  lenis = new Lenis({ lerp: 0.08 });
+  lenis = new Lenis({ lerp: 0.1 });
 
   // Drive Lenis from a plain rAF (previously gsap.ticker). This keeps smooth
   // scrolling working while GSAP loads lazily below.
@@ -49,11 +49,19 @@ export function initLenis(): Lenis | null {
   // component that creates a ScrollTrigger awaits the same import, so no
   // trigger exists until this has run.
   void (async () => {
-    const { ScrollTrigger } = await loadGsap();
+    const { gsap, ScrollTrigger } = await loadGsap();
     if (!lenis) return; // destroyed before the import resolved
     const onScroll = () => ScrollTrigger.update();
     lenis.on("scroll", onScroll);
-    detachScrollSync = () => lenis?.off("scroll", onScroll);
+    // From here GSAP's clock drives Lenis too: with two clocks, the page and the
+    // animations land on different frames and the motion shakes.
+    cancelAnimationFrame(rafId);
+    const tick = (time: number) => lenis?.raf(time * 1000);
+    gsap.ticker.add(tick);
+    detachScrollSync = () => {
+      gsap.ticker.remove(tick);
+      lenis?.off("scroll", onScroll);
+    };
 
     // iOS Safari: route scroll through GSAP's normalized touch handler so
     // rubber-band overscroll doesn't break ScrollTrigger progress. Safe

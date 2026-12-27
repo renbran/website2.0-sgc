@@ -38,59 +38,40 @@ export const metadata: Metadata = {
   },
   other: {
     datePublished: "2026-09-02",
-    dateModified: "2026-12-26",
+    dateModified: "2026-12-27",
   },
 };
 
-// Section: Imports
+// The homepage opens with a story that scrolling plays: one question, six answers, then
+// one. After it: how a deal moves through the system, client results, a floor-by-floor
+// tour of what we fix, how we work, prices and questions.
+// The previous 3D sections stay in components/ and are no longer loaded here.
+import "@/styles/home.css";
+import "@/styles/evening.css";
+import BuildingTour from "@/components/home/BuildingTour";
+import ClientResults from "@/components/home/ClientResults";
+import DealStory from "@/components/home/DealStory";
+import EveningStory from "@/components/home/EveningStory";
+import { ContactRail, HowWeWork, Prices, Questions, Talk } from "@/components/home/HomeSections";
+import ScrollEffects from "@/components/home/ScrollEffects";
 import Footer from "@/components/Footer";
-import DiamondScrollHero from "@/components/Hero/DiamondScrollHero";
 import Navbar from "@/components/Navbar";
-import HelixToShieldTransition from "@/components/transitions/HelixToShieldTransition";
-import CaseStudySection from "@/components/sections/CaseStudySection";
-import MetricsFactBlock from "@/components/seo/MetricsFactBlock";
-import CommercialModelSection from "@/components/sections/CommercialModelSection";
-import ContactSection from "@/components/sections/ContactSection";
-import PricingSection from "@/components/sections/PricingSection";
-import ProblemSection from "@/components/sections/ProblemSection";
-import SolutionSection from "@/components/sections/SolutionSection";
-import SectionEight from "@/components/sections/SectionEight";
-import FaqSection from "@/components/sections/FaqSection";
-import ShieldSection from "@/components/Shield/ShieldSection";
-import FinaleConvergenceSection from "@/components/Finale/FinaleConvergenceSection";
-import DiagnosisScrubHero from "@/components/sections/diagnosis-scrub-hero";
-
-// Note: SectionOne–Seven were verbatim duplicates of the helix diamond captions
-// and have been removed (Phase 1 collapse). SectionEight is retained as the
-// Rescue-Audit CTA beat; render order below is Finale → SectionEight → FAQ →
-// Contact (the FAQ sits between the letter and the contact block).
-// CredentialRow, FounderSection, LeadershipSection, and AwardsCarousel have all
-// been removed from this layout (founder direction 2026-09-02: public site
-// carries no founder names, no credential strip, no credential trophy reel).
-// Their components remain in the repo as dead code in case we ever need to
-// revive them as an anonymised team strip or an "our proof" page.
-// Organization/ProfessionalService + WebSite JSON-LD now lives once, site-wide,
-// in app/layout.tsx (lib/schema.ts) — no per-page duplicate here.
 
 export default function HomePage() {
   return (
-    <main id="main" className="relative min-h-screen w-full bg-[var(--sgc-gradient-bg)]">
+    <main id="main" className="tm-home">
       <Navbar />
-      <DiamondScrollHero />
-      <DiagnosisScrubHero />
-      <HelixToShieldTransition />
-      <ProblemSection />
-      <ShieldSection />
-      <SolutionSection />
-      <CaseStudySection />
-      <MetricsFactBlock />
-      <CommercialModelSection />
-      <PricingSection />
-      <FinaleConvergenceSection />
-      <SectionEight />
-      <FaqSection />
-      <ContactSection />
+      <EveningStory />
+      <DealStory />
+      <ClientResults />
+      <BuildingTour />
+      <HowWeWork />
+      <Prices />
+      <Questions />
+      <Talk />
       <Footer />
+      <ContactRail />
+      <ScrollEffects />
     </main>
   );
 }

@@ -229,3 +229,19 @@ body {
 :root[data-theme="light"] .brand-logo:not([data-over-dark]) {
   content: url("/images/diamonds/tachimao-nav-dark.png");
 }
+
+/* Dark bands inside the light theme (home hero, price band, the navbar over the
+   hero) put the dark role tokens back for everything inside them. */
+:root[data-theme="light"] .over-dark {
+  --bg: #071229;
+  --surface: #0C1B3A;
+  --surface-high: #15294F;
+  --border: #2B3F63;
+  --gold-gradient: linear-gradient(180deg, #E8EDF4, #B5C4DA);
+  --accent: #8BAFE4;
+  --text-primary: #E8EDF4;
+  --text-secondary: #C3CCDA;
+  --text-muted: #9AA6B8;
+  --sgc-text-primary: #E8EDF4;
+  --sgc-text-muted: rgba(232, 237, 244, 0.72);
+}

@@ -1,0 +1,89 @@
+import Image from "next/image";
+import { CASE_STUDIES } from "@/content/canonical-facts";
+
+const by = (id: string) => CASE_STUDIES.find((c) => c.id === id)!;
+
+// `left` is what remains out of every 100 after the change, from the same signed
+// case-study percentages: −80% leaves 20.
+const RESULTS = [
+  {
+    who: by("dubai-brokerage-900").publicLabel,
+    figure: "AED 72M",
+    says: "in unpaid invoices recovered in 7 months",
+    text: "Deals from 2020 to 2022 had never been fully collected. Linking the CRM, invoices and commissions showed the finance team exactly what was still owed.",
+    bars: [
+      { label: "Time spent reconciling accounts", left: 20 },
+      { label: "Commission disputes", left: 10 },
+    ],
+    art: "finance",
+    href: "/case-studies/dubai-brokerage-72m-recovered",
+  },
+  {
+    who: by("uae-brokerage-65").publicLabel,
+    figure: "2.2 months",
+    says: "for the system to pay for itself",
+    text: "Eleven back-office staff were losing about 248 hours a week to repeated typing. That time went back into sales support and collections.",
+    bars: [
+      { label: "Manual work", left: 25 },
+      { label: "Operating cost", left: 34 },
+      { label: "Billing errors", left: 10 },
+    ],
+    art: "sales",
+    href: "/case-studies/uae-brokerage-445-roi",
+  },
+  {
+    who: by("construction-government").publicLabel,
+    figure: "AED 10,000 to 12,000",
+    says: "of VAT overpayment avoided on each repeat filing",
+    text: "Spreadsheets and Zoho could not give the controls that government projects need. One system now tracks each project from start to finish.",
+    bars: [],
+    art: "operations",
+    href: "/case-studies/construction-erp-vat-readiness",
+  },
+] as const;
+
+export default function ClientResults() {
+  return (
+    <section className="tm-section tm-tint" aria-labelledby="results-heading" id="case-study">
+      <div className="tm-wrap">
+        <div className="tm-head">
+          <h2 id="results-heading">It worked for them. Here is the proof.</h2>
+          <p>From signed case studies. We keep client names private and arrange reference calls under NDA. The pictures on this page are illustrations, not client offices.</p>
+        </div>
+        {RESULTS.map((r) => (
+          <article key={r.href} className="tm-result">
+            <div className="tm-result-img">
+              <Image src={`/images/building/${r.art}.webp`} alt="" fill sizes="(max-width: 1023px) 180vw, 75vw" />
+            </div>
+            <div className="tm-result-body">
+              <h3>{r.who}</h3>
+              <p className="tm-figure">
+                <strong>{r.figure}</strong> {r.says}
+              </p>
+              <p>{r.text}</p>
+              {r.bars.length ? (
+                <div className="tm-bars">
+                  {r.bars.map((b) => (
+                    <div key={b.label}>
+                      <p>
+                        {b.label}
+                        <strong>{100 - b.left}% less</strong>
+                      </p>
+                      <div className="tm-bar">
+                        <span style={{ transform: `scaleX(${b.left / 100})` }} />
+                      </div>
+                    </div>
+                  ))}
+                  <small>Full bar: before. Blue: after.</small>
+                </div>
+              ) : null}
+              <a className="tm-link" href={r.href}>
+                Read the full story
+              </a>
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+  );
+}

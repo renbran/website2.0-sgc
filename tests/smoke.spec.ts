@@ -78,10 +78,10 @@ test.describe("conversion channels", () => {
     await expect(wa).toBeVisible();
   });
 
-  test("Contact section has 3 per-option WhatsApp links with prefill", async ({ page }) => {
+  test("Homepage WhatsApp links open with a prefilled message", async ({ page }) => {
     await page.goto("/");
     const waLinks = page.locator('a[href*="wa.me/971521985231"][href*="?text="]');
-    expect(await waLinks.count()).toBeGreaterThanOrEqual(3);
+    expect(await waLinks.count()).toBeGreaterThanOrEqual(2);
   });
 
   test("Footer Privacy and Terms route to real pages", async ({ page }) => {

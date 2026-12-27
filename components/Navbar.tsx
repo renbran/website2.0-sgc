@@ -106,15 +106,26 @@ export default function Navbar() {
   const reduced = useReducedMotion();
 
   useEffect(() => {
+    // The homepage story is dark for its whole length, so the bar stays dark over it.
+    // Measured once per page and on resize, never while scrolling.
+    let darkUntil = 80;
+    const measure = () => {
+      const stage = document.querySelector(".ev-stage");
+      const story = stage && getComputedStyle(stage).position === "sticky" ? stage.parentElement : null;
+      darkUntil = story ? story.offsetTop + story.offsetHeight - 90 : 80;
+    };
+    measure();
+    window.addEventListener("resize", measure);
     const handleScroll = () => {
-      setIsScrolled(window.scrollY > 80);
+      setIsScrolled(window.scrollY > darkUntil);
     };
     handleScroll();
     window.addEventListener("scroll", handleScroll, { passive: true });
     return () => {
       window.removeEventListener("scroll", handleScroll);
+      window.removeEventListener("resize", measure);
     };
-  }, []);
+  }, [pathname]);
 
   const isActive = (href: string): boolean => isActivePath(pathname, href);
 
@@ -144,10 +155,12 @@ export default function Navbar() {
     <>
       <nav
         aria-label="Primary"
-        className={`fixed left-0 top-0 z-50 h-20 w-full px-6 md:px-10 transition-all duration-300 ${
+        className={`fixed left-0 top-0 z-50 h-20 w-full px-6 md:px-10 transition-colors duration-300 ${
           isScrolled
-            ? "bg-[color-mix(in_srgb,var(--bg)_72%,transparent)] backdrop-blur-xl"
-            : "bg-transparent"
+            ? "bg-[var(--bg)]"
+            : pathname === "/"
+              ? "over-dark bg-transparent"
+              : "bg-transparent"
         }`}
       >
         <div className="mx-auto flex h-full max-w-[1600px] items-center justify-between">
