@@ -9,7 +9,7 @@ import ServiceArticle from "@/components/services/ServiceArticle";
 const SLUG = "construction-erp-software-uae";
 const H1 = "What Should Construction ERP Software Do for a UAE Contractor?";
 const DESCRIPTION =
-  "Construction ERP software for UAE contractors, built on Odoo. BOQ, site store, subcontractor certificates, client billing and retention in one place.";
+  "Construction ERP software for UAE contractors, built on Odoo. BOQ, budget, variations, site store, subcontractors, billing and retention.";
 const DATE = "2026-12-27";
 
 export const metadata: Metadata = {
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   description: DESCRIPTION,
   alternates: { canonical: `/services/${SLUG}` },
   robots: { index: true, follow: true },
-  keywords: ["construction ERP software UAE", "Odoo construction Dubai", "contractor ERP UAE", "BOQ software Dubai", "subcontractor payment certificate software", "retention tracking construction UAE"],
+  keywords: ["construction ERP software UAE", "Odoo construction Dubai", "contractor ERP UAE", "BOQ software Dubai", "subcontractor payment certificate software", "retention tracking construction UAE", "construction budget control software", "variation order software UAE"],
   openGraph: {
     title: H1,
     description: DESCRIPTION,
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "How much does construction ERP software cost in the UAE?",
-    a: "With Tachimao, BOQ and client billing cost AED 22,000 to set up, including the Odoo base. The full contractor package costs AED 30,000. Yearly care is 20% of the setup price, so the full package comes to AED 36,000 in the first year. Prices exclude 5% VAT.",
+    a: "With Tachimao, BOQ and client billing cost AED 22,000 to set up, including the Odoo base. The full contractor package costs AED 34,000. Yearly care is 20% of the setup price, so the full package comes to AED 40,800 in the first year. Prices exclude 5% VAT.",
   },
   {
     q: "Can we keep our BOQ in Excel?",
@@ -45,6 +45,10 @@ const faqs = [
   {
     q: "Does it work for a small contractor?",
     a: "If you run one or two small jobs at a time, accounting software and a good spreadsheet may be enough. It starts to pay off with several sites, several subcontractors and retention held on both sides.",
+  },
+  {
+    q: "Does it connect to Primavera or MS Project?",
+    a: "Not today. Phases, planned dates and progress are kept in Odoo, but there is no Gantt chart and no live link to Primavera or MS Project. Many contractors keep their planning tool and use Odoo for cost, purchasing and billing.",
   },
   {
     q: "Is VAT on retention handled?",
@@ -87,7 +91,7 @@ export default function Page() {
         shortAnswer={[
           "One BOQ controls the store, the subcontractors and the client bill",
           "Retention and advances are tracked on both sides: what you hold and what is held from you",
-          "Start with BOQ and client billing for AED 22,000, or take the full contractor package for AED 30,000",
+          "Start with BOQ and client billing for AED 22,000, or take the full contractor package for AED 34,000",
         ]}
         sections={[
           {
@@ -104,12 +108,21 @@ export default function Page() {
             table: {
               headers: ["Someone tries to", "The system"],
               rows: [
+                ["Order above the budget of a phase", "Stops the order; only an administrator can let it through, on record"],
                 ["Issue more material than the BOQ allows", "Refuses the store issue"],
                 ["Certify or bill more than the BOQ quantity", "Refuses the certificate or bill"],
                 ["Bill a phase with a failed quality check", "Holds it until the defect is fixed"],
                 ["Approve a subcontractor certificate too early", "Waits for the consultant's sign-off"],
+                ["Hand over with quality checks still open", "Waits until they are closed"],
               ],
             },
+          },
+          {
+            question: "How do budget and variations stay under control?",
+            answer:
+              "Enter your cost and a markup, and the system sets the tender price. Each phase then shows its budget, what is ordered, what is spent and what is left, including labour and equipment hours.",
+            detail:
+              "When the client changes the work, you price a variation and print it for signature. Once approved, it updates the BOQ, the contract value and the end date together. An approved BOQ cannot be changed any other way without a new revision.",
           },
           {
             question: "How does client billing with retention work?",
@@ -126,9 +139,16 @@ export default function Page() {
             },
           },
           {
+            question: "What happens at handover?",
+            answer:
+              "The defects period starts and the retention gets its due dates: half at handover, half when the defects period ends. You get a reminder before each date, for your client and for every subcontractor.",
+            detail:
+              "Bonds, bank guarantees and insurance sit on the project too, with a reminder 30 days before they expire.",
+          },
+          {
             question: "How much does each module cost?",
             answer:
-              "You pay for the parts you need and add the rest later. Take all five contractor modules with the base and you pay AED 30,000 instead of AED 34,000.",
+              "You pay for the parts you need and add the rest later. Take all six contractor modules with the base and you pay AED 34,000 instead of AED 40,000.",
             table: {
               headers: ["Module", "Setup price"],
               rows: [
@@ -138,7 +158,8 @@ export default function Page() {
                 ["Subcontractors and payment certificates", "AED 4,000"],
                 ["Site store with BOQ limits", "AED 4,000"],
                 ["Site diary, quality and safety", "AED 4,000"],
-                ["Full contractor package: all of the above", "AED 30,000"],
+                ["Project control: budget, variations, guarantees and handover (needs billing, subcontractors and site store)", "AED 6,000"],
+                ["Full contractor package: all of the above", "AED 34,000"],
                 ["For developers: project cost plan", "AED 6,000"],
                 ["For developers: escrow tracking", "AED 8,000"],
               ],
