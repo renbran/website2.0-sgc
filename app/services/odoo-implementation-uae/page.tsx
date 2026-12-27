@@ -43,28 +43,32 @@ export const metadata: Metadata = {
 
 const faqs = [
   {
-    q: "Does the AED 14,000 foundation include module licenses?",
-    a: "No. The foundation covers Discovery, configuration, UAT, training, and hypercare on the base build. Third-party module licenses, custom app development, and hardware/hosting are scoped and quoted separately per the Commercial Schedule.",
+    q: "What does Odoo cost in the first year?",
+    a: "With Tachimao, AED 16,800 for a standard setup or AED 28,800 with customization. That is the implementation price plus the first year of care at 20%. Licences, hosting and 5% VAT come on top.",
   },
   {
-    q: "How long does a typical implementation take?",
-    a: "It depends on scope, decided in Discovery. For reference, our signed engagement with a 900-agent Dubai brokerage — Bitrix–Odoo 17 integration, automated commission engine, property management — was delivered in an intensive 6-7 weeks, including weekend work to meet an urgent deadline.",
+    q: "Are Odoo licences included in the AED 14,000?",
+    a: "No. The price covers the work: planning, setup, testing, training and support after launch. Odoo Enterprise or other paid licences, hosting and custom apps are listed separately in your quote before you sign.",
   },
   {
-    q: "Can I cancel the Subscription layer?",
-    a: "Yes. The Subscription has no fixed end date and continues until cancelled per your Order Form. Accounts move through defined states (Active, Grace, Read-only, Archive) rather than an abrupt cutoff, and your data is never held hostage on cancellation.",
+    q: "How long does an Odoo implementation take?",
+    a: "It depends on the scope, which we agree in Discovery. As an example, a 900-agent Dubai brokerage went live in 6 to 7 weeks, with a Bitrix connection, automatic commissions and property management. That was an urgent project and included weekend work.",
   },
   {
-    q: "Who owns the system and the data after go-live?",
-    a: "You do. The platform runs on an open-source Odoo core in your own instance; your data is yours regardless of whether you continue the AMC or Subscription afterward.",
+    q: "Can I rent Odoo instead of buying a full setup?",
+    a: "Yes. The hosted subscription starts at AED 875 a month with five users, plus a one-time AED 1,500 start fee. It has no fixed end date and runs until you cancel under your order form.",
   },
   {
-    q: "Are these prices inclusive of VAT?",
-    a: "No. All prices are exclusive of 5% UAE VAT, added at invoicing.",
+    q: "Who owns the system and the data?",
+    a: "You do. The system runs on Odoo's open-source core in your own instance, and your data stays yours if you stop the yearly care or the subscription.",
   },
   {
-    q: "Why is the AMC mandatory rather than optional?",
-    a: "An unmaintained Odoo system decays into the same disconnected, error-prone state clients come to us to fix in the first place. The AMC funds patching, compliance updates, and priority support — go-live doesn't happen without one executed.",
+    q: "Do these prices include VAT?",
+    a: "No. UAE VAT of 5% is added on the invoice.",
+  },
+  {
+    q: "Why is yearly care required?",
+    a: "Odoo needs updates, fixes and changes when UAE rules change. The yearly fee is 20% of the implementation price and pays for that work and for priority support.",
   },
 ];
 
@@ -110,62 +114,102 @@ export default function OdooImplementationCostPage() {
             authorName: "Tachimao",
             authorHref: "/about",
             publishedDate: "2026-09-02",
-            updatedDate: "2026-12-26",
+            updatedDate: "2026-12-27",
           }),
         ])}
       />
       <ServiceArticle
         eyebrow="ODOO IMPLEMENTATION · PRICING"
         h1={TITLE}
-        answerBlock="Odoo implementation at Tachimao costs AED 14,000 for the Foundation tier, a standard setup without customization, or AED 24,000 for the Customized tier, scoped in Discovery. Every implementation carries a mandatory Annual Maintenance Contract priced at 20% of the implementation price per year — fixed, published, no hidden fees."
+        answerBlock="Odoo implementation in the UAE costs AED 14,000 with Tachimao for a standard setup, or AED 24,000 with customization. Yearly care adds 20%. Across the UAE, published guides put small projects between AED 4,000 and AED 60,000, and large ones above AED 150,000. Licences, hosting and VAT are usually separate."
         shortAnswer={[
-          "Foundation tier: AED 14,000, standard setup, fixed price",
-          "Customized tier: AED 24,000, customization scoped in Discovery; larger tiers on request",
-          "Mandatory AMC: 20% of the implementation price, billed annually",
+          "Standard setup: AED 14,000, fixed price",
+          "With customization: AED 24,000, scope agreed first",
+          "First year with care: AED 16,800 or AED 28,800, before licences, hosting and VAT",
+          "Rent instead: from AED 875 a month with five users",
         ]}
         sections={[
           {
-            question: "What's included in the AED 14,000 foundation?",
+            question: "What do other companies in the UAE charge?",
             answer:
-              "Discovery workshops and As-Is/To-Be mapping, Odoo configuration for the scoped module blocks, UAT scripts and user training, a cutover plan, and hypercare after go-live.",
+              "Prices vary a lot. These are the ranges three UAE Odoo guides published or updated in late 2026. They are estimates written by vendors, not quotes, and each one counts different work.",
+            table: {
+              headers: ["Company size", "Published range", "Published by"],
+              rows: [
+                ["Up to 10 users", "AED 4,000 to 7,700", "iVenture"],
+                ["1 to 10 users", "AED 8,000 to 20,000", "Penieltech"],
+                ["10 to 25 users", "AED 20,000 to 50,000", "Penieltech"],
+                ["Small business", "AED 20,000 to 60,000", "SDLC Corp"],
+                ["25 to 100 users", "AED 50,000 to 150,000", "Penieltech"],
+                ["Several companies or complex links", "AED 150,000 or more", "SDLC Corp"],
+              ],
+            },
+          },
+          {
+            question: "What will I pay in the first year?",
+            answer:
+              "Add the setup and the first year of care. Setup prices leave out licences and hosting. The subscription is hosted and includes five users. All prices are before 5% VAT.",
+            table: {
+              headers: ["Option", "How it adds up", "First year"],
+              rows: [
+                ["Standard setup", "AED 14,000 + AED 2,800 care", "AED 16,800"],
+                ["With customization", "AED 24,000 + AED 4,800 care", "AED 28,800"],
+                ["Hosted subscription, five users", "AED 875 x 12 months + AED 1,500 one-time start fee", "AED 12,000"],
+              ],
+            },
+          },
+          {
+            question: "What does the AED 14,000 include?",
+            answer:
+              "Planning workshops, Odoo set up for the modules we agree, testing with your team, user training, a launch plan and close support after you go live.",
             detail:
-              "Excluded: custom app development (quoted separately per scope), hardware, networking or on-prem hosting, and third-party module licenses. These are itemized before you sign, not discovered mid-project.",
+              "It is a standard setup, without custom features or custom reports. Custom apps, hardware, hosting and paid licences are extra. You see each one in the quote before you sign.",
           },
           {
-            question: "Why does the final price scale with module blocks?",
+            question: "What makes an Odoo project cost more?",
             answer:
-              "Because a finance-only rollout and a finance-plus-CRM-plus-inventory rollout are different builds. Module blocks are scoped and priced in Discovery — the same fixed-price, fixed-timeline discipline applies to whatever set of modules you actually need.",
+              "Four things: more modules, custom features, links to other systems, and old data that needs cleaning. Finance alone is a smaller job than finance, sales and stock together.",
+            detail:
+              "In the UAE, also plan for VAT and Corporate Tax setup, Arabic documents, WPS payroll and e-invoicing.",
           },
           {
-            question: "Is there a lower-cost option for a smaller team?",
+            question: "How do I compare two Odoo quotes?",
             answer:
-              "Yes — the Subscription (Rent) layer, from AED 875/month including five licensed users. It's a hosted platform aimed at smaller deals needing AML screening signal, a secure digital client-intake form, and records/report generation, without a full custom implementation.",
+              "Ask both companies the same five questions. Is the price fixed? Are licences and hosting included? Who moves the old data? How much training do we get? What does support cost after launch?",
+            detail: "A low price often leaves out data, training or support. Compare the first-year total, not the setup price.",
           },
           {
-            question: "What does a real deployment actually cost and deliver?",
+            question: "Is Odoo worth the cost?",
             answer:
-              "A signed 65-person UAE brokerage engagement deployed an end-to-end Odoo ERP and processed AED 39.89 million in brokerage revenue through the system in Year 1, with a 445% first-year ROI and 2.2-month payback.",
-            detail: "Full case study and a reference call are available on request after Discovery.",
+              "It depends on how much manual work you have today. One 65-person UAE brokerage saved AED 1.64 million net in its first year and earned back its cost in 2.2 months.",
+            detail:
+              "It ran AED 39.89 million of revenue through Odoo that year. If you have only a few staff and few invoices, basic accounting software may be enough.",
           },
         ]}
         comparisonTable={{
-          headers: ["Layer", "Price", "Billing"],
+          headers: ["Tachimao price", "Amount", "Billing"],
           rows: [
-            ["Implementation: Foundation", "AED 14,000", "One-time, fixed"],
-            ["Implementation: Customized", "AED 24,000", "One-time, fixed"],
-            ["Annual Maintenance Contract (AMC)", "20% of Implementation price / year", "Annual, mandatory"],
-            ["Subscription (Rent)", "AED 875/month minimum (5 users)", "Monthly / quarterly / half-yearly / annual, optional"],
+            ["Standard setup (Foundation)", "AED 14,000", "Once, fixed"],
+            ["Setup with customization", "AED 24,000", "Once, fixed"],
+            ["Yearly care (AMC)", "20% of the setup price", "Yearly, required"],
+            ["Hosted subscription", "From AED 875 a month (5 users)", "Optional; monthly to yearly"],
           ],
         }}
+        sources={[
+          { label: "iVenture: Odoo implementation cost in the UAE, 3 December 2026", href: "https://iventureteam.com/blog/odoo-implementation-cost-uae/" },
+          { label: "SDLC Corp: Odoo implementation cost UAE, updated 24 December 2026", href: "https://sdlccorp.com/post/odoo-implementation-cost-uae/" },
+          { label: "Penieltech: Odoo software price in Dubai, updated 25 November 2026", href: "https://www.penieltech.com/blog/odoo-software-price-dubai/" },
+          { label: "Odoo: official licence plans", href: "https://www.odoo.com/pricing" },
+        ]}
         faqs={faqs}
         authorName="Tachimao"
         authorHref="/about"
         authorCredentials="Practitioner-led · Dubai, UAE · DIEZ Licensed"
         publishedDate="2026-09-02"
-        updatedDate="2026-12-26"
+        updatedDate="2026-12-27"
         internalLinks={[
           { label: "How we fix a failed Odoo implementation", href: "/services/odoo-implementation-rescue" },
-          { label: "Which finance tasks can AI automate", href: "/services/ai-automation-finance" },
+          { label: "UAE e-invoicing in Odoo", href: "/services/uae-e-invoicing-odoo" },
           { label: "Odoo for real estate brokerages", href: "/services/odoo-real-estate-brokerage-dubai" },
           { label: "Full pricing breakdown", href: "/pricing" },
           { label: "Book a Discovery diagnostic", href: "/diagnostic" },
