@@ -245,3 +245,6 @@ body {
   --sgc-text-primary: #E8EDF4;
   --sgc-text-muted: rgba(232, 237, 244, 0.72);
 }
+
+/* Headings break into lines of similar length, so no single word is left alone. */
+h1, h2 { text-wrap: balance; }

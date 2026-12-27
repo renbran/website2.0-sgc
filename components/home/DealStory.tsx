@@ -135,7 +135,7 @@ export default function DealStory() {
       <div className="tm-wrap">
         <div className="tm-head">
           <h2 id="story-heading">Type it once. It goes all the way up.</h2>
-          <p>Follow one deal through six departments.</p>
+          <p>Follow one property deal through real estate ERP software, from the first call to the last dirham.</p>
         </div>
         <div className="tm-story">
           <div className="tm-ride" aria-hidden="true">

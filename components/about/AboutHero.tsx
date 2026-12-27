@@ -47,11 +47,11 @@ export default function AboutHero() {
         </div>
 
         <div className="ah-scene">
-          <p className="ah-name ah-in">Tachimao, Dubai</p>
           <h1>
+            <span className="kw ah-in">Odoo ERP consultants in Dubai</span>
             <Words lines={["We look. We learn.", "Then it's our turn."]} />
           </h1>
-          <p className="ah-in">We are finance and systems people. We sit with your team first, and find where the time and money go. Only then do we suggest a system.</p>
+          <p className="ah-in">We are finance and systems people. We sit with your team first, and find where the time and money go. Only then do we suggest an ERP system.</p>
           <div className="tm-actions ah-in">
             <a className="tm-btn tm-btn-solid" href="#our-story">
               See how we were built
@@ -72,7 +72,7 @@ export default function AboutHero() {
           <h2>
             <Words lines={["We build what fits.", "And we stay with it."]} />
           </h2>
-          <p className="ah-in">One system, shaped around how your people really work. Then yearly care, so it stays right.</p>
+          <p className="ah-in">One Odoo system, shaped around how your people really work. Then yearly care, so it stays right.</p>
         </div>
       </div>
       <AboutHeroEffects />

@@ -8,9 +8,9 @@ import RevealOnScroll from "@/components/ui/RevealOnScroll";
 import PackageFlipCard from "@/components/accounting/PackageFlipCard";
 import { FAQ, MATRIX, ONBOARDING_FEE, PACKAGES, aed } from "@/content/accounting-packages";
 
-const TITLE = "Accounting Packages UAE from AED 399/month — Tachimao";
+const TITLE = "Accounting Services Dubai & UAE from AED 399 | Tachimao";
 const DESCRIPTION =
-  "Professional accounting for UAE startups and SMEs with the system, the portal and the deadlines included. Five packages from AED 399 to AED 1,999 a month, excl. 5% VAT.";
+  "Accounting services for UAE startups and SMEs: bookkeeping, VAT and Corporate Tax deadlines, one system. AED 399 to 1,999 a month, plus VAT.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -45,12 +45,12 @@ export default function AccountingPage() {
           <RevealOnScroll focusPull className="mx-auto max-w-3xl text-center">
             <SectionEyebrow label="ACCOUNTING PACKAGES" className="justify-center" />
             <h1 className="mt-4 font-fraunces text-4xl font-semibold leading-[1.05] text-[var(--text-primary)] md:text-5xl">
-              Your accountant. Your accounting system. <span className="text-gold-gradient">Your compliance calendar.</span>
+              Accounting services in the UAE. <span className="text-gold-gradient block pb-1.5">Books closed. Deadlines met.</span>
             </h1>
             <p className="mx-auto mt-4 max-w-2xl text-[15px] leading-relaxed text-[var(--text-secondary)] md:text-[16px]">
-              Professional accounting for UAE startups and SMEs — with the system, the portal and the deadlines
-              included. One monthly fee. No surprise invoices. Books closed on a fixed date every month, ready for VAT,
-              Corporate Tax and audit.
+              Monthly accounting and bookkeeping for startups and SMEs in Dubai and across the UAE. One fee covers your
+              accountant, your accounting software and your deadlines. Your books close on a fixed date every month,
+              ready for VAT, Corporate Tax and audit.
             </p>
             <p className="mt-4 text-[0.8rem] uppercase tracking-[0.14em] text-[var(--text-muted)]">
               Fixed price · Fixed deadlines · You own your data · Cancel with 30 days&apos; notice

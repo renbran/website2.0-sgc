@@ -18,7 +18,7 @@ export function HowWeWork() {
       <div className="tm-wrap">
         <div className="tm-head">
           <h2 id="work-heading">We look first. Then we build.</h2>
-          <p>We find the problem before we suggest software. If your current Odoo can be saved, we will tell you.</p>
+          <p>Every Odoo implementation starts with your problem. If the Odoo you already have can be saved, we will tell you.</p>
         </div>
         <ol className="tm-steps">
           {STEPS.map((s) => (
@@ -38,9 +38,9 @@ export function HowWeWork() {
 }
 
 const PRICES = [
-  { name: "Setup", price: PRICING.implementation.tiers[0].price, unit: "from, once", body: `A standard Odoo setup. With changes made to fit your business, it is ${PRICING.implementation.tiers[1].price}.`, href: "/services/odoo-implementation-uae", link: "What setup includes" },
-  { name: "Yearly care", price: "20%", unit: "of the setup price, each year", body: "Maintenance, security updates, UAE rule changes and priority support. Required for every setup.", href: "/services/odoo-implementation-uae", link: "What yearly care covers" },
-  { name: "Hosted system", price: "AED 875", unit: "a month, minimum", body: "A ready-made system we host for you, with five users included. The first 14 days are free.", href: "/pricing", link: "See plans" },
+  { name: "Odoo implementation", price: PRICING.implementation.tiers[0].price, unit: "from, once", body: `A standard Odoo setup. With changes made to fit your business, it is ${PRICING.implementation.tiers[1].price}.`, href: "/services/odoo-implementation-uae", link: "What Odoo implementation includes" },
+  { name: "Yearly care", price: "20%", unit: "of the implementation price, each year", body: "Maintenance, security updates, UAE rule changes and priority support. Required for every implementation.", href: "/services/odoo-implementation-uae", link: "What yearly care covers" },
+  { name: "Hosted Odoo", price: "AED 875", unit: "a month, minimum", body: "A ready-made system we host for you, with five users included. The first 14 days are free.", href: "/pricing", link: "See plans" },
 ];
 
 export function Prices() {
@@ -49,7 +49,7 @@ export function Prices() {
       <div className="tm-wrap">
         <div className="tm-head">
           <h2 id="pricing-heading">No surprise in the price</h2>
-          <p>All prices are in dirhams and do not include 5% VAT.</p>
+          <p>What Odoo ERP costs in the UAE, in dirhams. Prices do not include 5% VAT.</p>
         </div>
         <div className="tm-prices">
           {PRICES.map((x) => (
@@ -97,7 +97,7 @@ export function Questions() {
 
 export function Talk({
   title = "What would you ask tonight?",
-  body = "Send us the question. We will tell you what stands between you and the answer, within one business day.",
+  body = "Send us the question. Our Odoo consultants in Dubai will tell you what stands between you and the answer, within one business day.",
 }) {
   return (
     <section className="tm-section tm-tint" aria-labelledby="contact-heading" id="contact">

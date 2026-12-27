@@ -8,10 +8,10 @@ import ServiceArticle from "@/components/services/ServiceArticle";
 
 const TITLE = "How Much Does Odoo Implementation Cost in the UAE?";
 const DESCRIPTION =
-  "Real, published pricing: Odoo implementation at AED 14,000, or AED 24,000 with customization, plus a 20%/year AMC. Hosted from AED 875/month.";
+  "Odoo implementation in the UAE costs AED 14,000, or AED 24,000 with customization, plus 20% yearly care. Hosted Odoo starts at AED 875 a month.";
 
 export const metadata: Metadata = {
-  title: "Odoo Implementation Cost UAE — Tachimao",
+  title: "Odoo Implementation Cost UAE: From AED 14,000 | Tachimao",
   description: DESCRIPTION,
   alternates: { canonical: "/services/odoo-implementation-uae" },
   robots: { index: true, follow: true },
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION, images: ["/opengraph-image"] },
   other: {
     datePublished: "2026-09-02",
-    dateModified: "2026-12-26",
+    dateModified: "2026-12-27",
   },
 };
 

@@ -8,10 +8,10 @@ import ServiceArticle from "@/components/services/ServiceArticle";
 
 const TITLE = "How Do You Configure UAE Corporate Tax in Odoo?";
 const DESCRIPTION =
-  "UAE Corporate Tax in Odoo: 0% up to AED 375,000, 9% above it, Small Business Relief at AED 3M revenue, and QFZP income segregation — built in.";
+  "UAE Corporate Tax is 0% up to AED 375,000 and 9% above it. See how rates, Small Business Relief and free zone income are set up in Odoo.";
 
 export const metadata: Metadata = {
-  title: "UAE Corporate Tax Compliance in Odoo — Tachimao",
+  title: "Corporate Tax UAE in Odoo: Rates & Setup | Tachimao",
   description: DESCRIPTION,
   alternates: { canonical: "/services/uae-corporate-tax-compliance" },
   robots: { index: true, follow: true },
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION, images: ["/opengraph-image"] },
   other: {
     datePublished: "2026-09-02",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-27",
   },
 };
 

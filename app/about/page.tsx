@@ -10,26 +10,16 @@ import { Talk } from "@/components/home/HomeSections";
 import "@/styles/about.css";
 
 export const metadata: Metadata = {
-  title: "About — Tachimao | Finance-Led Odoo & AI Team in Dubai",
+  title: "About Tachimao | Odoo ERP Consultants in Dubai, UAE",
   description:
-    "Tachimao is a Dubai-based team of finance and systems practitioners delivering Odoo ERP, AI finance automation and CFO advisory for UAE mid-market companies.",
+    "Meet the Odoo ERP consultants in Dubai who look before they build. See how we work, your first 90 days, our story, and what clients got from it.",
   alternates: { canonical: "/about" },
   robots: { index: true, follow: true },
-  keywords: [
-    "Tachimao team",
-    "Odoo consultant Dubai",
-    "finance practitioners UAE",
-    "UAE mid-market consultancy",
-    "practitioner-led Odoo UAE",
-    "Odoo implementation team Dubai",
-    "AI finance automation UAE",
-    "CFO advisory UAE",
-    "UAE finance operations team",
-  ],
+  keywords: ["Odoo ERP consultants in Dubai", "ERP companies in UAE", "Odoo implementation company Dubai", "ERP implementation company UAE", "Tachimao"],
   openGraph: {
-    title: "About Us — Tachimao",
+    title: "About Tachimao | Odoo ERP Consultants in Dubai",
     description:
-      "A Dubai-based team of finance and systems practitioners delivering Odoo ERP, AI automation and CFO advisory for UAE mid-market companies.",
+      "We look. We learn. Then it's our turn. Odoo ERP, accounting and AI automation for UAE companies.",
     type: "website",
     locale: "en_AE",
     url: "https://tachimao.com/about",
@@ -42,7 +32,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "About Tachimao",
     description:
-      "Built by operators, not consultants. Finance and systems practitioners who diagnose before they prescribe.",
+      "We look. We learn. Then it's our turn. Odoo ERP consultants in Dubai, UAE.",
     images: ["/opengraph-image"],
   },
   other: {

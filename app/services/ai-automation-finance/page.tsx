@@ -7,12 +7,12 @@ import { serviceSchema, faqSchema, articleSchema, graph } from "@/lib/schema";
 import ServiceArticle from "@/components/services/ServiceArticle";
 import { PRICING } from "@/content/canonical-facts";
 
-const TITLE = "Which Finance Tasks Can AI Automate in 2026?";
+const TITLE = "Which Accounting and Finance Tasks Can AI Automate?";
 const DESCRIPTION =
-  "Invoice and PO data extraction, contract summarization, and low-risk decision routing — each with a defined human-verification tier and published cost.";
+  "AI automation for accounting and finance in Dubai. AI reads invoices, sums up contracts and routes approvals. A person checks. Prices published.";
 
 export const metadata: Metadata = {
-  title: "AI Finance Automation UAE — Tachimao",
+  title: "AI Automation Dubai: Accounting & Finance | Tachimao",
   description: DESCRIPTION,
   alternates: { canonical: "/services/ai-automation-finance" },
   robots: { index: true, follow: true },
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION, images: ["/opengraph-image"] },
   other: {
     datePublished: "2026-09-02",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-27",
   },
 };
 

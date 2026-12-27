@@ -3,6 +3,8 @@
 .tm-home { background: var(--bg); color: var(--text-primary); }
 .tm-home h1, .tm-home h2, .tm-home h3 { text-wrap: balance; }
 .tm-home h1, .tm-home h2 { font-family: var(--font-fraunces), serif; font-weight: 420; letter-spacing: -0.02em; }
+/* The search phrase that opens a main heading: part of the h1, set as a small line above it. */
+.tm-home h1 .kw { display: block; margin-bottom: 14px; font-family: var(--font-inter), sans-serif; font-size: 1.0625rem; font-weight: 600; line-height: 1.35; letter-spacing: 0; color: #FFD58A; }
 .tm-home :is(a, button, summary, [tabindex]):focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .tm-home [tabindex="-1"]:focus { outline: none; }
 

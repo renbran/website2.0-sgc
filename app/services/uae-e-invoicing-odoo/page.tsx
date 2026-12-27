@@ -9,11 +9,11 @@ import ServiceArticle from "@/components/services/ServiceArticle";
 const SLUG = "uae-e-invoicing-odoo";
 const H1 = "How Do You Get Odoo Ready for UAE E-Invoicing?";
 const DESCRIPTION =
-  "UAE e-invoicing starts 1 January 2027 for revenue of AED 50M or more and 1 July 2027 below it. Current fines, exclusions and what Odoo does and does not do.";
-const DATE = "2026-12-26";
+  "UAE e-invoicing starts 1 January 2027 for revenue of AED 50M or more, and 1 July 2027 below it. See the fines, the exclusions and the Odoo setup.";
+const DATE = "2026-12-27";
 
 export const metadata: Metadata = {
-  title: "UAE E-Invoicing in Odoo: Dates & Fines — Tachimao",
+  title: "Odoo E-Invoicing UAE: 2027 Dates, Fines, Setup | Tachimao",
   description: DESCRIPTION,
   alternates: { canonical: `/services/${SLUG}` },
   robots: { index: true, follow: true },

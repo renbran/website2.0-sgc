@@ -38,9 +38,9 @@ export const viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://tachimao.com"),
-  title: "Tachimao — Odoo & AI for UAE Mid-Market in Dubai",
+  title: "Tachimao | Odoo ERP, Accounting & AI Automation in Dubai, UAE",
   description:
-    "Practitioner-led Odoo ERP and AI implementation for UAE mid-market firms in Dubai. Finance-led, diagnosis-first, fixed price and timeline.",
+    "Odoo ERP, accounting services and AI automation for companies in Dubai and the UAE. We look first, agree the price, then build.",
   alternates: {
     canonical: "/",
   },
@@ -59,9 +59,9 @@ export const metadata: Metadata = {
   ],
   robots: { index: true, follow: true },
   openGraph: {
-    title: "Tachimao — The Odoo Firm Your CFO Would Have Founded",
+    title: "Tachimao | Odoo ERP in Dubai. Ask once. Know at once.",
     description:
-      "Practitioner-led Odoo ERP and AI implementation. Led by people who have sat in UAE finance chairs. Fixed price. Fixed timeline.",
+      "Odoo ERP, accounting and AI automation for UAE companies. Built by finance people, at a price agreed before work starts.",
     type: "website",
     locale: "en_AE",
     url: "https://tachimao.com",
@@ -70,7 +70,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Tachimao",
     description:
-      "UAE-based, finance-credentialed Odoo + AI implementation firm. We've sat in your finance chair.",
+      "Odoo ERP, accounting and AI automation for companies in Dubai and the UAE.",
   },
 };
 
@@ -170,7 +170,7 @@ export default function RootLayout({
               Tachimao
             </p>
             <p style={{ fontSize: "clamp(1.5rem, 4vw, 2.25rem)", lineHeight: 1.1, margin: "0 0 1rem", fontWeight: 700 }}>
-              Practitioner-Led Odoo &amp; AI for UAE Mid-Market
+              Odoo ERP &amp; AI Automation in Dubai, UAE
             </p>
             <p style={{ fontSize: "1rem", lineHeight: 1.6, color: "var(--text-secondary)" }}>
               Finance and systems practitioners implementing Odoo ERP and AI for finance, ops, and

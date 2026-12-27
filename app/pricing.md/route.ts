@@ -11,7 +11,7 @@ export function GET() {
   const body = `# Pricing — Tachimao
 
 > Tachimao (${ORG.licensingAuthority} license ${ORG.licenseNumber}), Dubai, UAE.
-> Practitioner-led Odoo ERP and AI automation for UAE mid-market companies.
+> Odoo ERP, accounting and AI automation for companies in Dubai and the UAE.
 > Contact: ${ORG.email} · ${ORG.phone} · Hours: ${HOURS_TEXT}
 
 All amounts are in AED and exclusive of 5% UAE VAT. Prices are fixed and scoped

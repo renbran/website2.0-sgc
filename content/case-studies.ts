@@ -41,15 +41,15 @@ export interface CaseStudyPageData {
 }
 
 const PUBLISHED = "2026-10-01";
-const UPDATED = "2026-10-01";
+const UPDATED = "2026-12-27";
 
 export const CASE_STUDY_PAGES: CaseStudyPageData[] = [
   {
     slug: "dubai-brokerage-72m-recovered",
     eyebrow: "CASE STUDY · REAL ESTATE BROKERAGE · DUBAI",
-    title: "Odoo Case Study: AED 72M Recovered — Tachimao",
+    title: "Real Estate ERP Case Study: AED 72M Recovered | Tachimao",
     description:
-      "How a ~900-agent Dubai brokerage recovered AED 72M in uncollected invoices, cut reconciliation time 80% and commission disputes 90% with Bitrix–Odoo.",
+      "A Dubai brokerage with about 900 agents joined Bitrix to Odoo ERP. AED 72M in unpaid invoices came back, with 90% fewer commission disputes.",
     h1: "How does a 900-agent brokerage recover AED 72M in uncollected invoices?",
     answerBlock:
       "A ~900-agent Dubai real-estate brokerage recovered AED 72 million in previously uncollected invoices — deals from 2020 to 2022 — within seven months of Tachimao deploying an integrated Bitrix–Odoo 17 system with an automated commission engine, invoice automation and management dashboards. The build was delivered in six to seven weeks.",
@@ -145,10 +145,10 @@ export const CASE_STUDY_PAGES: CaseStudyPageData[] = [
   {
     slug: "uae-brokerage-445-roi",
     eyebrow: "CASE STUDY · REAL ESTATE BROKERAGE · UAE",
-    title: "Odoo Case Study: 445% Year-1 ROI — Tachimao",
+    title: "Odoo ERP ROI Case Study: 445% in Year One | Tachimao",
     description:
-      "A 65-person UAE brokerage cut manual admin 75%, released ~248 back-office hrs/week and hit 445% Year-1 ROI with a 2.2-month payback on end-to-end Odoo.",
-    h1: "What ROI can a brokerage expect from an Odoo ERP?",
+      "A 65-person UAE brokerage moved to Odoo ERP. Manual admin fell 75%, and the system paid for itself in 2.2 months. Year-one ROI: 445%.",
+    h1: "What ROI can a UAE real estate brokerage expect from Odoo ERP?",
     answerBlock:
       "A 65-person UAE brokerage achieved 445% first-year ROI with a 2.2-month payback after Tachimao deployed an end-to-end Odoo ERP integrated with its existing Bitrix CRM. Year one: AED 39.89 million in brokerage revenue processed, AED 1.64 million in net savings, 75% less manual work and roughly 248 back-office hours released per week.",
     shortAnswer: [
@@ -249,10 +249,10 @@ export const CASE_STUDY_PAGES: CaseStudyPageData[] = [
   {
     slug: "construction-erp-vat-readiness",
     eyebrow: "CASE STUDY · CONSTRUCTION · GOVERNMENT CONTRACTOR · UAE",
-    title: "Construction ERP Case Study: VAT-Ready — Tachimao",
+    title: "Construction ERP Software UAE: Case Study | Tachimao",
     description:
-      "How a UAE government-infrastructure contractor replaced Zoho and spreadsheets with an audit-ready ERP after a AED 10–12K VAT filing overpayment.",
-    h1: "How does a government contractor fix VAT filing errors with ERP?",
+      "A UAE contractor swapped Zoho and spreadsheets for construction ERP software, and ended a VAT filing mistake worth AED 10,000 to 12,000.",
+    h1: "How does a UAE contractor fix VAT errors with construction ERP software?",
     answerBlock:
       "After an incorrect VAT filing cost AED 10,000–12,000 in overpaid tax, a UAE construction contractor delivering government infrastructure projects replaced Zoho plus manual spreadsheets with a construction-tuned ERP: multi-project tracking, VAT-compliant invoicing, an audit trail and statutory reporting workflows. The repeat filing event was eliminated.",
     shortAnswer: [
@@ -349,12 +349,12 @@ export function getCaseStudyPage(slug: string): CaseStudyPageData | undefined {
 
 // Hub copy
 export const CASE_STUDIES_HUB = {
-  title: "Case Studies — Odoo & AI Results UAE — Tachimao",
+  title: "Odoo ERP Case Studies UAE: Real Results | Tachimao",
   description:
-    "Anonymized, signed case studies: AED 72M recovered for a Dubai brokerage, 445% Year-1 ROI in a 65-person firm, and a VAT-audit-ready government contractor.",
-  h1: "Verified outcomes from live deployments.",
+    "Three signed Odoo ERP case studies from the UAE: AED 72M recovered in Dubai, a 445% year-one ROI, and a contractor's VAT records put right.",
+  h1: "Odoo ERP case studies. Real work. Real numbers.",
   intro:
-    "Three signed engagements, published with clients anonymized at their request. Every figure below is measured from live systems and recorded in the signed case study — not projected. Reference calls are arranged under NDA after Discovery.",
+    "Three signed client stories from the UAE. Names are kept private at the clients' request. Every figure was measured in a live system and is recorded in the signed case study. Reference calls are arranged under NDA after Discovery.",
   publishedDate: PUBLISHED,
   updatedDate: UPDATED,
 } as const;

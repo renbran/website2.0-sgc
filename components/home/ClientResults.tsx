@@ -48,7 +48,7 @@ export default function ClientResults() {
       <div className="tm-wrap">
         <div className="tm-head">
           <h2 id="results-heading">It worked for them. Here is the proof.</h2>
-          <p>From signed case studies. We keep client names private and arrange reference calls under NDA. The pictures on this page are illustrations, not client offices.</p>
+          <p>Real Odoo ERP results from signed UAE case studies. We keep client names private and arrange reference calls under NDA. The pictures on this page are illustrations, not client offices.</p>
         </div>
         {RESULTS.map((r) => (
           <article key={r.href} className="tm-result">

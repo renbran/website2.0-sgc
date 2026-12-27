@@ -34,7 +34,7 @@ export const DEPARTMENTS: Department[] = [
   {
     id: "sales",
     name: "Sales",
-    line: "Know who enquired, who is handling it and what was promised.",
+    line: "CRM and quotations in one place. Know who called, who answered and what was promised.",
     items: [
       {
         id: "leads",
@@ -69,7 +69,7 @@ export const DEPARTMENTS: Department[] = [
   {
     id: "operations",
     name: "Operations",
-    line: "Follow each deal, project and order from start to finish.",
+    line: "Project and order management, from the first yes to the final delivery.",
     items: [
       {
         id: "deals",
@@ -105,7 +105,7 @@ export const DEPARTMENTS: Department[] = [
   {
     id: "finance",
     name: "Finance",
-    line: "Send invoices on time, collect them and close the month sooner.",
+    line: "Accounting software that sends invoices on time and closes the month sooner.",
     items: [
       {
         id: "collections",
@@ -142,7 +142,7 @@ export const DEPARTMENTS: Department[] = [
   {
     id: "compliance",
     name: "Compliance",
-    line: "Keep records in the form the UAE authorities ask for.",
+    line: "VAT, Corporate Tax and e-invoicing, kept the way the UAE asks for them.",
     items: [
       {
         id: "tax",
@@ -178,7 +178,7 @@ export const DEPARTMENTS: Department[] = [
   {
     id: "people",
     name: "People",
-    line: "Staff records, pay and approvals without the paper.",
+    line: "HR and payroll software for staff files, WPS and leave. No paper trail to chase.",
     items: [
       {
         id: "records",
@@ -212,7 +212,7 @@ export const DEPARTMENTS: Department[] = [
   {
     id: "ai",
     name: "AI assistants",
-    line: "AI does the typing and sorting. A person approves the result.",
+    line: "AI automation does the typing and sorting. A person approves the result.",
     items: [
       {
         id: "reading",
