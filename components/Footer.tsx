@@ -8,16 +8,15 @@ import SocialIcons from "./ui/SocialIcons";
 // anchors that only work on the homepage.
 const FOOTER_NAV = [
   ...NAV_LINKS.filter((item) => item.href !== "/"),
-  { label: "Services", href: "/services" },
   { label: "FAQ", href: "/#faq" },
 ];
 
 export default function Footer() {
   return (
     <footer className="border-t border-[var(--border)] bg-[var(--bar)]">
-      {/* 4-column trust grid */}
+      {/* Trust grid: the page list takes two of the five columns */}
       <div className="mx-auto max-w-7xl px-6 py-16 md:px-10 lg:px-16">
-        <div className="grid gap-10 grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-10 grid-cols-1 sm:grid-cols-2 lg:grid-cols-5">
 
           {/* Col 1 — Brand */}
           <div>
@@ -41,14 +40,14 @@ export default function Footer() {
           </div>
 
           {/* Col 2 — Navigate */}
-          <div>
+          <div className="lg:col-span-2">
             <p className="mb-4 text-[0.72rem] font-semibold uppercase tracking-[0.18em] text-[var(--sgc-text-muted)]">
               Navigate
             </p>
             <nav aria-label="Footer navigation">
-              <ul className="space-y-2.5">
+              <ul className="columns-2 gap-8">
                 {FOOTER_NAV.map((link) => (
-                  <li key={link.label}>
+                  <li key={link.label} className="break-inside-avoid">
                     <a
                       href={link.href}
                       className="inline-block py-2 text-[0.85rem] text-[var(--sgc-text-muted)] transition duration-200 hover:text-[var(--accent)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]"

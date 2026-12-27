@@ -1,8 +1,7 @@
 // Single source for the site's page menu: the navbar and the footer both render
 // from this list, so labels and targets cannot drift apart. Every entry is a real
-// page route. The footer deliberately appends two extra targets (a /services
-// route and the absolute /#faq shortcut) — absolute anchors are correct here
-// because they resolve from any page, unlike bare "#section" links.
+// page route. The footer deliberately appends one extra target (the
+// absolute /#faq shortcut) — absolute anchors are correct here because they resolve from any page, unlike bare "#section" links.
 
 export type NavItem = { label: string; href: string; description?: string };
 /** A top-level entry that opens a dropdown of pages instead of linking itself. */
@@ -23,6 +22,19 @@ export const PRIMARY_NAV: NavEntry[] = [
       { label: "Odoo for Brokerages", href: "/services/odoo-real-estate-brokerage-dubai", description: "Deals, invoicing and commissions behind your CRM" },
       { label: "Full Implementation", href: "/services/odoo-implementation-uae", description: "Fixed-price Odoo build for your operation, with a staged go-live." },
       { label: "Platform", href: "/platform", description: "What the Layer 3 system includes" },
+    ],
+  },
+  {
+    label: "Services",
+    items: [
+      { label: "Construction ERP", href: "/services/construction-erp-software-uae", description: "Budgets, variations, subcontractors, site store" },
+      { label: "E-Invoicing", href: "/services/uae-e-invoicing-odoo", description: "Get your Odoo ready for UAE e-invoicing" },
+      { label: "Project Rescue", href: "/services/odoo-implementation-rescue", description: "Stuck Odoo project? Get it moving again" },
+      { label: "Independent Odoo Consultant", href: "/services/independent-odoo-consultant-dubai", description: "Fixed price. No hour packs" },
+      { label: "Corporate Tax", href: "/services/uae-corporate-tax-compliance", description: "Books and records ready for filing" },
+      { label: "Financial Reporting", href: "/services/outsourced-financial-reporting", description: "Clear monthly numbers for owners" },
+      { label: "AI Automation", href: "/services/ai-automation-finance", description: "Less typing for your finance team" },
+      { label: "All Services", href: "/services", description: "See everything on one page" },
     ],
   },
   { label: "Accounting", href: "/accounting", description: "Monthly accounting packages from AED 399" },

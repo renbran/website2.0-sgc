@@ -17,7 +17,7 @@ import { APP_PORTAL_URL, isActivePath, isNavGroup, PRIMARY_NAV, type NavGroup } 
 const MENU = PRIMARY_NAV;
 
 const TOP_LINK =
-  "inline-flex items-center whitespace-nowrap rounded-md px-3 py-2 text-[12px] font-bold uppercase tracking-[0.14em] text-[var(--text-secondary)] transition duration-200 hover:text-[var(--accent)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)] 2xl:px-4 2xl:text-[13px] 2xl:tracking-[0.18em]";
+  "inline-flex items-center whitespace-nowrap rounded-md px-2 py-2 text-[12px] font-bold uppercase tracking-[0.08em] text-[var(--text-secondary)] transition duration-200 hover:text-[var(--accent)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)] 2xl:px-3 2xl:text-[13px] 2xl:tracking-[0.1em]";
 
 // Opens on hover for mouse users and on click, tap or Enter for everyone else.
 // Hidden panels are `invisible`, so their links drop out of the tab order.
@@ -167,7 +167,7 @@ export default function Navbar() {
           <Link
             href="/"
             aria-label="Tachimao - home"
-            className="group inline-flex items-center gap-[10px] rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]"
+            className="group inline-flex shrink-0 items-center gap-[10px] rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]"
           >
             <Image
               src="/images/diamonds/tachimao-nav.png"
@@ -183,7 +183,8 @@ export default function Navbar() {
 
           {/* Desktop menu — hidden below xl, where the full row no longer fits on one line */}
           <ul className="hidden items-center gap-1 xl:flex">
-            {MENU.map((entry) =>
+            {/* The logo is the home link here; the phone menu still lists Home. */}
+            {MENU.filter((entry) => isNavGroup(entry) || entry.href !== "/").map((entry) =>
               isNavGroup(entry) ? (
                 <NavDropdown key={entry.label} group={entry} isActive={isActive} />
               ) : (
