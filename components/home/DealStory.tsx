@@ -47,17 +47,17 @@ const STEPS = [
   },
 ] as const;
 
-// Where the camera looks at each step, on the 1280 x 1686 picture of the lift shaft:
+// Where the camera looks at each step, on the 1280 x 2196 picture of the lift shaft:
 // centre x, centre y, zoom, and the lift car's top edge.
 const VIEW = [
-  [330, 1385, 1.35, 1269],
-  [330, 890, 1.35, 822],
-  [950, 890, 1.35, 822],
-  [330, 410, 1.35, 320],
-  [950, 410, 1.35, 320],
-  [640, 360, 1, -130],
+  [330, 1895, 1.35, 1779],
+  [330, 1400, 1.35, 1332],
+  [950, 1400, 1.35, 1332],
+  [330, 952, 1.35, 830],
+  [950, 952, 1.35, 830],
+  [950, 510, 1.35, 373],
 ] as const;
-const [PIC_W, PIC_H, CAR_H] = [1280, 1686, 325];
+const [PIC_W, PIC_H, CAR_H] = [1280, 2196, 325];
 
 function Rows({ rows }: { rows: (typeof STEPS)[number]["rows"] }) {
   return (
@@ -142,7 +142,7 @@ export default function DealStory() {
             <div className="tm-frame">
               <div ref={frame} className="tm-window">
                 <div className="tm-shaft">
-                  <Image src="/images/building/lift-shaft.webp" alt="" width={PIC_W} height={PIC_H} sizes="(max-width: 1023px) 135vw, 1000px" />
+                  <Image src="/images/building/lift-tower.webp" alt="" width={PIC_W} height={PIC_H} sizes="(max-width: 1023px) 135vw, 1000px" />
                   <Image className="tm-car" src="/images/building/lift-car.webp" alt="" width={173} height={CAR_H} />
                 </div>
               </div>
