@@ -5,6 +5,7 @@ export interface ServiceSection {
   question: string;
   answer: string;
   detail?: string;
+  table?: ComparisonTable;
 }
 
 export interface ServiceFaq {
@@ -42,6 +43,42 @@ function formatDate(iso: string) {
     day: "numeric",
     timeZone: "UTC",
   });
+}
+
+function DataTable({ table }: { table: ComparisonTable }) {
+  return (
+    <div className="overflow-x-auto rounded-2xl border border-[var(--border)] bg-[var(--surface)]">
+      <table className="w-full min-w-[480px] border-collapse text-left">
+        <thead>
+          <tr className="border-b border-[var(--border)]">
+            {table.headers.map((h) => (
+              <th
+                key={h}
+                style={{ fontFamily: "var(--font-inter)" }}
+                className="px-5 py-4 text-[0.8rem] font-semibold uppercase tracking-[0.14em] text-[var(--text-secondary)]"
+              >
+                {h}
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {table.rows.map((row, i) => (
+            <tr key={i} className="border-b border-[var(--hairline-faint)] last:border-none">
+              {row.map((cell, j) => (
+                <td
+                  key={j}
+                  className={`px-5 py-4 text-[0.9rem] ${j === 0 ? "text-[var(--sgc-text-primary)]" : "text-[var(--sgc-text-muted)]"}`}
+                >
+                  {cell}
+                </td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
 }
 
 export default function ServiceArticle({
@@ -127,41 +164,18 @@ export default function ServiceArticle({
               {s.detail && (
                 <p className="mt-3 text-[0.95rem] leading-[1.75] text-[var(--sgc-text-muted)]">{s.detail}</p>
               )}
+              {s.table && (
+                <div className="mt-5">
+                  <DataTable table={s.table} />
+                </div>
+              )}
             </section>
           ))}
         </div>
 
         {comparisonTable && (
-          <div className="mt-12 overflow-x-auto rounded-2xl border border-[var(--border)] bg-[var(--surface)]">
-            <table className="w-full min-w-[480px] border-collapse text-left">
-              <thead>
-                <tr className="border-b border-[var(--border)]">
-                  {comparisonTable.headers.map((h) => (
-                    <th
-                      key={h}
-                      style={{ fontFamily: "var(--font-inter)" }}
-                      className="px-5 py-4 text-[0.8rem] font-semibold uppercase tracking-[0.14em] text-[var(--text-secondary)]"
-                    >
-                      {h}
-                    </th>
-                  ))}
-                </tr>
-              </thead>
-              <tbody>
-                {comparisonTable.rows.map((row, i) => (
-                  <tr key={i} className="border-b border-[var(--hairline-faint)] last:border-none">
-                    {row.map((cell, j) => (
-                      <td
-                        key={j}
-                        className={`px-5 py-4 text-[0.9rem] ${j === 0 ? "text-[var(--sgc-text-primary)]" : "text-[var(--sgc-text-muted)]"}`}
-                      >
-                        {cell}
-                      </td>
-                    ))}
-                  </tr>
-                ))}
-              </tbody>
-            </table>
+          <div className="mt-12">
+            <DataTable table={comparisonTable} />
           </div>
         )}
 
