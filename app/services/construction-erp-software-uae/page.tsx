@@ -32,7 +32,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "How much does construction ERP software cost in the UAE?",
-    a: "With Tachimao, a standard Odoo setup starts at AED 14,000 and a customized one at AED 24,000. Construction work usually needs customization. Yearly care is 20% of the setup price. You get one fixed price in writing after Discovery. Prices exclude 5% VAT.",
+    a: "With Tachimao, BOQ and client billing cost AED 22,000 to set up, including the Odoo base. The full contractor package costs AED 30,000. Yearly care is 20% of the setup price, so the full package comes to AED 36,000 in the first year. Prices exclude 5% VAT.",
   },
   {
     q: "Can we keep our BOQ in Excel?",
@@ -87,7 +87,7 @@ export default function Page() {
         shortAnswer={[
           "One BOQ controls the store, the subcontractors and the client bill",
           "Retention and advances are tracked on both sides: what you hold and what is held from you",
-          "Fixed price in writing, from AED 14,000, or AED 24,000 with customization",
+          "Start with BOQ and client billing for AED 22,000, or take the full contractor package for AED 30,000",
         ]}
         sections={[
           {
@@ -124,6 +124,27 @@ export default function Page() {
                 ["To invoice now", "AED 162,000"],
               ],
             },
+          },
+          {
+            question: "How much does each module cost?",
+            answer:
+              "You pay for the parts you need and add the rest later. Take all five contractor modules with the base and you pay AED 30,000 instead of AED 34,000.",
+            table: {
+              headers: ["Module", "Setup price"],
+              rows: [
+                ["Odoo base: accounting, purchasing and stock (required)", "AED 14,000"],
+                ["Projects, phases and BOQ (required)", "AED 4,000"],
+                ["Client billing with advance and retention", "AED 4,000"],
+                ["Subcontractors and payment certificates", "AED 4,000"],
+                ["Site store with BOQ limits", "AED 4,000"],
+                ["Site diary, quality and safety", "AED 4,000"],
+                ["Full contractor package: all of the above", "AED 30,000"],
+                ["For developers: project cost plan", "AED 6,000"],
+                ["For developers: escrow tracking", "AED 8,000"],
+              ],
+            },
+            detail:
+              "One-time prices for one company, using our standard modules, before 5% VAT. Yearly care is 20% of the setup price. If you need something changed to fit your way of working, you get a fixed price for it before we start.",
           },
           {
             question: "What gets recorded on site?",
