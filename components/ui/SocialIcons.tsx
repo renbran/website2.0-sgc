@@ -55,7 +55,7 @@ const SOCIAL_LINKS: SocialLink[] = [
   { kind: "instagram", href: "https://www.instagram.com/tachimao_ae",            label: "Instagram",           handle: "Tachimao" },
   { kind: "facebook",  href: "https://www.facebook.com/tachimao.ae",             label: "Facebook",            handle: "Tachimao" },
   { kind: "x",         href: "https://x.com/tachimao_ae",                    label: "X (Twitter)",         handle: "Tachimao" },
-  { kind: "whatsapp",  href: "https://wa.me/971521985231",                   label: "WhatsApp",            handle: "+971 52 198 5231" },
+  { kind: "whatsapp",  href: "https://wa.me/971563905772",                   label: "WhatsApp",            handle: "+971 56 390 5772" },
   { kind: "email",     href: "mailto:info@tachimao.com",                       label: "Email",               handle: "info@tachimao.com" },
 ];
 

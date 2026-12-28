@@ -187,10 +187,10 @@ export default function RootLayout({
               </a>
               {" · "}
               <a
-                href="https://wa.me/971521985231"
+                href="https://wa.me/971563905772"
                 style={{ color: "#C9DBF7", textDecoration: "underline" }}
               >
-                WhatsApp +971 52 198 5231
+                WhatsApp +971 56 390 5772
               </a>
             </p>
           </div>

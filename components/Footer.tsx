@@ -82,7 +82,7 @@ export default function Footer() {
             </p>
             <SocialIcons />
             <ul className="mt-5 space-y-1.5 text-[0.78rem] text-[var(--sgc-text-muted)]">
-              <li>+971 52 198 5231</li>
+              <li>+971 56 390 5772</li>
               <li>info@tachimao.com</li>
               <li>Dubai, UAE</li>
             </ul>

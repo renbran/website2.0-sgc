@@ -3,7 +3,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { FAQS, ORG, PRICING } from "@/content/canonical-facts";
 
 const WHATSAPP = `https://wa.me/${ORG.phone.slice(1)}?text=${encodeURIComponent("Hi Tachimao, I would like to talk about my business systems.")}`;
-const PHONE_TEXT = "+971 52 198 5231";
+const PHONE_TEXT = "+971 56 390 5772";
 
 const STEPS = [
   { title: "We look first", body: "We review how your business runs today, whichever system you use.", get: "A list of what is broken and a costed plan" },
