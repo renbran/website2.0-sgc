@@ -76,13 +76,13 @@ test.describe("crawl surface", () => {
 test.describe("conversion channels", () => {
   test("Footer has the WhatsApp link", async ({ page }) => {
     await page.goto("/");
-    const wa = page.locator('a[href*="wa.me/971521985231"]').first();
+    const wa = page.locator('a[href*="wa.me/971563905772"]').first();
     await expect(wa).toBeVisible();
   });
 
   test("Homepage WhatsApp links open with a prefilled message", async ({ page }) => {
     await page.goto("/");
-    const waLinks = page.locator('a[href*="wa.me/971521985231"][href*="?text="]');
+    const waLinks = page.locator('a[href*="wa.me/971563905772"][href*="?text="]');
     expect(await waLinks.count()).toBeGreaterThanOrEqual(2);
   });
 

@@ -69,7 +69,7 @@ export const ORG = {
   url: "https://sgctech.ai",
   logo: "https://sgctech.ai/sgc-logo.png",
   email: "info@sgctech.ai",
-  phone: "+971521985231",
+  phone: "+971563905772",
   address: {
     street: "Maseed Building, Office No. 304, 119/12st, Al Rigga",
     locality: "Dubai",
