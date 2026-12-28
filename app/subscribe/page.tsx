@@ -3,6 +3,8 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import SectionEyebrow from "@/components/ui/SectionEyebrow";
 import SubscribeForm from "@/components/layer3/SubscribeForm";
+import { ONLINE_PAYMENTS } from "@/content/canonical-facts";
+import SignupPaused from "@/components/ui/SignupPaused";
 
 export const metadata: Metadata = {
   title: "Start your 14-day free trial — Tachimao",
@@ -36,7 +38,7 @@ export default async function SubscribePage({
   // charge on setup. /subscribe therefore defaults to the trial; the pay-upfront Order
   // Form path stays reachable only through an explicit opt-out (?trial=0).
   const optOut = params.trial === "0" || params.trial === "false";
-  const trial = !optOut;
+  const trial = !ONLINE_PAYMENTS || !optOut;
   return (
     <>
       <Navbar />
@@ -56,13 +58,19 @@ export default async function SubscribePage({
               )}
             </h1>
             <p className="mx-auto mt-4 max-w-2xl text-[15px] leading-relaxed text-[var(--text-secondary)]">
-              {trial
+              {!ONLINE_PAYMENTS
+                ? "Your own system, five users included. The first 14 days are free."
+                : trial
                 ? "Card required, nothing charged today. 14 days free, then AED 875/month (5 users included). Your workspace is provisioned as soon as the card is saved."
                 : "These are the details for your Order Form. Regulatory items such as goAML, MLRO or TRN are not needed to start."}
             </p>
           </div>
           <div className="mt-6">
-            <SubscribeForm cycle={cycle} users={users} trial={trial} />
+            {ONLINE_PAYMENTS ? (
+              <SubscribeForm cycle={cycle} users={users} trial={trial} />
+            ) : (
+              <SignupPaused about="the 14-day free trial" />
+            )}
           </div>
         </div>
       </main>

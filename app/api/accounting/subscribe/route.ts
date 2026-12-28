@@ -2,6 +2,8 @@ import { NextRequest, NextResponse } from "next/server";
 import { clientIp, createAccountingCheckout, Layer3UserError, rateLimited, turnstileOk } from "@/lib/layer3";
 import { ONBOARDING_FEE, VAT_PERCENT, packageByCode } from "@/content/accounting-packages";
 
+import { ONLINE_PAYMENTS } from "@/content/canonical-facts";
+
 export const runtime = "nodejs";
 
 const REQUEST_ID_RE = /^[A-Za-z0-9_\-:.]{8,128}$/;
@@ -17,6 +19,12 @@ function text(v: unknown, max: number): string {
  * portal only after the order is confirmed and paid. Odoo re-validates everything.
  */
 export async function POST(req: NextRequest) {
+  if (!ONLINE_PAYMENTS) {
+    return NextResponse.json(
+      { ok: false, error: "Online sign-up is paused. Please email info@tachimao.com and we will set you up." },
+      { status: 503 },
+    );
+  }
   const ip = clientIp(req.headers);
   if (rateLimited(`acc-subscribe:${ip}`, 8)) {
     return NextResponse.json({ ok: false, error: "Too many attempts. Please try again in a few minutes." }, { status: 429 });

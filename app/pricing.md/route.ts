@@ -55,7 +55,7 @@ work begins; go-live is staged, with hypercare included in delivery.
 ## Links
 
 - Pricing page: https://tachimao.com/pricing
-- Accounting signup (pay online): https://tachimao.com/accounting/subscribe
+- Accounting signup: https://tachimao.com/accounting/subscribe
 - Real-estate ERP trial signup: https://tachimao.com/subscribe?trial=1
 - Diagnostic: https://tachimao.com/diagnostic · Contact: https://tachimao.com/contact
 
