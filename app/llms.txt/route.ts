@@ -41,7 +41,7 @@ ${ORG.serviceArea.join(", ")}
 - Email: ${ORG.email}
 - Phone / WhatsApp: ${ORG.phone}
 - Registered: ${ORG.registeredAddress.premises}, ${ORG.registeredAddress.locality}, UAE
-- Operating office: ${ORG.operatingAddress.street}, ${ORG.operatingAddress.locality}, UAE
+- Meetings: ${ORG.visits}. No walk-in office
 - Hours: ${HOURS_TEXT}
 
 ## Key pages

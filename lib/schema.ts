@@ -58,13 +58,9 @@ export function organizationSchema() {
   };
 }
 
-// Operating-office node: the physical practice where clients are met.
-// Carries the Murraqabat Road address, opening hours, contact info and
-// `parentOrganization` pointing at the legal entity. AI crawlers and
-// Google Local search resolve "where is your office / when are you open"
-// queries to this node; legal/registration queries resolve to the
-// Organization node above. Both nodes share the trading name, contact
-// channels and service area so they cohere as one business to crawlers.
+// Practice node: opening hours, contact info and service area, with
+// `parentOrganization` pointing at the legal entity. City-level address only:
+// the team visits clients and there is no office for visitors.
 export function localBusinessSchema() {
   return {
     "@type": ["LocalBusiness", "ProfessionalService"],
@@ -78,10 +74,9 @@ export function localBusinessSchema() {
     parentOrganization: { "@id": IDS.org },
     address: {
       "@type": "PostalAddress",
-      streetAddress: ORG.operatingAddress.street,
-      addressLocality: ORG.operatingAddress.locality,
-      addressRegion: ORG.operatingAddress.region,
-      addressCountry: ORG.operatingAddress.country,
+      addressLocality: ORG.base.locality,
+      addressRegion: ORG.base.region,
+      addressCountry: ORG.base.country,
     },
     areaServed: ORG.serviceArea.map((n) => ({ "@type": "Place", name: n })),
     priceRange: "AED 14,000+",

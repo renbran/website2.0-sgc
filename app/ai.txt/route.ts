@@ -6,7 +6,7 @@ export function GET() {
   const body = `Tachimao — Odoo ERP, Accounting & AI Automation in Dubai, UAE
 
 Company: Tachimao (${ORG.licensingAuthority} license ${ORG.licenseNumber})
-Location: ${ORG.operatingAddress.street}, ${ORG.operatingAddress.locality}, UAE
+Location: ${ORG.visits}
 Contact: ${ORG.email} | ${ORG.phone}
 Website: https://tachimao.com
 

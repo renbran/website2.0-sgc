@@ -8,7 +8,7 @@ import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
 import { ORG } from "@/content/canonical-facts";
 
 const DESCRIPTION =
-  "Call, WhatsApp, email or visit our Dubai office. Tell our Odoo ERP consultants what slows you down, and get a straight answer in one business day.";
+  "Call, WhatsApp or email us, or let us come to you in Dubai. Tell our Odoo ERP consultants what slows you down, and get a straight answer in one business day.";
 
 export const metadata: Metadata = {
   title: "Talk to Odoo ERP Consultants in Dubai | Tachimao",
@@ -81,10 +81,9 @@ const contactChannels = [
   },
 ];
 
-const officeAddress = [
+const whereWeWork = [
   "Tachimao",
-  ORG.operatingAddress.street,
-  `${ORG.operatingAddress.locality}, United Arab Emirates`,
+  ORG.visits,
 ];
 
 export default function ContactPage() {
@@ -163,13 +162,13 @@ export default function ContactPage() {
                 </ul>
               </div>
 
-              {/* Office address */}
+              {/* Where we work */}
               <div className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-6">
                 <h2 className="text-[0.72rem] font-semibold uppercase tracking-[0.18em] text-[var(--text-muted)]">
-                  Office
+                  Where we work
                 </h2>
                 <address className="not-italic mt-3 space-y-1">
-                  {officeAddress.map((line, i) => (
+                  {whereWeWork.map((line, i) => (
                     <p
                       key={i}
                       className={`text-[0.9rem] leading-relaxed ${

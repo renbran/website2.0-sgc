@@ -41,7 +41,7 @@ Summary file: ${ORG.url}/llms.txt
 - Trade license: ${ORG.licenseNumber}, issued by ${ORG.licensingAuthority} (issued ${ORG.licenseIssued}, expires ${ORG.licenseExpires})
 - Founded: ${ORG.foundingDate}
 - Registered address: ${ORG.registeredAddress.premises}, ${ORG.registeredAddress.locality}, UAE
-- Operating office: ${ORG.operatingAddress.street}, ${ORG.operatingAddress.locality}, UAE
+- Meetings: ${ORG.visits}. No walk-in office
 - Email: ${ORG.email}
 - Phone / WhatsApp: ${ORG.phone}
 - Hours: ${HOURS_TEXT}

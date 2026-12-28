@@ -35,24 +35,11 @@ export const ORG = {
     region: "Dubai",
     country: "AE",
   },
-  // Operating office — physical address where clients are met. Distinct
-  // from `registeredAddress` (DIEZ free-zone, license of record). Per
-  // Google LocalBusiness guidance, a single PostalAddress is required on
-  // the practice node; the registered address lives on the Organization node.
-  //
-  // This exact string must match Footer.tsx (frozen — do not edit to
-  // "fix" a mismatch here instead) and privacy/page.tsx verbatim. NAP
-  // (name/address/phone) consistency across every surface — including the
-  // eventual Google Business Profile — is the whole mechanism by which
-  // that profile reinforces entity resolution; a single wrong word here
-  // undermines it everywhere at once.
-  operatingAddress: {
-    street: "Office 504, Al Hathboor, Murraqabat Road",
-    locality: "Dubai",
-    region: "Dubai",
-    country: "AE",
-    // Address given by founder 2026-12-26. No map pin yet; add latitude/longitude when provided.
-  },
+  // Tachimao works at the client's place and has no office for visitors, so
+  // public pages and the Google listing show the area only (founder, 2026-12-28).
+  // The postal address appears only in app/privacy/page.tsx, as legal notice.
+  base: { locality: "Dubai", region: "Dubai", country: "AE" },
+  visits: "Dubai, UAE – we come to you",
   hours: [
     { days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], opens: "09:00", closes: "18:00" },
   ],
