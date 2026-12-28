@@ -42,7 +42,7 @@ export default async function SubscribePage({
       <Navbar />
       <main id="main" className="relative min-h-screen w-full bg-[var(--sgc-gradient-bg)] pt-28 pb-24 md:pt-36 md:pb-32">
         <div className="relative mx-auto max-w-3xl px-6 md:px-10">
-          <div className="text-center">
+          <div className="glass text-center">
             <SectionEyebrow label={trial ? "FREE TRIAL" : "SUBSCRIBE"} />
             <h1 className="mt-4 font-fraunces text-4xl font-semibold leading-[1.05] text-[var(--text-primary)] md:text-5xl">
               {trial ? (
@@ -61,7 +61,7 @@ export default async function SubscribePage({
                 : "These are the details for your Order Form. Regulatory items such as goAML, MLRO or TRN are not needed to start."}
             </p>
           </div>
-          <div className="mt-12">
+          <div className="mt-6">
             <SubscribeForm cycle={cycle} users={users} trial={trial} />
           </div>
         </div>

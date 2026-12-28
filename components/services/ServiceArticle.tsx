@@ -77,7 +77,7 @@ function OdooLogo({ height }: { height: number }) {
 
 function DataTable({ table }: { table: ComparisonTable }) {
   return (
-    <div className="overflow-x-auto rounded-2xl border border-[var(--border)] bg-[var(--surface)]">
+    <div tabIndex={0} role="region" aria-label={`Table: ${table.headers.join(", ")}`} className="overflow-x-auto rounded-2xl border border-[var(--border)] bg-[var(--surface)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]">
       <table className="w-full border-collapse text-left">
         <thead>
           <tr className="border-b border-[var(--border)]">
@@ -131,7 +131,8 @@ export default function ServiceArticle({
   return (
     <main id="main" className="relative min-h-screen w-full bg-[var(--sgc-gradient-bg)] pt-28 pb-24 md:pt-36 md:pb-32">
       <GoldDrawIn />
-      <article className="mx-auto max-w-3xl px-6 md:px-10">
+      <article className="mx-auto max-w-4xl px-4 md:px-10">
+        <div className="glass">
         <p
           style={{ fontFamily: "var(--font-mono)" }}
           className="text-[0.72rem] font-semibold uppercase tracking-[0.22em] text-[var(--accent-copper)]"
@@ -190,10 +191,12 @@ export default function ServiceArticle({
           </p>
         </div>
 
+        </div>
+
         {/* Sub-question sections */}
-        <div className="mt-12 space-y-10">
+        <div className="mt-6 space-y-6">
           {sections.map((s) => (
-            <section key={s.question}>
+            <section key={s.question} className="glass">
               <h2
                 style={{ fontFamily: "var(--font-fraunces)" }}
                 className="text-[clamp(1.4rem,2.5vw,1.75rem)] font-bold text-[var(--sgc-text-primary)]"
@@ -221,13 +224,13 @@ export default function ServiceArticle({
         </div>
 
         {comparisonTable && (
-          <div className="mt-12">
+          <div className="mt-6">
             <DataTable table={comparisonTable} />
           </div>
         )}
 
         {/* FAQ */}
-        <section className="mt-12">
+        <section className="glass mt-6">
           <h2
             style={{ fontFamily: "var(--font-fraunces)" }}
             className="text-[clamp(1.4rem,2.5vw,1.75rem)] font-bold text-[var(--sgc-text-primary)]"
@@ -255,7 +258,7 @@ export default function ServiceArticle({
         </section>
 
         {sources && (
-          <section className="mt-12">
+          <section className="glass mt-6">
             <h2
               style={{ fontFamily: "var(--font-fraunces)" }}
               className="text-[clamp(1.4rem,2.5vw,1.75rem)] font-bold text-[var(--sgc-text-primary)]"
@@ -295,7 +298,8 @@ export default function ServiceArticle({
         )}
 
         {/* Internal links */}
-        <nav aria-label="Related pages" className="mt-12 flex flex-wrap gap-x-6 gap-y-2 border-t border-[var(--border)] pt-6">
+        <div className="glass mt-6">
+        <nav aria-label="Related pages" className="flex flex-wrap gap-x-6 gap-y-2">
           {internalLinks.map((link) => (
             <a
               key={link.href}
@@ -307,8 +311,9 @@ export default function ServiceArticle({
           ))}
         </nav>
 
-        <div className="mt-10">
+        <div className="mt-6">
           <CtaButton href="/contact">Book a Discovery Call →</CtaButton>
+        </div>
         </div>
       </article>
     </main>

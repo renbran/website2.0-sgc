@@ -110,7 +110,7 @@ export default function ContactPage() {
 
         <div className="relative mx-auto max-w-6xl px-6 md:px-10">
           {/* ── Header ── */}
-          <div className="mx-auto max-w-3xl text-center">
+          <div className="glass mx-auto max-w-3xl text-center">
             <SectionEyebrow label="CONTACT" />
             <h1 className="mt-4 font-fraunces text-4xl font-semibold leading-[1.05] text-[var(--text-primary)] md:text-5xl lg:text-6xl">
               Talk to an Odoo consultant in Dubai.{" "}
@@ -124,7 +124,7 @@ export default function ContactPage() {
           </div>
 
           {/* ── Two-column layout: Form + Contact info ── */}
-          <div className="mt-16 grid gap-10 lg:grid-cols-5">
+          <div className="mt-8 grid gap-8 lg:grid-cols-5">
             {/* Form — 3 columns */}
             <div className="lg:col-span-3">
               <ContactForm />

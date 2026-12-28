@@ -55,7 +55,7 @@ export default function SubscriptionTermsPage() {
       <Navbar />
       <main id="main" className="relative min-h-screen w-full bg-[var(--sgc-gradient-bg)] pt-28 pb-24 md:pt-36 md:pb-32">
         <div className="relative mx-auto max-w-3xl px-6 md:px-10">
-          <div className="text-center">
+          <div className="glass text-center">
             <SectionEyebrow label="LEGAL" />
             <h1 className="mt-4 font-fraunces text-4xl font-semibold leading-[1.05] text-[var(--text-primary)] md:text-5xl">
               Subscription <span className="text-gold-gradient">terms</span>
@@ -64,7 +64,7 @@ export default function SubscriptionTermsPage() {
               Your Order Form incorporates these agreements. They become binding when the Order Form is signed.
             </p>
           </div>
-          <ul className="mt-12 space-y-4">
+          <ul className="mt-6 space-y-4">
             {DOCUMENTS.map((doc) => (
               <li key={doc.ref} className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-6">
                 <a href={doc.href} className="group block" target="_blank" rel="noopener">

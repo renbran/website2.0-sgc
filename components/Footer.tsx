@@ -92,7 +92,7 @@ export default function Footer() {
 
       {/* Bottom bar */}
       <div className="border-t border-[var(--border)]">
-        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-6 py-5 text-[0.78rem] text-[var(--sgc-text-muted)] md:flex-row md:px-10">
+        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-6 pb-24 pt-5 text-[0.78rem] text-[var(--sgc-text-muted)] md:flex-row md:pb-5 md:pl-10 md:pr-24">
           <p>© 2026 Tachimao · All prices exclusive of 5% UAE VAT.</p>
           <nav aria-label="Footer legal links" className="flex items-center gap-5">
             <Link href="/privacy" className="inline-block py-2 transition duration-200 hover:text-[var(--accent)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]">Privacy</Link>

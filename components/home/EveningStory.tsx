@@ -1,3 +1,4 @@
+import PauseMotion from "@/components/ui/PauseMotion";
 import EveningEffects from "./EveningEffects";
 import LitBuilding from "./LitBuilding";
 import Words from "./Words";
@@ -92,6 +93,7 @@ export default function EveningStory() {
           </p>
         </div>
         <span className="ev-bar" aria-hidden="true" />
+        <PauseMotion />
       </div>
       <EveningEffects />
     </section>

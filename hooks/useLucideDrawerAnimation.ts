@@ -3,9 +3,9 @@
 import { type DependencyList, useEffect, useRef } from "react";
 
 /**
- * Animates SVG stroke paths inside a container with a draw-on shimmer.
- * Each path has its stroke-dashoffset animated 0 → 1, infinite
- * alternate, ~1s per cycle. Equivalent to animejs's drawable draw-on
+ * Draws the SVG strokes inside a container once, then leaves them fully visible:
+ * an icon that keeps erasing itself cannot be read (WCAG 1.4.11, 2.2.2). Skipped
+ * when the visitor prefers reduced motion. Equivalent to animejs's drawable draw-on
  * but built on rAF + inline style mutation so we don't ship a 60kb
  * library for a four-line animation.
  *
@@ -18,7 +18,7 @@ export function useLucideDrawerAnimation(deps: DependencyList = []) {
 
   useEffect(() => {
     const container = root.current;
-    if (!container) return;
+    if (!container || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
     const els = container.querySelectorAll<SVGGeometryElement>(
       "svg path, svg circle, svg polyline",
@@ -36,11 +36,17 @@ export function useLucideDrawerAnimation(deps: DependencyList = []) {
     });
 
     const start = performance.now();
-    const cycle = 1000; // ms — same as the prior animejs loop
+    const duration = 700; // ms
+    const clear = () =>
+      els.forEach((el) => {
+        el.style.strokeDasharray = "";
+        el.style.strokeDashoffset = "";
+        el.style.transition = "";
+      });
 
     const tick = () => {
-      const elapsed = (performance.now() - start) % (cycle * 2);
-      const t = elapsed < cycle ? elapsed / cycle : 2 - elapsed / cycle;
+      const t = (performance.now() - start) / duration;
+      if (t >= 1) return clear();
       // ease-in-out quad for smoother feel
       const eased = t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
       els.forEach((el, i) => {
@@ -53,11 +59,7 @@ export function useLucideDrawerAnimation(deps: DependencyList = []) {
 
     return () => {
       cancelAnimationFrame(rafRef.current);
-      els.forEach((el) => {
-        el.style.strokeDasharray = "";
-        el.style.strokeDashoffset = "";
-        el.style.transition = "";
-      });
+      clear();
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, deps);

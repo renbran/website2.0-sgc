@@ -25,7 +25,7 @@ export default function ScrollEffects() {
 
       mm.add("(prefers-reduced-motion: no-preference)", () => {
         // The four stages light up one after another.
-        gsap.fromTo(".tm-steps li", { "--p": 0, opacity: 0.4 }, { "--p": 1, opacity: 1, stagger: 1, duration: 1, ease: "none", scrollTrigger: { trigger: ".tm-steps", start: "top 85%", end: "bottom 65%", scrub: true } });
+        gsap.fromTo(".tm-steps li", { "--p": 0, opacity: 0.8 }, { "--p": 1, opacity: 1, stagger: 1, duration: 1, ease: "none", scrollTrigger: { trigger: ".tm-steps", start: "top 85%", end: "bottom 65%", scrub: true } });
 
         // The before-and-after bars wait until they can be seen.
         const cards = gsap.utils.toArray<HTMLElement>(".tm-result").filter((c) => c.getBoundingClientRect().top > window.innerHeight);

@@ -67,6 +67,7 @@ export default function CaseStudiesHubPage() {
       <main id="main" className="relative min-h-screen w-full bg-[var(--sgc-gradient-bg)] pt-28 pb-24 md:pt-36 md:pb-32">
         <GoldDrawIn />
         <div className="mx-auto max-w-5xl px-6 md:px-10">
+          <div className="glass">
           <p
             style={{ fontFamily: "var(--font-mono)" }}
             className="text-[0.72rem] font-semibold uppercase tracking-[0.22em] text-[var(--accent-copper)]"
@@ -83,7 +84,9 @@ export default function CaseStudiesHubPage() {
             {CASE_STUDIES_HUB.intro}
           </p>
 
-          <div className="mt-14 grid gap-6 md:grid-cols-3">
+          </div>
+
+          <div className="mt-6 grid gap-6 md:grid-cols-3">
             {CASE_STUDY_PAGES.map((p) => (
               <article
                 key={p.slug}
@@ -122,12 +125,13 @@ export default function CaseStudiesHubPage() {
             ))}
           </div>
 
-          <p className="mt-10 max-w-3xl text-[0.88rem] leading-[1.7] text-[var(--sgc-text-muted)]">
+          <div className="glass mt-6">
+          <p className="max-w-3xl text-[0.88rem] leading-[1.7] text-[var(--sgc-text-muted)]">
             Clients are anonymized on request. The full audit trail behind every figure, and a
             reference call with the client, are arranged under NDA after Discovery.
           </p>
 
-          <div className="mt-10 flex flex-wrap items-center gap-6">
+          <div className="mt-6 flex flex-wrap items-center gap-6">
             <CtaButton href="/contact">Book a Discovery Call →</CtaButton>
             <Link
               href="/diagnostic"
@@ -135,6 +139,7 @@ export default function CaseStudiesHubPage() {
             >
               Start with the free diagnostic →
             </Link>
+          </div>
           </div>
         </div>
         <CompanyStrip />

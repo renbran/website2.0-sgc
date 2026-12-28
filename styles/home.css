@@ -141,7 +141,7 @@
 @media (min-width: 1024px) {
   .tm-story { display: grid; grid-template-columns: 2fr 3fr; gap: 80px; }
   .tm-story > ol { margin: 0; padding: 8vh 0 16vh; }
-  .tm-story > ol > li { min-height: 48vh; display: flex; flex-direction: column; justify-content: center; opacity: .28; transition: opacity .4s; }
+  .tm-story > ol > li { min-height: 48vh; display: flex; flex-direction: column; justify-content: center; opacity: .8; transition: opacity .4s; }
   .tm-story > ol > li[data-on] { opacity: 1; }
   .tm-story > ol > li h3 { font-size: 2.1rem; }
   .tm-story > ol > li > p:not(.tm-where) { font-size: 1.1875rem; }

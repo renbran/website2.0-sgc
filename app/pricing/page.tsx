@@ -73,7 +73,7 @@ export default async function PricingPage() {
       <Navbar />
       <main id="main" className="relative min-h-screen w-full bg-[var(--sgc-gradient-bg)] pt-28 pb-24 md:pt-36 md:pb-32">
         <div className="relative mx-auto max-w-3xl px-6 md:px-10">
-          <div className="text-center">
+          <div className="glass text-center">
             <SectionEyebrow label="PRICING" />
             <h1 className="mt-4 font-fraunces text-4xl font-semibold leading-[1.05] text-[var(--text-primary)] md:text-5xl">
               Real estate ERP software. <span className="text-gold-gradient block pb-1.5">One price. No surprise.</span>
@@ -84,7 +84,7 @@ export default async function PricingPage() {
               cycle you choose.
             </p>
           </div>
-          <div className="mt-12">
+          <div className="mt-6">
             {pricing ? (
               <PricingPlans pricing={pricing} />
             ) : (
@@ -97,7 +97,7 @@ export default async function PricingPage() {
               </p>
             )}
           </div>
-          <p className="mt-8 text-center text-[0.8rem] leading-relaxed text-[var(--text-muted)]">
+          <p className="glass glass-note mt-6 text-center text-[0.8rem] leading-relaxed text-[var(--text-muted)]">
             Prices exclude 5% VAT. E-invoicing ready; activation and portal integrations are quoted separately. Data
             migration above 1,000 records is quoted separately.
           </p>

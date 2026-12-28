@@ -19,13 +19,13 @@ export default async function SubscribeDonePage({ searchParams }: { searchParams
       <Navbar />
       <main id="main" className="relative min-h-screen w-full bg-[var(--sgc-gradient-bg)] pt-28 pb-24 md:pt-36 md:pb-32">
         <div className="relative mx-auto max-w-3xl px-6 md:px-10">
-          <div className="text-center">
+          <div className="glass text-center">
             <SectionEyebrow label="NEXT STEPS" />
             <h1 className="mt-4 font-fraunces text-4xl font-semibold leading-[1.05] text-[var(--text-primary)] md:text-5xl">
               Almost <span className="text-gold-gradient">there</span>
             </h1>
           </div>
-          <div className="mt-12">
+          <div className="mt-6">
             {requestId ? (
               <SubscribeStatus requestId={requestId} />
             ) : (

@@ -2,9 +2,8 @@
 import { useReducedMotion } from "@/hooks/useReducedMotion";
 
 /**
- * Infinite gold sheen sweep, formerly a `motion.div` animating x. Now a pure
- * CSS keyframe animation (7 s travel + 3 s hold, matching the old
- * duration/repeatDelay), so the animation library stays out of the bundle.
+ * One soft sheen sweep in pure CSS. It runs once and ends within five seconds, so it
+ * needs no pause control (WCAG 2.2.2).
  */
 export default function SheenLayer() {
   const reduced = useReducedMotion();
@@ -24,7 +23,7 @@ export default function SheenLayer() {
           70%  { transform: translateX(400%) skewX(-12deg); }
           100% { transform: translateX(400%) skewX(-12deg); }
         }
-        .sgc-sheen { animation: sgc-sheen 10s linear infinite; }
+        .sgc-sheen { animation: sgc-sheen 5s linear both; }
         @media (prefers-reduced-motion: reduce) { .sgc-sheen { animation: none; } }
       `}</style>
     </div>
