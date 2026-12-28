@@ -66,19 +66,19 @@ function NavDropdown({ group, isActive }: { group: NavGroup; isActive: (href: st
       </button>
       <div
         id={panelId}
-        className={`absolute left-1/2 top-full z-50 w-80 -translate-x-1/2 pt-2 transition duration-200 motion-reduce:transition-none ${
+        className={`absolute left-1/2 top-full z-50 ${group.items.length > 6 ? "w-[40rem]" : "w-80"} -translate-x-1/2 pt-2 transition duration-200 motion-reduce:transition-none ${
           open
             ? "visible translate-y-0 opacity-100"
             : "invisible -translate-y-1 opacity-0 group-hover/dd:visible group-hover/dd:translate-y-0 group-hover/dd:opacity-100"
         }`}
       >
-        <ul className="relative rounded-xl border border-[var(--border)] bg-[var(--surface)] p-2 shadow-[0_24px_60px_-20px_rgba(0,0,0,0.6)]">
+        <ul className={`relative rounded-xl border border-[var(--border)] bg-[var(--surface)] p-2 shadow-[0_24px_60px_-20px_rgba(0,0,0,0.6)] ${group.items.length > 6 ? "columns-2 gap-2" : ""}`}>
           <span
             aria-hidden
             className="absolute inset-x-6 top-0 h-px bg-[linear-gradient(90deg,transparent,rgba(104,150,220,0.85),transparent)]"
           />
           {group.items.map((item) => (
-            <li key={item.href}>
+            <li key={item.href} className="break-inside-avoid">
               <a
                 href={item.href}
                 aria-current={isActive(item.href) ? "page" : undefined}

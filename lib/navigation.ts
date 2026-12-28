@@ -34,6 +34,8 @@ export const PRIMARY_NAV: NavEntry[] = [
       { label: "Corporate Tax", href: "/services/uae-corporate-tax-compliance", description: "Books and records ready for filing" },
       { label: "Financial Reporting", href: "/services/outsourced-financial-reporting", description: "Clear monthly numbers for owners" },
       { label: "AI Automation", href: "/services/ai-automation-finance", description: "Less typing for your finance team" },
+      { label: "Case Studies", href: "/case-studies", description: "What changed for real UAE companies" },
+      { label: "Free Business Check", href: "/diagnostic", description: "8 minutes. See where time and money go" },
       { label: "All Services", href: "/services", description: "See everything on one page" },
     ],
   },
