@@ -123,7 +123,7 @@ function config() {
   return { url: url.replace(/\/+$/, ""), db, key };
 }
 
-async function call<T>(method: string, body: Record<string, unknown>, model = "layer3.checkout"): Promise<T> {
+export async function call<T>(method: string, body: Record<string, unknown>, model = "layer3.checkout"): Promise<T> {
   const { url, db, key } = config();
   let res: Response;
   try {

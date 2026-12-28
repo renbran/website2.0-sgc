@@ -103,7 +103,6 @@ export async function POST(req: NextRequest) {
       phone,
       companyName: company,
       description: descriptionLines.join("\n"),
-      source: "contact_form",
     });
     return NextResponse.json({ ok: true, leadId });
   } catch (err) {
