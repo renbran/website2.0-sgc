@@ -4,8 +4,6 @@ import { useCallback, useState } from "react";
 import GlassCard from "@/components/ui/GlassCard";
 import { trackEvent } from "@/lib/analytics";
 
-const WHATSAPP_NUMBER = "971563905772";
-
 const services = [
   "Finance Operations Audit",
   "Direct Implementation",
@@ -48,43 +46,6 @@ export default function ContactForm() {
     [],
   );
 
-  const openFallbackChannels = useCallback(() => {
-    // Build mailto body
-    const body = [
-      `Name: ${form.name}`,
-      `Email: ${form.email}`,
-      form.phone && `Phone: ${form.phone}`,
-      form.company && `Company: ${form.company}`,
-      form.service && `Service: ${form.service}`,
-      "",
-      form.message,
-    ]
-      .filter(Boolean)
-      .join("\n");
-
-    const mailtoHref = `mailto:info@tachimao.com?subject=${encodeURIComponent(
-      `Contact Enquiry — ${form.service || "General"}`,
-    )}&body=${encodeURIComponent(body)}`;
-
-    window.location.href = mailtoHref;
-
-    const waText = [
-      `*Contact Enquiry*`,
-      `Name: ${form.name}`,
-      `Email: ${form.email}`,
-      form.phone ? `Phone: ${form.phone}` : null,
-      form.company ? `Company: ${form.company}` : null,
-      form.service ? `Service: ${form.service}` : null,
-      "",
-      form.message,
-    ]
-      .filter(Boolean)
-      .join("\n");
-
-    const waHref = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(waText)}`;
-    window.open(waHref, "_blank", "noopener,noreferrer");
-  }, [form]);
-
   const handleSubmit = useCallback(
     async (e: React.FormEvent) => {
       e.preventDefault();
@@ -100,12 +61,10 @@ export default function ContactForm() {
         const data = await res.json().catch(() => ({ ok: false }));
 
         if (res.ok && data.ok) {
-          // Lead is now recorded in the CRM. Also open mailto + WhatsApp so
-          // the sender has their own copy and an instant reply channel.
+          // The lead is in the CRM, and the lead agent writes to the person from there.
           // dataLayer push only — the GA4 tag in the GTM container turns this
           // into the generate_lead conversion.
           trackEvent("generate_lead", { form: "contact" });
-          openFallbackChannels();
           setSubmitted(true);
         } else {
           setErrorMsg(
@@ -121,7 +80,7 @@ export default function ContactForm() {
         setSubmitting(false);
       }
     },
-    [form, honeypot, openFallbackChannels],
+    [form, honeypot],
   );
 
   if (submitted) {
@@ -136,8 +95,8 @@ export default function ContactForm() {
           Message sent
         </h2>
         <p className="mt-3 max-w-sm text-[0.95rem] leading-relaxed text-[var(--text-secondary)]">
-          We&apos;ve received your enquiry via both email and WhatsApp. Expect a
-          founder-level response within one business day.
+          Thank you, we have your message. Our assistant writes to you first, by
+          WhatsApp or email. A colleague takes over when you need one.
         </p>
         <button
           type="button"
@@ -299,8 +258,8 @@ export default function ContactForm() {
             {submitting ? "Sending..." : "Send Message →"}
           </button>
           <p className="mt-3 text-[0.75rem] leading-relaxed text-[var(--text-muted)]">
-            Sends via email and WhatsApp. We respond within one business day —
-            founder-level, not a sales rep.
+            We answer by WhatsApp or email. Our assistant writes first, and a
+            colleague takes over when you need one.
           </p>
         </div>
       </form>

@@ -3,6 +3,7 @@ import Script from "next/script";
 import { Inter, Fraunces, JetBrains_Mono } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import LenisProvider from "@/components/LenisProvider";
+import ChatWidget from "@/components/ChatWidget";
 import PageWatermark from "@/components/PageWatermark";
 import ThemeProvider from "@/components/ThemeProvider";
 import { THEME_INIT_SCRIPT } from "@/lib/theme";
@@ -201,6 +202,7 @@ export default function RootLayout({
           <LenisProvider>
             {children}
           </LenisProvider>
+          <ChatWidget />
         </ThemeProvider>
         <Analytics />
       </body>
