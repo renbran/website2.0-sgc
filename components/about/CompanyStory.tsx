@@ -9,7 +9,7 @@ import "@/styles/story.css";
 
 const CHECKS = [
   { q: "Are you a licensed company?", a: "Yes. We trade under a Dubai free-zone licence that is valid until 6 May 2027. We will send you a copy if you ask." },
-  { q: "Where can I meet you?", a: `${ORG.operatingAddress.street}, ${ORG.operatingAddress.locality}. We are open Monday to Saturday, 9:00 to 18:00.` },
+  { q: "Where can I meet you?", a: "At your office. We are based in Dubai and come to you, Monday to Saturday, 9:00 to 18:00." },
   { q: "Can I speak to a client?", a: "Yes. We keep client names private on this site, and arrange reference calls under NDA." },
   { q: "How do I know the price will not grow?", a: "The scope, price and timeline are written down and signed before work starts. Our prices are on this site.", href: "/pricing", link: "See prices" },
   { q: "Do you send my e-invoices to the tax authority?", a: "No. We set up and customise the Odoo e-invoicing module, then connect it to the Accredited Service Provider you choose.", href: "/services/uae-e-invoicing-odoo", link: "How e-invoicing works" },

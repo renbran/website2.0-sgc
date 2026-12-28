@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { NAV_LINKS } from "@/lib/navigation";
+import { ORG } from "@/content/canonical-facts";
 import SocialIcons from "./ui/SocialIcons";
 
 // The footer renders on every page: its links are page routes (the same menu as
@@ -68,9 +69,6 @@ export default function Footer() {
             <ul className="space-y-2 text-[0.82rem] leading-[1.7] text-[var(--sgc-text-muted)]">
               <li className="font-medium text-[var(--text-primary)]">Tachimao</li>
               <li>UAE Incorporated · Dubai</li>
-              <li>Office 504, Al Hathboor</li>
-              <li>Murraqabat Road</li>
-              <li>Dubai (AE) · United Arab Emirates</li>
               <li className="pt-1">Data processed per UAE PDPL</li>
             </ul>
           </div>
@@ -84,7 +82,7 @@ export default function Footer() {
             <ul className="mt-5 space-y-1.5 text-[0.78rem] text-[var(--sgc-text-muted)]">
               <li>+971 56 390 5772</li>
               <li>info@tachimao.com</li>
-              <li>Dubai, UAE</li>
+              <li>{ORG.visits}</li>
             </ul>
           </div>
         </div>

@@ -128,8 +128,8 @@ export function Talk({
             {ORG.email}
           </a>
           <p>
-            <span>Office</span>
-            {ORG.operatingAddress.street}, {ORG.operatingAddress.locality}
+            <span>Meetings</span>
+            {ORG.visits}
           </p>
           <p>
             <span>Hours</span>
