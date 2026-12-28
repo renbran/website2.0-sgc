@@ -43,8 +43,8 @@ export const PRIMARY_NAV: NavEntry[] = [
   {
     label: "Subscribe",
     items: [
-      { label: "Real Estate ERP signup", href: "/subscribe", description: "Start your 14-day free trial. Nothing is charged today." },
-      { label: "Accounting signup", href: "/accounting/subscribe", description: "Pay online. Your portal opens as soon as payment clears." },
+      { label: "Real Estate ERP signup", href: "/subscribe", description: "Start your 14-day free trial. No card needed." },
+      { label: "Accounting signup", href: "/accounting/subscribe", description: "Pick a package. We set it up with you." },
     ],
   },
   { label: "Contact", href: "/contact", description: "Email, WhatsApp, the office address" },

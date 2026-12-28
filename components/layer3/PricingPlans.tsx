@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import GlassCard from "@/components/ui/GlassCard";
-import { PRICING } from "@/content/canonical-facts";
+import { ONLINE_PAYMENTS, PRICING } from "@/content/canonical-facts";
 import type { Pricing } from "@/lib/layer3";
 import { CYCLE_LABEL, cycleCharge, money, period, vat } from "./format";
 
@@ -105,12 +105,14 @@ export default function PricingPlans({ pricing }: { pricing: Pricing }) {
             >
               Start 14-day free trial
             </Link>
+            {ONLINE_PAYMENTS && (
             <Link
               href={`/subscribe?cycle=${cycle.cycle}&users=${users}&trial=0`}
               className="mt-3 inline-flex w-full items-center justify-center rounded-full border border-[var(--accent-strong)] px-6 py-3 text-[0.85rem] font-semibold text-[var(--accent)] transition duration-300 hover:bg-[var(--accent-faint)]"
             >
               Skip the trial — Order Form with {money(charge + tax, pricing.currency)} due today
             </Link>
+            )}
           </>
         ) : (
           <Link

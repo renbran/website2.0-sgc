@@ -12,6 +12,9 @@
 // not surfaced on the public site and Person nodes are not emitted in JSON-LD.
 // `knowsAbout` on the Organization node is the only public credential carrier.
 
+/** Card sign-up (Stripe). Off until the new payment provider is connected; true brings the forms back. */
+export const ONLINE_PAYMENTS: boolean = false;
+
 export const ORG = {
   legalName: "Scholarix Global Consultants FZCO", // [LICENSE] license no. 45160
   tradingName: "Tachimao",

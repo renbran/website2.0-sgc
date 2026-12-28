@@ -7,6 +7,8 @@ import {
   trialComplete,
 } from "@/lib/layer3";
 
+import { ONLINE_PAYMENTS } from "@/content/canonical-facts";
+
 export const runtime = "nodejs";
 
 const REQUEST_ID_RE = /^[A-Za-z0-9_\-:.]{8,128}$/;
@@ -18,6 +20,12 @@ const SETUP_INTENT_RE = /^seti_[A-Za-z0-9_]{6,200}$/;
  * the tenant over to the receiver. Idempotent on the request_id.
  */
 export async function POST(req: NextRequest) {
+  if (!ONLINE_PAYMENTS) {
+    return NextResponse.json(
+      { ok: false, error: "Online sign-up is paused. Please email info@tachimao.com and we will set you up." },
+      { status: 503 },
+    );
+  }
   const ip = clientIp(req.headers);
   if (rateLimited(`trial-complete:${ip}`, 8)) {
     return NextResponse.json(

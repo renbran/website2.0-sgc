@@ -4,10 +4,12 @@ import Footer from "@/components/Footer";
 import SectionEyebrow from "@/components/ui/SectionEyebrow";
 import AccountingSubscribeForm from "@/components/accounting/AccountingSubscribeForm";
 import { packageByCode } from "@/content/accounting-packages";
+import { ONLINE_PAYMENTS } from "@/content/canonical-facts";
+import SignupPaused from "@/components/ui/SignupPaused";
 
 export const metadata: Metadata = {
   title: "Start your accounting package — Tachimao",
-  description: "Choose your package, sign your Order Form and pay. Your accounting portal opens as soon as payment clears.",
+  description: "Choose your accounting package and tell us about your company. We set it up with you.",
   alternates: { canonical: "/accounting/subscribe" },
   robots: { index: false, follow: true },
 };
@@ -31,12 +33,17 @@ export default async function AccountingSubscribePage({
               Start your <span className="text-gold-gradient">accounting package</span>
             </h1>
             <p className="mx-auto mt-4 max-w-2xl text-[15px] leading-relaxed text-[var(--text-secondary)]">
-              No free trial. You sign your Order Form and pay the first period plus onboarding by card; your client
-              portal and document vault open as soon as the payment clears.
+              {ONLINE_PAYMENTS
+                ? "No free trial. You sign your Order Form and pay the first period plus onboarding by card; your client portal and document vault open as soon as the payment clears."
+                : "Tell us which package you want. We send your Order Form and open your client portal."}
             </p>
           </div>
           <div className="mt-6">
-            <AccountingSubscribeForm initialPackage={pkg} initialCycle={cycle} />
+            {ONLINE_PAYMENTS ? (
+              <AccountingSubscribeForm initialPackage={pkg} initialCycle={cycle} />
+            ) : (
+              <SignupPaused about="an accounting package" />
+            )}
           </div>
         </div>
       </main>
