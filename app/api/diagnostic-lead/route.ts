@@ -131,7 +131,6 @@ export async function POST(req: NextRequest) {
       companyName: company,
       jobTitle,
       description: descriptionParts.join("\n"),
-      source: "diagnostic",
     });
     return NextResponse.json({ ok: true, leadId });
   } catch (err) {
