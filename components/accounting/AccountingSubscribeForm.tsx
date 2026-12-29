@@ -9,6 +9,8 @@ const inputBase =
   "w-full rounded-lg border border-[var(--border)] bg-[var(--surface-high)] px-4 py-3 text-[0.9rem] text-[var(--text-primary)] placeholder:text-[var(--text-muted)] transition duration-200 focus:outline-none focus:border-[var(--accent-strong)] focus:ring-1 focus:ring-[rgba(104,150,220,0.25)]";
 const labelBase = "mb-1.5 block text-[0.72rem] font-semibold uppercase tracking-[0.14em] text-[var(--text-muted)]";
 
+type Turnstile = { render: (el: HTMLElement, o: Record<string, string>) => void; reset: (el: HTMLElement) => void };
+const turnstile = () => (window as unknown as { turnstile?: Turnstile }).turnstile;
 const TURNSTILE_SITE_KEY = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY;
 
 export default function AccountingSubscribeForm({
@@ -19,6 +21,7 @@ export default function AccountingSubscribeForm({
   initialCycle: "monthly" | "annual";
 }) {
   const formRef = useRef<HTMLFormElement>(null);
+  const checkRef = useRef<HTMLDivElement>(null);
   const [form, setForm] = useState({
     package: initialPackage as string,
     cycle: initialCycle as string,
@@ -50,6 +53,8 @@ export default function AccountingSubscribeForm({
       const data = await res.json();
       if (!res.ok || !data.ok) {
         setError(data.error || "Something went wrong. Please try again.");
+        // Each check result works once, so a retry needs a new one.
+        if (checkRef.current?.childElementCount) turnstile()?.reset(checkRef.current);
         setSubmitting(false);
         return;
       }
@@ -77,7 +82,16 @@ export default function AccountingSubscribeForm({
 
   return (
     <GlassCard contentClassName="p-8 md:p-10">
-      {TURNSTILE_SITE_KEY && <Script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer />}
+      {/* Explicit render: onReady runs on every visit, the automatic mode only on the first one. */}
+      {TURNSTILE_SITE_KEY && (
+        <Script
+          src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit"
+          onReady={() => {
+            const box = checkRef.current;
+            if (box && !box.childElementCount) turnstile()?.render(box, { sitekey: TURNSTILE_SITE_KEY, theme: "auto" });
+          }}
+        />
+      )}
       <form ref={formRef} onSubmit={handleSubmit} className="space-y-5">
         {error && (
           <p
@@ -214,7 +228,7 @@ export default function AccountingSubscribeForm({
           pay anything, and work starts once the first payment is made.
         </p>
 
-        {TURNSTILE_SITE_KEY && <div className="cf-turnstile" data-sitekey={TURNSTILE_SITE_KEY} data-theme="dark" />}
+        {TURNSTILE_SITE_KEY && <div ref={checkRef} />}
 
         <div className="pt-2">
           <button
