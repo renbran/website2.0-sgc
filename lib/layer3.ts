@@ -123,7 +123,7 @@ function config() {
   return { url: url.replace(/\/+$/, ""), db, key };
 }
 
-export async function call<T>(method: string, body: Record<string, unknown>, model = "layer3.checkout"): Promise<T> {
+export async function call<T>(method: string, body: Record<string, unknown>, model = "layer3.checkout", timeoutMs = 20_000): Promise<T> {
   const { url, db, key } = config();
   let res: Response;
   try {
@@ -136,7 +136,7 @@ export async function call<T>(method: string, body: Record<string, unknown>, mod
       },
       body: JSON.stringify(body),
       cache: "no-store",
-      signal: AbortSignal.timeout(20_000),
+      signal: AbortSignal.timeout(timeoutMs),
     });
   } catch (err) {
     throw new Layer3RequestError(`Odoo unreachable: ${(err as Error).name}`);

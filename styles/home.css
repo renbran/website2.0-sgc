@@ -227,7 +227,7 @@
 }
 
 /* Contact buttons */
-.tm-rail { position: fixed; z-index: 30; right: 12px; bottom: 16px; display: grid; gap: 10px; }
+.tm-rail { position: fixed; z-index: 30; right: 26px; bottom: 92px; display: grid; gap: 10px; }
 .tm-rail a { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 13px; background: #fff; color: #0F306A; box-shadow: 0 6px 20px rgba(3, 9, 24, .28); transition: background-color .2s; }
 .tm-rail a:hover { background: #DCE7F7; }
 .tm-rail .tm-rail-wa { background: #128C4B; color: #fff; }

@@ -39,6 +39,11 @@ const LAST_UPDATED = "Effective 1 July 2026";
 
 const dataWeCollect = [
   {
+    label: "The contact form, website chat and WhatsApp",
+    detail:
+      "We receive what you write and the contact details you give. An AI assistant reads your message to answer you, and we remove your name, email address and phone number before the AI service sees it as far as we can. A colleague can read the whole conversation.",
+  },
+  {
     label: "Contact enquiries you send us",
     detail:
       "When you email info@tachimao.com (or use a CTA that opens your mail client), we receive your name, email address, organisation, and the contents of your message. We use these only to reply.",
