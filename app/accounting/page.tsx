@@ -74,8 +74,8 @@ export default function AccountingPage() {
 
           <p className="glass glass-note mt-6 text-center text-[0.82rem] leading-relaxed text-[var(--text-muted)]">
             One-time onboarding and system setup: {aed(ONBOARDING_FEE)}. Extra users: USD 7 per user per month. Annual
-            prepayment: 12 for 11. All prices exclude 5% VAT. No free trial — your client portal opens as soon as your
-            first payment clears.
+            prepayment: 12 for 11. All prices exclude 5% VAT. No free trial. We talk with you first, and work starts
+            once the first payment is made.
           </p>
 
           <RevealOnScroll>
