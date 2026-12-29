@@ -3,36 +3,13 @@
 import Script from "next/script";
 import { useRef, useState } from "react";
 import GlassCard from "@/components/ui/GlassCard";
-import { ONBOARDING_FEE, PACKAGES, VAT_PERCENT, aed, packageByCode, type PackageCode } from "@/content/accounting-packages";
+import { ONBOARDING_FEE, PACKAGES, aed, type PackageCode } from "@/content/accounting-packages";
 
 const inputBase =
   "w-full rounded-lg border border-[var(--border)] bg-[var(--surface-high)] px-4 py-3 text-[0.9rem] text-[var(--text-primary)] placeholder:text-[var(--text-muted)] transition duration-200 focus:outline-none focus:border-[var(--accent-strong)] focus:ring-1 focus:ring-[rgba(104,150,220,0.25)]";
 const labelBase = "mb-1.5 block text-[0.72rem] font-semibold uppercase tracking-[0.14em] text-[var(--text-muted)]";
 
-const EMIRATES: [string, string][] = [
-  ["DU", "Dubai"],
-  ["AZ", "Abu Dhabi"],
-  ["SH", "Sharjah"],
-  ["AJ", "Ajman"],
-  ["UQ", "Umm Al Quwain"],
-  ["RK", "Ras Al Khaimah"],
-  ["FU", "Fujairah"],
-];
 const TURNSTILE_SITE_KEY = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY;
-const REQUEST_KEY = "sgc_acc_request_id";
-
-/** One id per signup attempt, kept for the tab's life so a retry never creates a second order. */
-function requestId(): string {
-  try {
-    const existing = sessionStorage.getItem(REQUEST_KEY);
-    if (existing) return existing;
-    const fresh = crypto.randomUUID();
-    sessionStorage.setItem(REQUEST_KEY, fresh);
-    return fresh;
-  } catch {
-    return crypto.randomUUID();
-  }
-}
 
 export default function AccountingSubscribeForm({
   initialPackage,
@@ -46,31 +23,17 @@ export default function AccountingSubscribeForm({
     package: initialPackage as string,
     cycle: initialCycle as string,
     company_name: "",
-    trade_licence_no: "",
-    trn: "",
     contact_name: "",
     email: "",
     mobile: "",
-    emirate: "DU",
+    message: "",
   });
   const [honeypot, setHoneypot] = useState("");
   const [submitting, setSubmitting] = useState(false);
+  const [sent, setSent] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
-  const update = (key: keyof typeof form, value: string) => {
-    setForm((f) => ({ ...f, [key]: value }));
-    // Changed details are a different order (Odoo refuses a reused id with other details).
-    try {
-      sessionStorage.removeItem(REQUEST_KEY);
-    } catch {
-      // storage unavailable: requestId() falls back to a fresh id anyway
-    }
-  };
-
-  const pkg = packageByCode(form.package) ?? PACKAGES[0];
-  const periodFee = form.cycle === "annual" ? pkg.monthly * 11 : pkg.monthly;
-  const untaxed = periodFee + ONBOARDING_FEE;
-  const total = Math.round(untaxed * (100 + VAT_PERCENT)) / 100;
+  const update = (key: keyof typeof form, value: string) => setForm((f) => ({ ...f, [key]: value }));
 
   async function handleSubmit(e: { preventDefault: () => void }) {
     e.preventDefault();
@@ -82,7 +45,7 @@ export default function AccountingSubscribeForm({
       const res = await fetch("/api/accounting/subscribe", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...form, request_id: requestId(), website: honeypot, turnstile_token: token }),
+        body: JSON.stringify({ ...form, website: honeypot, turnstile_token: token }),
       });
       const data = await res.json();
       if (!res.ok || !data.ok) {
@@ -90,12 +53,26 @@ export default function AccountingSubscribeForm({
         setSubmitting(false);
         return;
       }
-      // Sign & Pay happens on our Odoo portal; the accounting portal opens once payment clears.
-      window.location.href = data.checkout_url;
+      setSent(true);
     } catch {
       setError("We could not reach our server. Please check your connection and try again.");
       setSubmitting(false);
     }
+  }
+
+  if (sent) {
+    return (
+      <GlassCard contentClassName="p-8 md:p-10">
+        <div role="status" className="text-center">
+          <h2 className="font-fraunces text-2xl font-semibold text-[var(--text-primary)]">
+            Thank you. We have your request.
+          </h2>
+          <p className="mt-3 text-[0.95rem] leading-relaxed text-[var(--text-secondary)]">
+            Our team will contact you to talk through what you need. Nothing has been ordered or charged.
+          </p>
+        </div>
+      </GlassCard>
+    );
   }
 
   return (
@@ -162,51 +139,20 @@ export default function AccountingSubscribeForm({
             />
           </div>
           <div>
-            <label htmlFor="acc-licence" className={labelBase}>
-              Trade licence no.
+            <label htmlFor="acc-mobile" className={labelBase}>
+              Mobile / WhatsApp <span className="text-[var(--accent)]">*</span>
             </label>
             <input
-              id="acc-licence"
-              maxLength={64}
+              id="acc-mobile"
+              type="tel"
+              required
+              minLength={7}
+              maxLength={24}
+              autoComplete="tel"
               className={inputBase}
-              value={form.trade_licence_no}
-              onChange={(e) => update("trade_licence_no", e.target.value)}
+              value={form.mobile}
+              onChange={(e) => update("mobile", e.target.value)}
             />
-          </div>
-        </div>
-
-        <div className="grid gap-5 sm:grid-cols-2">
-          <div>
-            <label htmlFor="acc-trn" className={labelBase}>
-              VAT TRN (if registered)
-            </label>
-            <input
-              id="acc-trn"
-              inputMode="numeric"
-              pattern="\d{15}"
-              title="15 digits"
-              maxLength={15}
-              className={inputBase}
-              value={form.trn}
-              onChange={(e) => update("trn", e.target.value.replace(/\D/g, ""))}
-            />
-          </div>
-          <div>
-            <label htmlFor="acc-emirate" className={labelBase}>
-              Emirate <span className="text-[var(--accent)]">*</span>
-            </label>
-            <select
-              id="acc-emirate"
-              className={`${inputBase} appearance-none`}
-              value={form.emirate}
-              onChange={(e) => update("emirate", e.target.value)}
-            >
-              {EMIRATES.map(([code, name]) => (
-                <option key={code} value={code}>
-                  {name}
-                </option>
-              ))}
-            </select>
           </div>
         </div>
 
@@ -228,7 +174,7 @@ export default function AccountingSubscribeForm({
           </div>
           <div>
             <label htmlFor="acc-email" className={labelBase}>
-              Work email (your portal login) <span className="text-[var(--accent)]">*</span>
+              Work email <span className="text-[var(--accent)]">*</span>
             </label>
             <input
               id="acc-email"
@@ -244,17 +190,16 @@ export default function AccountingSubscribeForm({
         </div>
 
         <div>
-          <label htmlFor="acc-mobile" className={labelBase}>
-            Mobile / WhatsApp
+          <label htmlFor="acc-message" className={labelBase}>
+            What do you need help with?
           </label>
-          <input
-            id="acc-mobile"
-            type="tel"
-            maxLength={24}
-            autoComplete="tel"
+          <textarea
+            id="acc-message"
+            rows={4}
+            maxLength={2000}
             className={inputBase}
-            value={form.mobile}
-            onChange={(e) => update("mobile", e.target.value)}
+            value={form.message}
+            onChange={(e) => update("message", e.target.value)}
           />
         </div>
 
@@ -264,20 +209,10 @@ export default function AccountingSubscribeForm({
           <input id="acc-website" tabIndex={-1} autoComplete="off" value={honeypot} onChange={(e) => setHoneypot(e.target.value)} />
         </div>
 
-        <dl className="space-y-2 border-t border-[var(--border)] pt-5 text-[0.9rem]">
-          <div className="flex justify-between gap-3 text-[var(--text-secondary)]">
-            <dt>{form.cycle === "annual" ? `${pkg.name}, 12 months (pay 11)` : `${pkg.name}, first month`}</dt>
-            <dd>{aed(periodFee)}</dd>
-          </div>
-          <div className="flex justify-between gap-3 text-[var(--text-secondary)]">
-            <dt>Onboarding and system setup (one-time)</dt>
-            <dd>{aed(ONBOARDING_FEE)}</dd>
-          </div>
-          <div className="flex justify-between gap-3 font-semibold text-[var(--text-primary)]">
-            <dt>Due today incl. {VAT_PERCENT}% VAT</dt>
-            <dd>{aed(total)}</dd>
-          </div>
-        </dl>
+        <p className="border-t border-[var(--border)] pt-5 text-[0.85rem] leading-relaxed text-[var(--text-secondary)]">
+          One-time onboarding is {aed(ONBOARDING_FEE)}. Prices exclude 5% VAT. We agree the details with you before you
+          pay anything, and work starts once the first payment is made.
+        </p>
 
         {TURNSTILE_SITE_KEY && <div className="cf-turnstile" data-sitekey={TURNSTILE_SITE_KEY} data-theme="dark" />}
 
@@ -287,11 +222,10 @@ export default function AccountingSubscribeForm({
             disabled={submitting}
             className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-gold-gradient px-6 py-3.5 text-[0.9rem] font-bold text-[var(--bg)] transition duration-300 ease-out hover:shadow-[0_0_22px_rgba(104,150,220,0.35)] disabled:opacity-60"
           >
-            {submitting ? "Preparing your Order Form…" : "Continue to Order Form and payment"}
+            {submitting ? "Sending…" : "Ask us to contact you"}
           </button>
           <p className="mt-3 text-[0.75rem] leading-relaxed text-[var(--text-muted)]">
-            Next you review and sign the Order Form and pay by card. Your client portal opens as soon as the payment
-            clears, and the login link is emailed to the address above. The amount on the Order Form is the one charged.
+            This is a request, not an order. No card is needed and nothing is charged here.
           </p>
         </div>
       </form>

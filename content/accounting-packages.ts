@@ -138,7 +138,7 @@ export const MATRIX: [string, string[]][] = [
 export const FAQ: { q: string; a: string }[] = [
   {
     q: "Is there a free trial?",
-    a: "No. You pay the first month (or the annual prepayment) plus the one-time AED 500 onboarding, and your client portal opens as soon as the payment clears.",
+    a: "No. You pay the first month (or the annual prepayment) plus the one-time AED 500 onboarding before work starts. We talk with you first, so you know the package fits before you pay.",
   },
   {
     q: "What counts as a transaction?",

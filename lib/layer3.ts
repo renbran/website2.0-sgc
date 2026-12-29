@@ -173,13 +173,6 @@ export function createCheckout(payload: Record<string, unknown>): Promise<Checko
   return call<CheckoutResult>("create_or_get_checkout", { payload });
 }
 
-/** Accounting packages (sgc_accounting_checkout): same machine user, no trial, portal opens once paid. */
-export function createAccountingCheckout(
-  payload: Record<string, unknown>,
-): Promise<Pick<CheckoutResult, "checkout_url" | "sale_order_name" | "amount_total" | "currency">> {
-  return call("create_checkout", { payload }, "sgc.accounting.checkout");
-}
-
 export function orderStatus(requestId: string): Promise<OrderStatus> {
   return call<OrderStatus>("order_status", { request_id: requestId });
 }
