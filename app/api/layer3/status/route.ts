@@ -22,6 +22,8 @@ export async function GET(req: NextRequest) {
       paid: status.paid,
       account_state: status.account_state,
       tenant_url: status.tenant_url || null,
+      card_on_file: status.card_on_file,
+      trial_ends_at: status.trial_ends_at,
     }, { headers: { "Cache-Control": "no-store" } });
   } catch (err) {
     console.error("[api/layer3/status]", (err as Error).message);

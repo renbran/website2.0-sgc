@@ -52,7 +52,7 @@ type TrialSetupState = {
   currency: string;
 };
 
-export default function SubscribeForm({ cycle, users, trial = false }: { cycle: string; users: number; trial?: boolean }) {
+export default function SubscribeForm({ cycle, users, trial = false, noCard = false }: { cycle: string; users: number; trial?: boolean; noCard?: boolean }) {
   const formRef = useRef<HTMLFormElement>(null);
   const [form, setForm] = useState({
     company_name: "",
@@ -235,6 +235,28 @@ export default function SubscribeForm({ cycle, users, trial = false }: { cycle: 
         );
       } catch {
         // storage unavailable: not fatal — the done page is a deep-link fallback only.
+      }
+      if (trial && noCard) {
+        // No card on file: provision the tenant now, then go straight to the done page.
+        try {
+          const startRes = await fetch("/api/layer3/trial-start", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ request_id: id }),
+          });
+          const startData = await startRes.json();
+          if (!startRes.ok || !startData.ok) {
+            setSubmitting(false);
+            setError(startData.error || "We could not start your trial just now. Please try again.");
+            return;
+          }
+          window.location.href = `/subscribe/done?r=${encodeURIComponent(id)}`;
+          return;
+        } catch {
+          setSubmitting(false);
+          setError("We could not reach our server. Please check your connection and try again.");
+          return;
+        }
       }
       if (trial) {
         // The trial order exists now, but nothing is billed until the card that funds day 14
@@ -528,12 +550,16 @@ export default function SubscribeForm({ cycle, users, trial = false }: { cycle: 
             {submitting
               ? "Preparing your Order Form…"
               : trial
-                ? "Continue — add your card"
+                ? noCard
+                  ? "Start my 14-day trial"
+                  : "Continue — add your card"
                 : "Continue to Order Form"}
           </button>
           <p className="mt-3 text-[0.75rem] leading-relaxed text-[var(--text-muted)]">
             {trial
-              ? "Next you save a card so day 14 can be charged automatically. Nothing is taken today, and you can cancel any time during the 14 free days."
+              ? noCard
+                ? "No card needed to start. Your 14 days free begin as soon as you submit. On day 14 we email you to set up the subscription; until then, nothing is charged and your data stays in place."
+                : "Next you save a card so day 14 can be charged automatically. Nothing is taken today, and you can cancel any time during the 14 free days."
               : "Next you review and sign the Order Form and pay by card. Your workspace is set up as soon as payment clears. You can upload your trade licence afterwards; it never holds up activation."}
           </p>
         </div>

@@ -7,7 +7,7 @@ import {
   turnstileOk,
 } from "@/lib/layer3";
 
-import { ONLINE_PAYMENTS } from "@/content/canonical-facts";
+import { NO_CARD_TRIAL, ONLINE_PAYMENTS } from "@/content/canonical-facts";
 
 export const runtime = "nodejs";
 
@@ -24,12 +24,6 @@ function text(v: unknown, max: number): string {
  * Odoo and returns the hosted Sign & Pay link. No payment or customer data is stored here.
  */
 export async function POST(req: NextRequest) {
-  if (!ONLINE_PAYMENTS) {
-    return NextResponse.json(
-      { ok: false, error: "Online sign-up is paused. Please email info@tachimao.com and we will set you up." },
-      { status: 503 },
-    );
-  }
   const ip = clientIp(req.headers);
   if (rateLimited(`subscribe:${ip}`, 8)) {
     return NextResponse.json({ ok: false, error: "Too many attempts. Please try again in a few minutes." }, { status: 429 });
@@ -53,15 +47,24 @@ export async function POST(req: NextRequest) {
   const users = Number(body.users);
   const emirate = text(body.emirate, 2).toUpperCase() || "DU";
   const isTrial = body.trial === true;
-  // Trial signups don't pick a cycle or user count — they default to monthly / 5 users
-  // (the only product is the 5-user, AED-875/month Layer 3 plan).
+
   if (!REQUEST_ID_RE.test(requestId) || !EMIRATES.has(emirate)) {
     return NextResponse.json({ ok: false, error: "Please check the form and try again." }, { status: 400 });
   }
   if (!isTrial && (!CYCLES.has(cycle) || !Number.isInteger(users))) {
     return NextResponse.json({ ok: false, error: "Please check the form and try again." }, { status: 400 });
   }
+  // While card sign-up is paused (ONLINE_PAYMENTS=false), the only self-service path
+  // is the no-card 14-day trial.
+  if (!ONLINE_PAYMENTS && !(NO_CARD_TRIAL && isTrial)) {
+    return NextResponse.json(
+      { ok: false, error: "Online sign-up is paused. Please email info@tachimao.com and we will set you up." },
+      { status: 503 },
+    );
+  }
 
+  // Trial signups don't pick a cycle or user count — they default to monthly / 5 users
+  // (the only product is the 5-user, AED-875/month Layer 3 plan).
   const payload: Record<string, unknown> = {
     request_id: requestId,
     slug: text(body.slug, 30).toLowerCase(),
@@ -82,11 +85,9 @@ export async function POST(req: NextRequest) {
   try {
     const result = await createCheckout(payload);
 
-    // For trial signups, Odoo handles payment + provisioning + renewal monitoring
-    // through its built-in payment_stripe module. The bridge receives trial=true
-    // and creates the order in trial state with l3_trial_ends_at; Odoo's Sign & Pay
-    // page then collects card details and Odoo's subscription machinery handles the
-    // rest. We just return the standard checkout URL.
+    // For trial signups the customer never leaves this site when no card is taken
+    // (the form calls /api/layer3/trial-start next); with cards, Odoo's Sign & Pay
+    // page collects the card and its subscription machinery handles the rest.
     return NextResponse.json({
       ok: true,
       trial: isTrial,

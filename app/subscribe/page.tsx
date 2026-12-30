@@ -3,7 +3,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import SectionEyebrow from "@/components/ui/SectionEyebrow";
 import SubscribeForm from "@/components/layer3/SubscribeForm";
-import { ONLINE_PAYMENTS, PRICING } from "@/content/canonical-facts";
+import { ONLINE_PAYMENTS, NO_CARD_TRIAL, PRICING } from "@/content/canonical-facts";
 import SignupPaused from "@/components/ui/SignupPaused";
 
 export const metadata: Metadata = {
@@ -39,6 +39,8 @@ export default async function SubscribePage({
   // Form path stays reachable only through an explicit opt-out (?trial=0).
   const optOut = params.trial === "0" || params.trial === "false";
   const trial = !ONLINE_PAYMENTS || !optOut;
+  const showForm = ONLINE_PAYMENTS || NO_CARD_TRIAL;
+  const noCard = NO_CARD_TRIAL && !ONLINE_PAYMENTS;
   return (
     <>
       <Navbar />
@@ -58,16 +60,16 @@ export default async function SubscribePage({
               )}
             </h1>
             <p className="mx-auto mt-4 max-w-2xl text-[15px] leading-relaxed text-[var(--text-secondary)]">
-              {!ONLINE_PAYMENTS
+              {!ONLINE_PAYMENTS && !NO_CARD_TRIAL
                 ? "Your own system, five users included. The first 14 days are free."
                 : trial
-                ? "Card required, nothing charged today. 14 days free, then AED 875/month (5 users included). Your workspace is provisioned as soon as the card is saved."
+                ? "No card needed to start. 14 days free, then AED 875/month (5 users included). Your workspace is provisioned as soon as you submit."
                 : "These are the details for your Order Form. Regulatory items such as goAML, MLRO or TRN are not needed to start."}
             </p>
           </div>
           <div className="mt-6">
-            {ONLINE_PAYMENTS ? (
-              <SubscribeForm cycle={cycle} users={users} trial={trial} />
+            {showForm ? (
+              <SubscribeForm cycle={cycle} users={users} trial={trial} noCard={noCard} />
             ) : (
               <SignupPaused about="the 14-day free trial" />
             )}

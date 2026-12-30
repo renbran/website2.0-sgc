@@ -5,7 +5,7 @@ import GlassCard from "@/components/ui/GlassCard";
 import { money } from "./format";
 
 type Saved = { checkout_url: string; slug: string; order: string; total: number; currency: string };
-type Status = { found: boolean; paid?: boolean; account_state?: string; tenant_url?: string | null };
+type Status = { found: boolean; paid?: boolean; account_state?: string; tenant_url?: string | null; card_on_file?: boolean; trial_ends_at?: string };
 
 const POLL_MS = 5000;
 
@@ -63,11 +63,15 @@ export default function SubscribeStatus({ requestId }: { requestId: string }) {
           </p>
           {paid ? (
             <p className="mt-2 text-[var(--text-primary)]">Signed and paid. Thank you.</p>
-          ) : isTrial ? (            <>
+          ) : isTrial ? (
+            <>
               <p className="mt-2 text-[var(--text-secondary)]">
-                Your 14-day trial is active. Your Order Form{saved?.order ? ` ${saved.order}` : ""} is ready
-                {saved ? ` (${money(saved.total, saved.currency)} including VAT)` : ""}. Nothing is due today — the
-                card you saved is charged on day 14, and you can cancel any time before then.
+                Your 14-day trial is active{status?.trial_ends_at ? `, ending ${status.trial_ends_at}` : ""}. Your Order Form
+                {saved?.order ? ` ${saved.order}` : ""} is ready
+                {saved ? ` (${money(saved.total, saved.currency)} including VAT)` : ""}.{" "}
+                {status?.card_on_file
+                  ? "Nothing is due today — the card you saved is charged on day 14, and you can cancel any time before then."
+                  : "No card was taken to start; nothing is charged today. We will email you before day 14 to set up the subscription, and you can cancel any time during the 14 free days."}
               </p>
               {saved?.checkout_url && (
                 <a

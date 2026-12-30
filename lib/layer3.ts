@@ -70,6 +70,8 @@ export type OrderStatus =
       paid: boolean;
       tenant_url: string | false;
       docs_status: string;
+      card_on_file?: boolean;
+      trial_ends_at?: string;
     };
 
 /** The trial's card step: enough to run Stripe Elements, and nothing secret. */
@@ -194,6 +196,11 @@ export function trialComplete(requestId: string, setupIntentId: string): Promise
     request_id: requestId,
     setup_intent_id: setupIntentId,
   });
+}
+
+/** No-card trial: provision the tenant on signup. Nothing touches Stripe. */
+export function startTrialWithoutCard(requestId: string): Promise<TrialComplete> {
+  return call<TrialComplete>("start_trial_without_card", { request_id: requestId });
 }
 
 export function slugMessage(reason: string): string {

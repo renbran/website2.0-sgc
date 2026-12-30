@@ -15,6 +15,9 @@
 /** Card sign-up (Stripe). Off until the new payment provider is connected; true brings the forms back. */
 export const ONLINE_PAYMENTS: boolean = false;
 
+/** No-card 14-day trial (AED 875/month, 5 users). Live while Stripe card sign-up is paused. */
+export const NO_CARD_TRIAL: boolean = true;
+
 export const ORG = {
   legalName: "Scholarix Global Consultants FZCO", // [LICENSE] license no. 45160
   tradingName: "Tachimao",
