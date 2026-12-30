@@ -242,8 +242,8 @@ export const PRICING = {
   },
   onboarding: {
     label: "One-time onboarding fee",
-    price: "AED 1,500",
-    detail: "Waived for founding clients while their subscription stays active.",
+    price: "AED 4,600",
+    detail: "One-time fee, payable once.",
   },
 } as const;
 

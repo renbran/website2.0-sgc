@@ -3,7 +3,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import SectionEyebrow from "@/components/ui/SectionEyebrow";
 import SubscribeForm from "@/components/layer3/SubscribeForm";
-import { ONLINE_PAYMENTS } from "@/content/canonical-facts";
+import { ONLINE_PAYMENTS, PRICING } from "@/content/canonical-facts";
 import SignupPaused from "@/components/ui/SignupPaused";
 
 export const metadata: Metadata = {
@@ -72,6 +72,10 @@ export default async function SubscribePage({
               <SignupPaused about="the 14-day free trial" />
             )}
           </div>
+          <p className="glass glass-note mt-6 text-center text-[0.82rem] leading-relaxed text-[var(--text-muted)]">
+            One-time onboarding fee: {PRICING.onboarding.price}. After the 14-day trial: {PRICING.subscription.price}, five
+            users included. All prices exclude 5% VAT.
+          </p>
         </div>
       </main>
       <Footer />

@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import GlassCard from "@/components/ui/GlassCard";
-import { ONLINE_PAYMENTS, PRICING } from "@/content/canonical-facts";
+import { ONLINE_PAYMENTS } from "@/content/canonical-facts";
 import type { Pricing } from "@/lib/layer3";
 import { CYCLE_LABEL, cycleCharge, money, period, vat } from "./format";
 
@@ -72,8 +72,7 @@ export default function PricingPlans({ pricing }: { pricing: Pricing }) {
         />
         <p className="mt-2 text-[0.85rem] text-[var(--text-secondary)]">
           {pricing.included_users} users are included. Each additional user is{" "}
-          {money(pricing.user_monthly, pricing.currency)} a month
-          {pricing.founding ? " at the founding rate" : ""}.
+          {money(pricing.user_monthly, pricing.currency)} a month.
         </p>
       </div>
 
@@ -122,12 +121,10 @@ export default function PricingPlans({ pricing }: { pricing: Pricing }) {
             Talk to us to get started
           </Link>
         )}
-        {pricing.founding && (
-          <p className="mt-3 text-[0.78rem] leading-relaxed text-[var(--text-muted)]">
-            Founding clients: the one-time onboarding fee ({PRICING.onboarding.price}) is waived, and the founding rate holds while
-            your subscription stays active.
-          </p>
-        )}
+        <p className="mt-3 text-[0.78rem] leading-relaxed text-[var(--text-muted)]">
+          One-time onboarding fee: {money(pricing.setup.unit_price, pricing.setup.currency)}. Prices exclude{" "}
+          {pricing.vat_percent}% VAT.
+        </p>
       </div>
     </GlassCard>
   );

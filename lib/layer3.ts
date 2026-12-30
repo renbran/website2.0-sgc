@@ -39,6 +39,12 @@ export type Pricing = {
   open: boolean;
   checkout_enabled: boolean;
   cycles: CyclePrice[];
+  setup: {
+    name: string;
+    unit_price: number;
+    waived: boolean;
+    currency: string;
+  };
 };
 
 export type CheckoutResult = {
@@ -95,7 +101,7 @@ const USER_MESSAGES: Record<string, string> = {
   layer3_slug_invalid:
     "The workspace address must be 3 to 30 lowercase letters, numbers or hyphens, starting with a letter.",
   layer3_waitlist: "We have reached our current capacity. Leave your details and we will contact you.",
-  layer3_sales_assisted: "Our founding places are full. Please contact us and we will set you up directly.",
+  layer3_sales_assisted: "Online signup is not open. Please contact us and we will set you up directly.",
   layer3_stripe_not_configured:
     "Online card payments are unavailable right now. Please email info@tachimao.com and we will set you up.",
   layer3_trial_not_found:

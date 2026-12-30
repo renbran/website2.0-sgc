@@ -56,7 +56,7 @@ const faqs = [
   },
   {
     q: "Can I rent Odoo instead of buying a full setup?",
-    a: "Yes. The hosted subscription starts at AED 875 a month with five users, plus a one-time AED 1,500 start fee. It has no fixed end date and runs until you cancel under your order form.",
+    a: "Yes. The hosted subscription starts at AED 875 a month with five users, plus a one-time AED 4,600 onboarding fee. It has no fixed end date and runs until you cancel under your order form.",
   },
   {
     q: "Who owns the system and the data?",
@@ -157,7 +157,7 @@ export default function OdooImplementationCostPage() {
               rows: [
                 ["Standard setup", "AED 14,000 + AED 2,800 care", "AED 16,800"],
                 ["With customization", "AED 24,000 + AED 4,800 care", "AED 28,800"],
-                ["Hosted subscription, five users", "AED 875 x 12 months + AED 1,500 one-time start fee", "AED 12,000"],
+                ["Hosted subscription, five users", "AED 875 x 12 months + AED 4,600 one-time onboarding fee", "AED 15,100"],
               ],
             },
           },
