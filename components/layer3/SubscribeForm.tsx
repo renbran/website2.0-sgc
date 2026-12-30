@@ -477,7 +477,7 @@ export default function SubscribeForm({ cycle, users, trial = false, noCard = fa
               aria-describedby="l3-slug-status"
               autoComplete="off"
             />
-            <span className="shrink-0 text-[0.9rem] text-[var(--text-secondary)]">.sgctech.ai</span>
+            <span className="shrink-0 text-[0.9rem] text-[var(--text-secondary)]">.tachimao.com</span>
           </div>
           <p id="l3-slug-status" aria-live="polite" className="mt-1.5 min-h-[1.25rem] text-[0.8rem]">
             {slug.checking ? (

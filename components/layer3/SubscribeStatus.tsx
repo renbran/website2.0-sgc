@@ -52,7 +52,7 @@ export default function SubscribeStatus({ requestId }: { requestId: string }) {
   // SSR/hydration gap: until the status API answers, render neutral copy.
   // Trial users must never briefly see "sign and pay" instructions.
   const unknown = status === null;
-  const tenantUrl = status?.tenant_url || (saved?.slug ? `https://${saved.slug}.sgctech.ai` : null);
+  const tenantUrl = status?.tenant_url || (saved?.slug ? `https://${saved.slug}.tachimao.com` : null);
 
   return (
     <GlassCard contentClassName="p-8 md:p-10">
