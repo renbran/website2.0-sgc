@@ -243,7 +243,7 @@ export const PRICING = {
   onboarding: {
     label: "One-time onboarding fee",
     price: "AED 4,600",
-    detail: "One-time fee, payable once.",
+    detail: "Payable once, non-recurring.",
   },
 } as const;
 

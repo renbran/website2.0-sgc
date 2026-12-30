@@ -122,8 +122,7 @@ export default function PricingPlans({ pricing }: { pricing: Pricing }) {
           </Link>
         )}
         <p className="mt-3 text-[0.78rem] leading-relaxed text-[var(--text-muted)]">
-          One-time onboarding fee: {money(pricing.setup.unit_price, pricing.setup.currency)}. Prices exclude{" "}
-          {pricing.vat_percent}% VAT.
+          One-time onboarding fee: {money(pricing.setup.unit_price, pricing.setup.currency)}.
         </p>
       </div>
     </GlassCard>
