@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_UPDATED = "Effective 1 July 2026";
+const LAST_UPDATED = "Effective 31 December 2026";
 
 const dataWeCollect = [
   {
@@ -63,6 +63,7 @@ const dataWeCollect = [
 const howWeUseIt = [
   "To respond to your enquiry and provide the services you requested.",
   "To operate, secure, and improve tachimao.com (e.g. diagnosing outages, blocking abuse).",
+  "To send you Tachimao news and offers by email, only if you ticked the box for it on one of our forms. We keep the date and the wording of your consent. Every email has an unsubscribe link, and you can also write to privacy@tachimao.com.",
   "To comply with UAE law and respond to lawful requests from public authorities.",
 ];
 
@@ -162,7 +163,7 @@ export default function PrivacyPage() {
           <PrivacySection
             number="02"
             title="How we use it"
-            intro="Three purposes, narrowly defined."
+            intro="Four purposes, narrowly defined."
           >
             <ol className="space-y-3">
               {howWeUseIt.map((item, i) => (

@@ -54,6 +54,7 @@ export async function POST(req: NextRequest) {
       email,
       phone,
       companyName: company,
+      marketingConsent: body?.marketing_consent === true,
       description: [
         `<p><strong>Service:</strong> Accounting package ${escapeHtml(pkg.name)}, ${aed(pkg.monthly)}/month, ${
           annual ? "annual prepayment (12 for 11)" : "monthly billing"

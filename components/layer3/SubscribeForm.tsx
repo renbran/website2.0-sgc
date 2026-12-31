@@ -4,6 +4,7 @@ import Script from "next/script";
 import { useEffect, useRef, useState } from "react";
 import type { Stripe, StripeElements, StripePaymentElement } from "@stripe/stripe-js";
 import GlassCard from "@/components/ui/GlassCard";
+import MarketingConsent from "@/components/MarketingConsent";
 
 const inputBase =
   "w-full rounded-lg border border-[var(--border)] bg-[var(--surface-high)] px-4 py-3 text-[0.9rem] text-[var(--text-primary)] placeholder:text-[var(--text-muted)] transition duration-200 focus:outline-none focus:border-[var(--accent-strong)] focus:ring-1 focus:ring-[rgba(104,150,220,0.25)]";
@@ -66,6 +67,7 @@ export default function SubscribeForm({ cycle, users, trial = false, noCard = fa
     users,
   });
   const [honeypot, setHoneypot] = useState("");
+  const [marketing, setMarketing] = useState(false);
   const [slug, setSlug] = useState<SlugState>({ checking: false, available: null, message: "" });
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -219,7 +221,7 @@ export default function SubscribeForm({ cycle, users, trial = false, noCard = fa
       const res = await fetch("/api/layer3/subscribe", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...form, trial, request_id: id, website: honeypot, turnstile_token: token }),
+        body: JSON.stringify({ ...form, trial, request_id: id, website: honeypot, turnstile_token: token, marketing_consent: marketing }),
       });
       const data = await res.json();
       if (!res.ok || !data.ok) {
@@ -543,6 +545,8 @@ export default function SubscribeForm({ cycle, users, trial = false, noCard = fa
             onChange={(e) => setHoneypot(e.target.value)}
           />
         </div>
+
+        <MarketingConsent id="l3-marketing" checked={marketing} onChange={setMarketing} />
 
         {TURNSTILE_SITE_KEY && <div className="cf-turnstile" data-sitekey={TURNSTILE_SITE_KEY} data-theme="dark" />}
 

@@ -15,6 +15,8 @@ export interface CreateLeadInput {
   jobTitle?: string;
   /** HTML body. The "Submitted via tachimao.com" line is what makes the lead agent greet the person. */
   description?: string;
+  /** True only when the person ticked the box for news and offers. */
+  marketingConsent?: boolean;
 }
 
 /** Returns the id of the new lead. Never echo an error from here to the browser. */
@@ -27,6 +29,7 @@ export function createLead(input: CreateLeadInput): Promise<number> {
     partner_name: input.companyName,
     function: input.jobTitle,
     description: input.description,
+    marketing_consent: input.marketingConsent === true,
   };
   return call<number>("tachimao_website_enquiry", { values }, "crm.lead");
 }

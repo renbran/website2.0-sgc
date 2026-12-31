@@ -85,6 +85,7 @@ export async function POST(req: NextRequest) {
   if (mobile) payload.mobile = mobile;
   const licence = text(body.trade_licence_no, 64);
   if (licence) payload.trade_licence_no = licence;
+  if (body.marketing_consent === true) payload.marketing_consent = true;
 
   try {
     const result = await createCheckout(payload);

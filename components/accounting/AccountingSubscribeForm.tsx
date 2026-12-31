@@ -3,6 +3,7 @@
 import Script from "next/script";
 import { useRef, useState } from "react";
 import GlassCard from "@/components/ui/GlassCard";
+import MarketingConsent from "@/components/MarketingConsent";
 import { ONBOARDING_FEE, PACKAGES, aed, type PackageCode } from "@/content/accounting-packages";
 
 const inputBase =
@@ -32,6 +33,7 @@ export default function AccountingSubscribeForm({
     message: "",
   });
   const [honeypot, setHoneypot] = useState("");
+  const [marketing, setMarketing] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [sent, setSent] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -48,7 +50,7 @@ export default function AccountingSubscribeForm({
       const res = await fetch("/api/accounting/subscribe", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...form, website: honeypot, turnstile_token: token }),
+        body: JSON.stringify({ ...form, website: honeypot, turnstile_token: token, marketing_consent: marketing }),
       });
       const data = await res.json();
       if (!res.ok || !data.ok) {
@@ -227,6 +229,8 @@ export default function AccountingSubscribeForm({
           One-time onboarding is {aed(ONBOARDING_FEE)}. Prices exclude 5% VAT. We agree the details with you before you
           pay anything, and work starts once the first payment is made.
         </p>
+
+        <MarketingConsent id="acc-marketing" checked={marketing} onChange={setMarketing} />
 
         {TURNSTILE_SITE_KEY && <div ref={checkRef} />}
 

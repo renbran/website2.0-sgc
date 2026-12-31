@@ -29,6 +29,7 @@ type ContactPayload = {
   company?: string;
   service?: string;
   message?: string;
+  marketing_consent?: boolean;
   // Honeypot field: real users never fill this in (hidden via CSS on the form).
   website?: string;
 };
@@ -102,6 +103,7 @@ export async function POST(req: NextRequest) {
       email,
       phone,
       companyName: company,
+      marketingConsent: body.marketing_consent === true,
       description: descriptionLines.join("\n"),
     });
     return NextResponse.json({ ok: true, leadId });

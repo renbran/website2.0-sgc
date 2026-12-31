@@ -2,6 +2,7 @@
 
 import { useCallback, useState } from "react";
 import GlassCard from "@/components/ui/GlassCard";
+import MarketingConsent from "@/components/MarketingConsent";
 import { trackEvent } from "@/lib/analytics";
 
 const services = [
@@ -39,6 +40,7 @@ export default function ContactForm() {
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
   // Honeypot — real users never see or fill this field (visually hidden below).
   const [honeypot, setHoneypot] = useState("");
+  const [marketing, setMarketing] = useState(false);
 
   const update = useCallback(
     (field: keyof FormData, value: string) =>
@@ -56,7 +58,7 @@ export default function ContactForm() {
         const res = await fetch("/api/contact", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ ...form, website: honeypot }),
+          body: JSON.stringify({ ...form, website: honeypot, marketing_consent: marketing }),
         });
         const data = await res.json().catch(() => ({ ok: false }));
 
@@ -80,7 +82,7 @@ export default function ContactForm() {
         setSubmitting(false);
       }
     },
-    [form, honeypot],
+    [form, honeypot, marketing],
   );
 
   if (submitted) {
@@ -103,6 +105,7 @@ export default function ContactForm() {
           onClick={() => {
             setSubmitted(false);
             setForm(initial);
+            setMarketing(false);
           }}
           className="mt-6 text-[0.85rem] font-semibold text-[var(--accent)] transition duration-200 hover:text-[var(--champagne)]"
         >
@@ -247,6 +250,8 @@ export default function ContactForm() {
             className={`${inputBase} resize-y min-h-[120px]`}
           />
         </div>
+
+        <MarketingConsent id="contact-marketing" checked={marketing} onChange={setMarketing} />
 
         {/* Submit */}
         <div className="pt-2">
