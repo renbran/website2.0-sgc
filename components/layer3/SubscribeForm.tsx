@@ -199,6 +199,11 @@ export default function SubscribeForm({ cycle, users, trial = false, noCard = fa
     }
   }
 
+  // A Turnstile token works once, so every failed attempt needs a fresh one.
+  useEffect(() => {
+    if (error) (window as unknown as { turnstile?: { reset: () => void } }).turnstile?.reset();
+  }, [error]);
+
   async function handleSubmit(e: { preventDefault: () => void }) {
     e.preventDefault();
     setError(null);
