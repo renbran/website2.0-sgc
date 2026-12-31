@@ -298,7 +298,8 @@ export default function SubscribeForm({ tenantType = "", cycle, users, trial = f
   if (reference) {
     return (
       <GlassCard contentClassName="p-8 md:p-10">
-        <div role="status">
+        {/* the form above was longer: without this the visitor is left at the bottom of the page */}
+        <div role="status" ref={(el) => el?.scrollIntoView({ block: "center" })}>
           <h2 className="font-fraunces text-2xl font-semibold leading-tight text-[var(--text-primary)]">Thank you, we have your request</h2>
           <p className="mt-3 text-[0.95rem] leading-relaxed text-[var(--text-secondary)]">
             Your reference is {reference}. We sent a confirmation to {form.email}. Our support team will contact you to talk
