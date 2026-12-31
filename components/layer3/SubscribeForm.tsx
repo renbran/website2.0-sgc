@@ -5,6 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import type { Stripe, StripeElements, StripePaymentElement } from "@stripe/stripe-js";
 import GlassCard from "@/components/ui/GlassCard";
 import MarketingConsent from "@/components/MarketingConsent";
+import { MAX_REQUIREMENT, OTHER, TENANT_TYPES } from "@/lib/tenantTypes";
 
 const inputBase =
   "w-full rounded-lg border border-[var(--border)] bg-[var(--surface-high)] px-4 py-3 text-[0.9rem] text-[var(--text-primary)] placeholder:text-[var(--text-muted)] transition duration-200 focus:outline-none focus:border-[var(--accent-strong)] focus:ring-1 focus:ring-[rgba(104,150,220,0.25)]";
@@ -53,7 +54,7 @@ type TrialSetupState = {
   currency: string;
 };
 
-export default function SubscribeForm({ cycle, users, trial = false, noCard = false }: { cycle: string; users: number; trial?: boolean; noCard?: boolean }) {
+export default function SubscribeForm({ tenantType = "", cycle, users, trial = false, noCard = false }: { tenantType?: string; cycle: string; users: number; trial?: boolean; noCard?: boolean }) {
   const formRef = useRef<HTMLFormElement>(null);
   const [form, setForm] = useState({
     company_name: "",
@@ -63,11 +64,15 @@ export default function SubscribeForm({ cycle, users, trial = false, noCard = fa
     mobile: "",
     emirate: "DU",
     slug: "",
+    tenant_type: tenantType,
+    requirement: "",
     cycle,
     users,
   });
   const [honeypot, setHoneypot] = useState("");
   const [marketing, setMarketing] = useState(false);
+  const [reference, setReference] = useState("");
+  const other = form.tenant_type === OTHER;
   const [slug, setSlug] = useState<SlugState>({ checking: false, available: null, message: "" });
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -209,7 +214,7 @@ export default function SubscribeForm({ cycle, users, trial = false, noCard = fa
   async function handleSubmit(e: { preventDefault: () => void }) {
     e.preventDefault();
     setError(null);
-    if (slug.available === false) {
+    if (!other && slug.available === false) {
       setError(slug.message || "Please choose another workspace address.");
       return;
     }
@@ -226,6 +231,11 @@ export default function SubscribeForm({ cycle, users, trial = false, noCard = fa
       const data = await res.json();
       if (!res.ok || !data.ok) {
         setError(data.error || "Something went wrong. Please try again.");
+        setSubmitting(false);
+        return;
+      }
+      if (other) {
+        setReference(data.reference);
         setSubmitting(false);
         return;
       }
@@ -283,6 +293,20 @@ export default function SubscribeForm({ cycle, users, trial = false, noCard = fa
       setError("We could not reach our server. Please check your connection and try again.");
       setSubmitting(false);
     }
+  }
+
+  if (reference) {
+    return (
+      <GlassCard contentClassName="p-8 md:p-10">
+        <div role="status">
+          <h2 className="font-fraunces text-2xl font-semibold leading-tight text-[var(--text-primary)]">Thank you, we have your request</h2>
+          <p className="mt-3 text-[0.95rem] leading-relaxed text-[var(--text-secondary)]">
+            Your reference is {reference}. We sent a confirmation to {form.email}. Our support team will contact you to talk
+            about what your business needs.
+          </p>
+        </div>
+      </GlassCard>
+    );
   }
 
   if (stage === "card") {
@@ -368,6 +392,52 @@ export default function SubscribeForm({ cycle, users, trial = false, noCard = fa
           >
             {error}
           </p>
+        )}
+
+        <div>
+          <label htmlFor="l3-type" className={labelBase}>
+            Type of business <span className="text-[var(--accent)]">*</span>
+          </label>
+          <select
+            id="l3-type"
+            required
+            className={`${inputBase} appearance-none`}
+            value={form.tenant_type}
+            onChange={(e) => update("tenant_type", e.target.value)}
+            aria-describedby="l3-type-help"
+          >
+            <option value="" disabled>
+              Please choose
+            </option>
+            {TENANT_TYPES.map(([code, name]) => (
+              <option key={code} value={code}>
+                {name}
+              </option>
+            ))}
+            <option value={OTHER}>Other: tell us what you need</option>
+          </select>
+          <p id="l3-type-help" className="mt-1.5 text-[0.8rem] text-[var(--text-muted)]">
+            {other
+              ? "Tell us what you need and our support team will contact you. No workspace is set up yet."
+              : "We set up your workspace with the apps for this business."}
+          </p>
+        </div>
+
+        {other && (
+          <div>
+            <label htmlFor="l3-requirement" className={labelBase}>
+              What does your business need? <span className="text-[var(--accent)]">*</span>
+            </label>
+            <textarea
+              id="l3-requirement"
+              required
+              rows={4}
+              maxLength={MAX_REQUIREMENT}
+              className={inputBase}
+              value={form.requirement}
+              onChange={(e) => update("requirement", e.target.value)}
+            />
+          </div>
         )}
 
         <div className="grid gap-5 sm:grid-cols-2">
@@ -468,7 +538,7 @@ export default function SubscribeForm({ cycle, users, trial = false, noCard = fa
           </div>
         </div>
 
-        <div>
+        {!other && <div>
           <label htmlFor="l3-slug" className={labelBase}>
             Your workspace address <span className="text-[var(--accent)]">*</span>
           </label>
@@ -495,9 +565,9 @@ export default function SubscribeForm({ cycle, users, trial = false, noCard = fa
               <span className="text-[var(--accent-copper)]">{slug.message}</span>
             ) : null}
           </p>
-        </div>
+        </div>}
 
-        {!trial && (
+        {!trial && !other && (
           <div className="grid gap-5 sm:grid-cols-2">
             <div>
               <label htmlFor="l3-cycle" className={labelBase}>
@@ -556,7 +626,11 @@ export default function SubscribeForm({ cycle, users, trial = false, noCard = fa
             disabled={submitting || slug.checking}
             className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-gold-gradient px-6 py-3.5 text-[0.9rem] font-bold text-[var(--bg)] transition duration-300 ease-out hover:shadow-[0_0_22px_rgba(104,150,220,0.35)] disabled:opacity-60"
           >
-            {submitting
+            {other
+              ? submitting
+                ? "Sending your request…"
+                : "Send my request"
+              : submitting
               ? "Preparing your Order Form…"
               : trial
                 ? noCard
@@ -565,7 +639,9 @@ export default function SubscribeForm({ cycle, users, trial = false, noCard = fa
                 : "Continue to Order Form"}
           </button>
           <p className="mt-3 text-[0.75rem] leading-relaxed text-[var(--text-muted)]">
-            {trial
+            {other
+              ? "Nothing is charged. We reply to the email address above."
+              : trial
               ? noCard
                 ? "No card needed to start. Your 14 days free begin as soon as you submit. On day 14 we email you to set up the subscription; until then, nothing is charged and your data stays in place."
                 : "Next you save a card so day 14 can be charged automatically. Nothing is taken today, and you can cancel any time during the 14 free days."

@@ -34,4 +34,9 @@ export function createLead(input: CreateLeadInput): Promise<number> {
   return call<number>("tachimao_website_enquiry", { values }, "crm.lead");
 }
 
+/** Signup with "Other" as business: opens a support ticket and emails the customer a confirmation. Returns the ticket number. */
+export function requestOther(values: Record<string, unknown>): Promise<string> {
+  return call<string>("tachimao_website_other", { values }, "crm.lead");
+}
+
 export { Layer3ConfigError as OdooConfigError, Layer3RequestError as OdooRequestError };

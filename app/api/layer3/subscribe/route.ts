@@ -6,6 +6,8 @@ import {
   rateLimited,
   turnstileOk,
 } from "@/lib/layer3";
+import { requestOther } from "@/lib/odoo";
+import { isTenantType, MAX_REQUIREMENT, OTHER } from "@/lib/tenantTypes";
 
 import { NO_CARD_TRIAL, ONLINE_PAYMENTS } from "@/content/canonical-facts";
 
@@ -47,9 +49,36 @@ export async function POST(req: NextRequest) {
   const users = Number(body.users);
   const emirate = text(body.emirate, 2).toUpperCase() || "DU";
   const isTrial = body.trial === true;
+  const tenantType = text(body.tenant_type, 20);
 
   if (!REQUEST_ID_RE.test(requestId) || !EMIRATES.has(emirate)) {
     return NextResponse.json({ ok: false, error: "Please check the form and try again." }, { status: 400 });
+  }
+  if (tenantType === OTHER) {
+    const values = {
+      company_name: text(body.company_name, 120),
+      contact_name: text(body.contact_name, 80),
+      email: text(body.email, 254).toLowerCase(),
+      mobile: text(body.mobile, 24),
+      requirement: text(body.requirement, MAX_REQUIREMENT),
+      marketing_consent: body.marketing_consent === true,
+    };
+    if (!values.company_name || !values.contact_name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(values.email) || !values.requirement) {
+      return NextResponse.json({ ok: false, error: "Please fill in your company, name, email and what you need." }, { status: 400 });
+    }
+    try {
+      return NextResponse.json({ ok: true, reference: await requestOther(values) });
+    } catch (err) {
+      console.error("[api/layer3/subscribe] other", (err as Error).message);
+      return NextResponse.json(
+        { ok: false, error: "We could not send your request right now. Please try again, or email support@tachimao.com." },
+        { status: 502 },
+      );
+    }
+  }
+  // Never guessed: it decides which workspace is set up.
+  if (!isTenantType(tenantType)) {
+    return NextResponse.json({ ok: false, error: "Please choose your type of business." }, { status: 400 });
   }
   if (!isTrial && (!CYCLES.has(cycle) || !Number.isInteger(users))) {
     return NextResponse.json({ ok: false, error: "Please check the form and try again." }, { status: 400 });
@@ -75,12 +104,9 @@ export async function POST(req: NextRequest) {
     users: isTrial ? 5 : users,
     country_code: "AE",
     emirate,
+    tenant_type: tenantType,
   };
-  if (isTrial) {
-    payload.trial = true;
-    // Website trials are for brokerages. Without this Odoo falls back to the developer template.
-    payload.tenant_type = "brokerage";
-  }
+  if (isTrial) payload.trial = true;
   const mobile = text(body.mobile, 24);
   if (mobile) payload.mobile = mobile;
   const licence = text(body.trade_licence_no, 64);

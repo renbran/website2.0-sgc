@@ -4,6 +4,7 @@ import Footer from "@/components/Footer";
 import SectionEyebrow from "@/components/ui/SectionEyebrow";
 import SubscribeForm from "@/components/layer3/SubscribeForm";
 import { ONLINE_PAYMENTS, NO_CARD_TRIAL, PRICING } from "@/content/canonical-facts";
+import { isTenantType } from "@/lib/tenantTypes";
 import SignupPaused from "@/components/ui/SignupPaused";
 
 export const metadata: Metadata = {
@@ -29,7 +30,7 @@ const CYCLES = new Set(["monthly", "quarterly", "half_yearly", "annual"]);
 export default async function SubscribePage({
   searchParams,
 }: {
-  searchParams: Promise<{ cycle?: string; users?: string; trial?: string }>;
+  searchParams: Promise<{ cycle?: string; users?: string; trial?: string; type?: string }>;
 }) {
   const params = await searchParams;
   const cycle = CYCLES.has(params.cycle || "") ? (params.cycle as string) : "monthly";
@@ -39,6 +40,7 @@ export default async function SubscribePage({
   // Form path stays reachable only through an explicit opt-out (?trial=0).
   const optOut = params.trial === "0" || params.trial === "false";
   const trial = !ONLINE_PAYMENTS || !optOut;
+  const tenantType = isTenantType(params.type) ? params.type : "";
   const showForm = ONLINE_PAYMENTS || NO_CARD_TRIAL;
   const noCard = NO_CARD_TRIAL && !ONLINE_PAYMENTS;
   return (
@@ -69,7 +71,7 @@ export default async function SubscribePage({
           </div>
           <div className="mt-6">
             {showForm ? (
-              <SubscribeForm cycle={cycle} users={users} trial={trial} noCard={noCard} />
+              <SubscribeForm tenantType={tenantType} cycle={cycle} users={users} trial={trial} noCard={noCard} />
             ) : (
               <SignupPaused about="the 14-day free trial" />
             )}
