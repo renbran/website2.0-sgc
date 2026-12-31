@@ -39,7 +39,7 @@ work begins; go-live is staged, with hypercare included in delivery.
 
 - ${PRICING.subscription.label} — ${PRICING.subscription.price}. ${PRICING.subscription.detail}
 - Price scales with the number of licensed users and the billing cycle
-  (monthly / quarterly / half-yearly saves 2.5% / annual saves 5%).
+  (monthly / quarterly / yearly saves 10%). A custom plan is quoted on request.
 - Start the free 14-day trial: https://tachimao.com/subscribe?trial=1
 
 ## Usage-based add-on

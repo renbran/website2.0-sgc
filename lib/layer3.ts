@@ -45,6 +45,8 @@ export type Pricing = {
     waived: boolean;
     currency: string;
   };
+  /** Optional, yearly. Missing until Odoo publishes it. */
+  support?: { unit_price: number; hours: number };
 };
 
 export type CheckoutResult = {

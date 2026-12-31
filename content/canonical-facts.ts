@@ -231,7 +231,7 @@ export const PRICING = {
     label: "Subscription (Rent)",
     tagline: "Hosted platform, ~0 founder hours",
     price: "AED 875/month minimum",
-    detail: "Includes five licensed users. Billed monthly, quarterly, half-yearly or annually in advance; half-yearly saves 2.5% and annual saves 5%. All amounts exclusive of 5% UAE VAT.",
+    detail: "Includes five licensed users. Each extra user is AED 110 (USD 30) a month. Billed monthly, quarterly or yearly in advance; yearly saves 10%. Optional support is AED 3,300 a year with 12 hours of help and a reply within 4 working hours. All amounts exclusive of 5% UAE VAT.",
   },
   aiCredits: {
     label: "AI Credits",
@@ -246,7 +246,7 @@ export const PRICING = {
   onboarding: {
     label: "One-time onboarding fee",
     price: "AED 4,600",
-    detail: "Payable once, non-recurring.",
+    detail: "Payable once, with your first invoice after the free trial.",
   },
 } as const;
 

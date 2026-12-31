@@ -4,7 +4,7 @@ export const CYCLE_LABEL: Record<CyclePrice["cycle"], string> = {
   monthly: "Monthly",
   quarterly: "Quarterly",
   half_yearly: "Half-yearly",
-  annual: "Annual",
+  annual: "Yearly",
 };
 
 export function money(amount: number, currency = "AED"): string {

@@ -13,7 +13,7 @@ export default function PricingPlans({ pricing }: { pricing: Pricing }) {
   const cycle = pricing.cycles.find((c) => c.cycle === cycleKey) ?? pricing.cycles[0];
   const charge = cycleCharge(pricing, cycle, users);
   const tax = vat(pricing, charge);
-  const canSignUp = pricing.checkout_enabled && pricing.open && pricing.founding;
+  const canSignUp = pricing.checkout_enabled && pricing.open;
 
   return (
     <GlassCard contentClassName="p-8 md:p-10">
@@ -51,6 +51,16 @@ export default function PricingPlans({ pricing }: { pricing: Pricing }) {
               </button>
             );
           })}
+          <Link
+            href="/contact"
+            className="rounded-xl border border-[var(--border)] bg-[var(--surface-high)] p-4 text-left transition duration-200 hover:border-[var(--accent-strong)]"
+          >
+            <span className="block text-[0.8rem] font-semibold text-[var(--text-primary)]">Custom</span>
+            <span className="mt-2 block font-fraunces text-2xl font-semibold text-[var(--text-primary)]">Talk to us</span>
+            <span className="block text-[0.78rem] text-[var(--text-secondary)]">
+              More users, more companies or special work
+            </span>
+          </Link>
         </div>
       </fieldset>
 
@@ -122,8 +132,15 @@ export default function PricingPlans({ pricing }: { pricing: Pricing }) {
           </Link>
         )}
         <p className="mt-3 text-[0.78rem] leading-relaxed text-[var(--text-muted)]">
-          One-time onboarding fee: {money(pricing.setup.unit_price, pricing.setup.currency)}.
+          Setup fee, paid once with your first invoice: {money(pricing.setup.unit_price, pricing.setup.currency)}. The
+          trial is free and needs no card.
         </p>
+        {pricing.support && (
+          <p className="mt-2 text-[0.78rem] leading-relaxed text-[var(--text-muted)]">
+            Support by email is included. Optional extra support: {money(pricing.support.unit_price, pricing.currency)} a
+            year, with {pricing.support.hours} hours of help and a reply within 4 working hours.
+          </p>
+        )}
       </div>
     </GlassCard>
   );

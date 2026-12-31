@@ -23,8 +23,7 @@ const EMIRATES: [string, string][] = [
 const CYCLES: [string, string][] = [
   ["monthly", "Monthly"],
   ["quarterly", "Quarterly"],
-  ["half_yearly", "Half-yearly (save 2.5%)"],
-  ["annual", "Annual (save 5%)"],
+  ["annual", "Yearly (save 10%)"],
 ];
 const SLUG_RE = /^[a-z][a-z0-9-]{1,28}[a-z0-9]$/;
 const TURNSTILE_SITE_KEY = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY;

@@ -79,9 +79,9 @@ export default async function PricingPage() {
               Real estate ERP software. <span className="text-gold-gradient block pb-1.5">One price. No surprise.</span>
             </h1>
             <p className="mx-auto mt-4 max-w-2xl text-[15px] leading-relaxed text-[var(--text-secondary)] md:text-[16px]">
-              Run your UAE brokerage on one Odoo system: deals, invoices, commissions and accounts. It is set up the
-              moment you pay, at its own web address, and we host it and look after it. You pay in advance for the
-              cycle you choose.
+              Run your UAE brokerage on one Odoo system: deals, invoices, commissions and accounts. Try it free for
+              14 days at its own web address. If you like it, choose your plan and pay by bank transfer. We host it and
+              look after it.
             </p>
           </div>
           <div className="mt-6">
