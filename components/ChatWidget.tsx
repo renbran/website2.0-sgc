@@ -46,7 +46,7 @@ export default function ChatWidget() {
     setChat(
       saved?.lines?.length
         ? saved
-        : { token: "", lines: [{ who: "us", text: `${hello()} ${HOOKS[Math.floor(Math.random() * HOOKS.length)]}` }] },
+        : { token: "", lines: [{ who: "us", text: `${hello()} I am AIRA, the AI customer support of Tachimao. ${HOOKS[Math.floor(Math.random() * HOOKS.length)]}` }] },
     );
   }, []);
 
@@ -111,8 +111,8 @@ export default function ChatWidget() {
         <section className="chat-panel" role="dialog" aria-label="Chat with Tachimao" onKeyDown={(e) => e.key === "Escape" && close()}>
           <header>
             <div>
-              <strong>Tachimao</strong>
-              <span>AI assistant. A colleague takes over when needed.</span>
+              <strong>AIRA</strong>
+              <span>AI customer support of Tachimao. A colleague takes over when needed.</span>
             </div>
             <button type="button" onClick={close} aria-label="Close the chat">
               <X size={20} aria-hidden />
@@ -121,7 +121,7 @@ export default function ChatWidget() {
           <div className="chat-log" ref={log} role="log" aria-live="polite" tabIndex={0} aria-label="Messages">
             {chat.lines.map((line, i) => (
               <p key={i} data-who={line.who} dir="auto">
-                <span className="sr-only">{line.who === "us" ? "Tachimao: " : "You: "}</span>
+                <span className="sr-only">{line.who === "us" ? "AIRA: " : "You: "}</span>
                 {line.text}
               </p>
             ))}
