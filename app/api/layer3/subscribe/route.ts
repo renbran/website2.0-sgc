@@ -76,7 +76,11 @@ export async function POST(req: NextRequest) {
     country_code: "AE",
     emirate,
   };
-  if (isTrial) payload.trial = true;
+  if (isTrial) {
+    payload.trial = true;
+    // Website trials are for brokerages. Without this Odoo falls back to the developer template.
+    payload.tenant_type = "brokerage";
+  }
   const mobile = text(body.mobile, 24);
   if (mobile) payload.mobile = mobile;
   const licence = text(body.trade_licence_no, 64);
